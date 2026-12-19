@@ -1,0 +1,42 @@
+{
+  "newsBotEnabled": true,
+  "rssFeedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
+  "feedName": "Google News — India Air Quality RSS",
+  "feedWebsiteUrl": "https://news.google.com/",
+  "maxArticles": 10,
+  "dataFilePath": "public/data/news-articles.json",
+  "liveDataSources": [
+    {
+      "id": "open-meteo-aq",
+      "name": "Open-Meteo Air Quality API",
+      "category": "Live Pollutants & US/EU AQI",
+      "websiteUrl": "https://open-meteo.com/en/docs/air-quality-api",
+      "endpointUrl": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "description": "Supplies real-time and hourly PM2.5, PM10, NO2, SO2, O3, CO, mineral dust, UV index, and aerosol optical depth from CAMS atmospheric composition models."
+    },
+    {
+      "id": "open-meteo-wx",
+      "name": "Open-Meteo Weather Forecast API",
+      "category": "Live Meteorology & Dispersion",
+      "websiteUrl": "https://open-meteo.com/en/docs",
+      "endpointUrl": "https://api.open-meteo.com/v1/forecast",
+      "description": "Supplies temperature, humidity, wind speed/direction, gusts, surface pressure, precipitation, cloud cover, and boundary layer mixing height from ECMWF models."
+    },
+    {
+      "id": "cpcb-naqi",
+      "name": "Central Pollution Control Board (CPCB)",
+      "category": "Reference Standards (NAQI)",
+      "websiteUrl": "https://cpcb.nic.in/",
+      "endpointUrl": "https://airquality.cpcb.gov.in/AQI_India/",
+      "description": "Official India National Air Quality Index breakpoint tables used locally to compute sub-indices and identify the primary pollutant driver."
+    },
+    {
+      "id": "google-news-rss",
+      "name": "Google News India RSS Feed",
+      "category": "Live News Bot (RSS XML)",
+      "websiteUrl": "https://news.google.com/",
+      "endpointUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
+      "description": "Provides up to 10 real-time air pollution news articles for Delhi, Mumbai, Chennai, and Kerala via standard RSS XML."
+    }
+  ]
+}

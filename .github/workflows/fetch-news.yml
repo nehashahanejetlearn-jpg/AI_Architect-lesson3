@@ -1,0 +1,43 @@
+name: Fetch RSS News & Gemini Summaries
+
+on:
+  schedule:
+    # Runs automatically every hour
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-rss-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Fetch latest RSS articles and generate Gemini AI summaries
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/fetch-rss.mjs
+
+      - name: Commit updated articles JSON
+        run: |
+          if [ -n "$(git status --porcelain public/data/news-articles.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data/news-articles.json
+            git commit -m "chore: update air quality news and Gemini summaries"
+            git push
+          else
+            echo "No changes to public/data/news-articles.json"
+          fi

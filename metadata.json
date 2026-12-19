@@ -1,0 +1,6 @@
+{
+  "name": "VayuScope India — Air Quality & Atmospheric Observatory",
+  "description": "Real-time air pollution monitoring and atmospheric dispersion diagnostics across Delhi, Mumbai, Chennai, and Kerala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
