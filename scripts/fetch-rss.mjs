@@ -510,6 +510,11 @@ async function main() {
     parsed = parseRssFeed(xml, parsedUrl.toString(), maxArticles);
   } catch (err) {
     const msg = err instanceof Error ? (err.name === 'AbortError' ? 'Request timed out.' : err.message) : String(err);
+    const isTransient = msg.includes('HTTP 429') || msg.includes('HTTP 5') || msg.includes('timed out');
+    if (isTransient && existingArticles.length > 0) {
+      console.warn(`[NewsBot] Upstream RSS temporarily unavailable (${msg}). Keeping existing ${existingArticles.length} saved article(s).`);
+      return;
+    }
     console.error(`[NewsBot] Feed error: ${msg}`);
     process.exitCode = 1;
     return;
