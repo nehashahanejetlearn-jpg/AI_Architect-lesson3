@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-19T18:46:10.325Z",
+  "fetchedAtIso": "2026-12-19T21:51:50.636Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -63,20 +63,6 @@
       "summarizedAtIso": "2026-12-19T18:15:09.233Z"
     },
     {
-      "id": "title:delhi records poor air quality with aqi at 231 dense fog engulfs parts of north india",
-      "title": "Delhi records 'poor' air quality with AQI at 231; dense fog engulfs parts of North India - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMWMxNGl4Nl9RdExuek92ZUJGSFRuQ3lVZERuVWM2ZTN0aVpLMTVnaVkyOEVLd0VPMHhyakdhS25Pc2ttdkpoMDRPX09qa1pSQnhveF9tdEJCdWZGTVlOTGpxeGtKVkp6RW5UVkVMU1lsbGM2NGV5UERKQ0JtdGttX1hEVDNNT0JyQk1CQXNZc1BEZnJWU1YyU3RVQXR1QndGZzIyRk5pUTI0VUxJS29UdmlpVWVSNWo3V1pzRnB3NzM2MmtUQ1VxN0tZcElXcnNkUE51bG1KazEzLTQwMmhIbWFoeXU?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 03:27:00 GMT",
-      "source": "ANI News",
-      "description": "Delhi records 'poor' air quality with AQI at 231; dense fog engulfs parts of North India ANI News",
-      "summary": "Delhi recorded 'poor' air quality with an AQI of 231, while dense fog engulfed parts of North India. This was reported by ANI News on December 19, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:15:11.403Z"
-    },
-    {
       "id": "title:rs 20 000 crore clean air programme overlooked harmful pollutants report",
       "title": "Rs 20,000-Crore Clean Air Programme Overlooked Harmful Pollutants: Report - TheWire.in",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2Y0OTU5TnRHYWNnMEIzX3hfcDBvVU1mSzlGUGstRmVmeDMxZUw3aFBSYm00bG5IbG15YlBGNjN2VVFZQjNWX1lsZ0RpbVJ2RWg1ZWtyekpNaUZZeHlfZm41NUNsb3NwckQ5LXE0TEwwYVNtM1NidmJVNzZSWnVrRGp5dzJmdWtid2JyR0JmbHhUVElzbE1JSUcyQ3RSeUxvbDk1STBDcGJJV19aWUhka2xn0gG3AUFVX3lxTFBJdGlPaXBRZlQ2MjZLZzJ6Um1mamNaX2JKcGVUTWNqdDZtRjlDOEV6NExqdmZFNjlpbXB5czhfcVBZcnhjR29maVhrTnIwWkM0aUVzcWxjTW1KNEgwbkU0RkduQzUxdlh3Ymhvd3F3YzFLNFVMMUJPVlNhM20xbWRESExnY190N1lxRmdKMVJ5LTVxWlp1M3FJNllzc2s1clFfMjctSXZyTE84M3ExdEJWUTRJZk1aaw?oc=5",
@@ -91,18 +77,18 @@
       "summarizedAtIso": "2026-12-19T18:16:02.017Z"
     },
     {
-      "id": "title:a little relief a bigger worry delhi s aqi improves as toxic hotspots persist",
-      "title": "A Little Relief, A Bigger Worry! Delhi's AQI Improves as Toxic Hotspots Persist - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVy1pNmNScW9zX2ZqajFUMFFsTDBCRlJ1bFJwcE9YblpwOWxVaDN2ODhDblBoNkJORTh5bTJSOEVhZjZxZ09TRy1QdEFVVGdnR0xPYjRBRWlublVZOHNhNTdOQkpYMVIycTRzNzRpOE9tTWRlUURPUmJlTzhjR0M4OE5qNkhrLVNYTk5pd1d0OTZ6TmF1SWfSAZsBQVVfeXFMTmdDX3BqOUIxSi1mNEtfUzdEak50WEVZdXZ3Q3g3WVhmcmo0dmN5LXlia29qNDJRX0xUOTlycVVENFhIZU5XY3Nzd2ZadXZmUERiOUNnZS05b0JISXU5X19QbGx1WkRUZy1MT2IyVjY4QnBoRVhhSXR5QkpXTElPb0F3bTBXcU1mNVBadUstaWhqcDd0U09TWGhTOW8?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 02:30:30 GMT",
-      "source": "Dynamite News",
-      "description": "A Little Relief, A Bigger Worry! Delhi's AQI Improves as Toxic Hotspots Persist Dynamite News",
-      "summary": "Delhi's Air Quality Index (AQI) has improved, though toxic hotspots continue to persist across the city. This development was reported by Dynamite News on December 19, 2026.",
+      "id": "title:delhi records poor air quality with aqi at 231 dense fog engulfs parts of north india",
+      "title": "Delhi records 'poor' air quality with AQI at 231; dense fog engulfs parts of North India - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMWMxNGl4Nl9RdExuek92ZUJGSFRuQ3lVZERuVWM2ZTN0aVpLMTVnaVkyOEVLd0VPMHhyakdhS25Pc2ttdkpoMDRPX09qa1pSQnhveF9tdEJCdWZGTVlOTGpxeGtKVkp6RW5UVkVMU1lsbGM2NGV5UERKQ0JtdGttX1hEVDNNT0JyQk1CQXNZc1BEZnJWU1YyU3RVQXR1QndGZzIyRk5pUTI0VUxJS29UdmlpVWVSNWo3V1pzRnB3NzM2MmtUQ1VxN0tZcElXcnNkUE51bG1KazEzLTQwMmhIbWFoeXU?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 03:27:00 GMT",
+      "source": "ANI News",
+      "description": "Delhi records 'poor' air quality with AQI at 231; dense fog engulfs parts of North India ANI News",
+      "summary": "Delhi recorded 'poor' air quality with an AQI of 231, while dense fog engulfed parts of North India. This was reported by ANI News on December 19, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:16:04.614Z"
+      "summarizedAtIso": "2026-12-19T18:15:11.403Z"
     },
     {
       "id": "title:delhi s pollution spike aqi climbs to 308 ncr cities also battle bad air",
@@ -119,6 +105,20 @@
       "summarizedAtIso": "2026-12-19T18:16:07.877Z"
     },
     {
+      "id": "title:delhi air turns toxic again aqi nears 300 as winter pollution returns",
+      "title": "Delhi Air Turns Toxic Again: AQI Nears 300 as Winter Pollution Returns - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91WlloSXhJamxEMzYxc1JoMTJsbU8yQ0R0M2wtZk9MZWVsOFJTT1FMaXYzOXV1NXlJOVFsT0FuMWxXRzN4SXJjZUNxc19mRllQWUk4RC1LQzExUEp5YjZNMDFtWnZ1X3d0VjlXUHRQNUdrM1NldmtTbnMzWG5jQdIBgwFBVV95cUxPYjYzMHByT1lUU2ZpSndmb1NRNC0tTjNCWHkwRUJLOEpCYVlzWFpWWUNsM0U0TFZHLUpoOEtFREI0M2xBLVgwRW1iNThlUlIzM1RaT0NaWGhRcEctQWlDRVVtNjFMZUc4SzVjemlkN0dfTWxjU3ZvQWJOb3NZQVFLXzRfQQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 02:30:10 GMT",
+      "source": "Dynamite News",
+      "description": "Delhi Air Turns Toxic Again: AQI Nears 300 as Winter Pollution Returns Dynamite News",
+      "summary": "Delhi's air has turned toxic again, with the Air Quality Index nearing 300 as winter pollution returns. This update was reported by Dynamite News on December 18, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-19T21:51:31.963Z"
+    },
+    {
       "id": "title:high pollution levels can complicate skin hair procedures doctors advise checking aqi before treatment",
       "title": "High pollution levels can complicate skin, hair procedures; doctors advise checking AQI before treatment - Daily Excelsior",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMmtDcnF4OGYyNGVuWm41elozcmtfRU1WSUpaVWExQkpwUGV6dEdCdmdZSXZIaDcyU2lkZ1J0amN2blEwQ0RjZ3ZSVlhHOVpCa3dQY0VEQlBQa3lieno1TERma1VuMzdSZWI3YXZKMFJaZ09pRElpYmdWMzgwOFNhZHVZdjdSd2dCTlpBYzJFZmROWG1iMmtSeFJONE1BRjBRZmF2VWstbm1CdGc4bGI2QmRqSGRQY2JjdkJCVDJjR2VwWVN5MDBNY2JYYXVkTWPSAdMBQVVfeXFMT0xzVU5XQVpVZmpFZG9kNnlUQjJtMHVETThoYU5lX2VSRkdUVGFRYS1kZjE3X3hXcXJKTDczRjFtMzBsblNkNUM1bE9jVnBGNjhhMGpyNDk4djMtRkZ2VGc2ZFVwSmlTOHhIOWVDS2ZkQi0tblp0dXpGazdLYW96TTlOamUtRFh5cUJGS3gxTFoxeS1nYkNEQm55dGVHSkI3aVdRTmVFMGFxQjI1SGI4VnJNTXhFODVWYjhPV1NLUUVWc2FvbndZZlhUVEVMLTQwdjVLWQ?oc=5",
@@ -133,18 +133,20 @@
       "summarizedAtIso": "2026-12-19T18:16:10.170Z"
     },
     {
-      "id": "title:delhi s winter chill eases but fog and pollution persist capital s aqi remains in poor category at 222",
-      "title": "Delhi’s winter chill eases, but fog and pollution persist; Capital’s AQI remains in poor category at 222 - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOG53T0FDTG5UUzNpdTN2bURHeG1QVllESlFzUFQzdEY3NTFHUkFPdVkzU25XZk5oQ3NJT2twQzVOLVVCWEljTFhTVWNPekpTb3BkMjRhYnU1MUgtOXV1QUdNalRYVXpyLVZERGRrTy1UQ1puN1d4VXpUUk4yZUt6VUx5VEZhcGFwb0pVdVNCa2FvWTU1aGtWNmFXem5aNWsxb3BCS1BWRzVGR2p2ODE0eGR2WXVsWDdPaTZGSUQ0ellkRndKRGx1YVhVSlRaa3ZTUVNRUloyNjdwMTJC0gHiAUFVX3lxTE9RT0NETG5nUEwyR3FuVnQ2NlpNZHAyaWZTamZ3bm9PdWx1Zk53TnBIQ0xnaTRDeDR5eTFzUGR1SnlaN3VQUjNCQXVTajJPV1Z6eG1pWkdpRllDT0swU3ZQaHY1MmppLUQ4b3BjNktySzZhR1hqZVhFdEJoUEFsTm5Ed3R4YUduN05VWDZzRE1tQ1lYaU9WQTFpNmMtVUp4TEVQVFFsMjVyakdqblU3aVdoUTBzOUJTVExud2xwZ3V3TkltN2tXNFNsbWdNUzRFMlEyNVdTOHBYcUxZcGZVUVV3RUE?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 03:36:00 GMT",
-      "source": "The Statesman",
-      "description": "Delhi’s winter chill eases, but fog and pollution persist; Capital’s AQI remains in poor category at 222 The Statesman",
-      "summary": "Delhi's winter chill has eased, though fog and pollution continue, leaving the capital's Air Quality Index (AQI) in the poor category at 222. This update was reported by The Statesman on December 19, 2026.",
+      "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "source": "BBC",
+      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC",
+      "summary": "Residents say the air in their city has become so toxic that they now limit their three-year-old child's time outdoors. The BBC reported this story on December 5, 2026.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:16:23.282Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 5."
+      ],
+      "summarizedAtIso": "2026-12-19T21:51:50.386Z"
     }
   ]
 }
