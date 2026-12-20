@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-19T21:51:50.636Z",
+  "fetchedAtIso": "2026-12-20T00:25:08.364Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -35,20 +35,6 @@
       "summarizedAtIso": "2026-12-19T18:15:05.233Z"
     },
     {
-      "id": "title:delhi s air quality poor with 248 aqi likely to deteriorate on monday",
-      "title": "Delhi’s air quality ‘poor’ with 248 AQI, likely to deteriorate on Monday - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbk5YT2dJR1VxbUNjcG9IWndrQmc4ekxCMEtqTS1tZnpXdVBzRmZkMjBla0xWWFhVM3BlTF93bUxPSHZoUWhHNUxDTDI2RzVxVFBZMTlDekpHQVQ0cmxxM1R2MUdUUWNycXluUFZQcllocFJQNkxDNE9aeVZ2cFlSTFlqcEZsWDZOOC1HTVA3R2NneTZCYTVXLV95NmFtdDNYbGZxTVp30gGrAUFVX3lxTE90NzFDc2huSmxVaFF5Vk9KTmJuOWFqMGVDZFY4YjJZN1NraE9LUzhMWW9rVjVsMG1jS09FUXJNcXl4TGhCUE5CUmJjRFpvMTNibG95UU9uQm1zekhLU2F3aWFabnVDRjhsVXQwcG9zQzNUVUJRZnV6TXhyVVRDeHExdXhSS2ZRTnVvUTFjVlV0bXV1UjMwR3ROT1ZzRGRxektuQ2xEc0stVng3cw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 11:48:17 GMT",
-      "source": "ThePrint",
-      "description": "Delhi’s air quality ‘poor’ with 248 AQI, likely to deteriorate on Monday ThePrint",
-      "summary": "Delhi’s air quality is rated as poor with an AQI of 248, and it is likely to deteriorate on Monday. This update was reported by ThePrint on December 19, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:15:07.099Z"
-    },
-    {
       "id": "title:delhi misses key air pollution targets on road dust waste management caqm report",
       "title": "Delhi misses key air pollution targets on road dust, waste management: CAQM report - The Indian Express",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdW5iMDB0WlpZa0NZajRnSnQtc19TYkF1YzFPNzZWeFZMeE5JSy04MzMzYlhUYzQzNFZJbjNtc25HWWx2OHZqNVFaUmlPSDh0bk9idndLV3d3b1pXOVN1RllHcGV0azh0Yk1waUswMEpwb1JiZnZNTFNmMjQtaVluRzIxUVJxc2lBb3kwRTF1eGZTZ0k0YjM4UUlGeE9CZmRmTDZ0YzdCU3dpU2NUckpyYVVTRUVEd9IBvAFBVV95cUxPWFFQRGQ0UzE5Ykc2dDFTSjBWTzVJdUM0M3hUbVNVWUthS3djVWFVOWxLUHRodkdlWi1wS1o4M0dVMGNiTk85aTA0WmFsV1lla0NkN05KQ0pybEhBRjU2SV8tZnpJS1BaTEh4WmlvckJTMWp4YktpVTNkdFVaZjl6aERMTDBhMzNvY2EzWk5ibjBpTHhoZ0p3SEVUZ0t4dXZlY2thVUJNdzhOMDRGUjR0by1YV043SUdLcmdzQg?oc=5",
@@ -63,18 +49,35 @@
       "summarizedAtIso": "2026-12-19T18:15:09.233Z"
     },
     {
-      "id": "title:rs 20 000 crore clean air programme overlooked harmful pollutants report",
-      "title": "Rs 20,000-Crore Clean Air Programme Overlooked Harmful Pollutants: Report - TheWire.in",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2Y0OTU5TnRHYWNnMEIzX3hfcDBvVU1mSzlGUGstRmVmeDMxZUw3aFBSYm00bG5IbG15YlBGNjN2VVFZQjNWX1lsZ0RpbVJ2RWg1ZWtyekpNaUZZeHlfZm41NUNsb3NwckQ5LXE0TEwwYVNtM1NidmJVNzZSWnVrRGp5dzJmdWtid2JyR0JmbHhUVElzbE1JSUcyQ3RSeUxvbDk1STBDcGJJV19aWUhka2xn0gG3AUFVX3lxTFBJdGlPaXBRZlQ2MjZLZzJ6Um1mamNaX2JKcGVUTWNqdDZtRjlDOEV6NExqdmZFNjlpbXB5czhfcVBZcnhjR29maVhrTnIwWkM0aUVzcWxjTW1KNEgwbkU0RkduQzUxdlh3Ymhvd3F3YzFLNFVMMUJPVlNhM20xbWRESExnY190N1lxRmdKMVJ5LTVxWlp1M3FJNllzc2s1clFfMjctSXZyTE84M3ExdEJWUTRJZk1aaw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 09:18:57 GMT",
-      "source": "TheWire.in",
-      "description": "Rs 20,000-Crore Clean Air Programme Overlooked Harmful Pollutants: Report TheWire.in",
-      "summary": "A report states that a Rs 20,000-crore clean air programme overlooked harmful pollutants. TheWire.in reported this news on December 19, 2026.",
+      "id": "title:delhi s air quality poor with 248 aqi likely to deteriorate on monday",
+      "title": "Delhi’s air quality ‘poor’ with 248 AQI, likely to deteriorate on Monday - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbk5YT2dJR1VxbUNjcG9IWndrQmc4ekxCMEtqTS1tZnpXdVBzRmZkMjBla0xWWFhVM3BlTF93bUxPSHZoUWhHNUxDTDI2RzVxVFBZMTlDekpHQVQ0cmxxM1R2MUdUUWNycXluUFZQcllocFJQNkxDNE9aeVZ2cFlSTFlqcEZsWDZOOC1HTVA3R2NneTZCYTVXLV95NmFtdDNYbGZxTVp30gGrAUFVX3lxTE90NzFDc2huSmxVaFF5Vk9KTmJuOWFqMGVDZFY4YjJZN1NraE9LUzhMWW9rVjVsMG1jS09FUXJNcXl4TGhCUE5CUmJjRFpvMTNibG95UU9uQm1zekhLU2F3aWFabnVDRjhsVXQwcG9zQzNUVUJRZnV6TXhyVVRDeHExdXhSS2ZRTnVvUTFjVlV0bXV1UjMwR3ROT1ZzRGRxektuQ2xEc0stVng3cw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 11:48:17 GMT",
+      "source": "ThePrint",
+      "description": "Delhi’s air quality ‘poor’ with 248 AQI, likely to deteriorate on Monday ThePrint",
+      "summary": "Delhi’s air quality is rated as poor with an AQI of 248, and it is likely to deteriorate on Monday. This update was reported by ThePrint on December 19, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:16:02.017Z"
+      "summarizedAtIso": "2026-12-19T18:15:07.099Z"
+    },
+    {
+      "id": "title:delhi s children can breathe clean air says environment minister as pollution levels remain high",
+      "title": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High - TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFdqRUhFc3lDaHZRbzRKVWxTc09Vb2tfeWpmakJFVTNBWDhRRUJTdGpfQk9nejZxNVpzajY2SFF6U2VjZnJvZTd1VHJhc2tSOVJVd2ctY3V5VmNIdXFLcVBpZUdmbGxkZ25yR3kyWktRQmNFMnBVZ0VXaGRlZ19ZY2JxODZkQWFjaWZBVHpIQnlSbGlPaS1EV2ltYXRFZlEwemUzVDlYam5zZlNQMGsyTXBqWDctcWdkbFZIU3NJWWhkdzhzcTNmUk5YQlRwa0tuUUHSAdcBQVVfeXFMTmlkdk5ZQTlhdFJzUlRUTmdvR19oZlg5dllRVkotSExseU9SNjJmcnczNzdENmYzZTNuYldqUURyVnZZT25qc3ltb0M1LXAtWW1uNHJfMDQ4RUR5Ri05ZXhvTmxEYW1KWDlXSnBobUIxMlFsUTRCN1dhVGFBdlhWOUtrUl9RSXJQN2dTbVl0UTdoc185c1pqd2VFSnExaVVNdnltbFhhZFJDNGVfRnZ4M3ZLbTdaYmphb3EtQTcxOUx0YWd3ajZVdzlZOWdZeDNEMzY2ZnJnX3M?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "source": "TheWire.in",
+      "description": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High TheWire.in",
+      "summary": "The Environment Minister said that Delhi's children can breathe 'clean air' even as pollution levels remain high. This was reported by TheWire.in on December 3, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 3.",
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-20T00:25:03.025Z"
     },
     {
       "id": "title:delhi records poor air quality with aqi at 231 dense fog engulfs parts of north india",
@@ -119,20 +122,6 @@
       "summarizedAtIso": "2026-12-19T21:51:31.963Z"
     },
     {
-      "id": "title:high pollution levels can complicate skin hair procedures doctors advise checking aqi before treatment",
-      "title": "High pollution levels can complicate skin, hair procedures; doctors advise checking AQI before treatment - Daily Excelsior",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMmtDcnF4OGYyNGVuWm41elozcmtfRU1WSUpaVWExQkpwUGV6dEdCdmdZSXZIaDcyU2lkZ1J0amN2blEwQ0RjZ3ZSVlhHOVpCa3dQY0VEQlBQa3lieno1TERma1VuMzdSZWI3YXZKMFJaZ09pRElpYmdWMzgwOFNhZHVZdjdSd2dCTlpBYzJFZmROWG1iMmtSeFJONE1BRjBRZmF2VWstbm1CdGc4bGI2QmRqSGRQY2JjdkJCVDJjR2VwWVN5MDBNY2JYYXVkTWPSAdMBQVVfeXFMT0xzVU5XQVpVZmpFZG9kNnlUQjJtMHVETThoYU5lX2VSRkdUVGFRYS1kZjE3X3hXcXJKTDczRjFtMzBsblNkNUM1bE9jVnBGNjhhMGpyNDk4djMtRkZ2VGc2ZFVwSmlTOHhIOWVDS2ZkQi0tblp0dXpGazdLYW96TTlOamUtRFh5cUJGS3gxTFoxeS1nYkNEQm55dGVHSkI3aVdRTmVFMGFxQjI1SGI4VnJNTXhFODVWYjhPV1NLUUVWc2FvbndZZlhUVEVMLTQwdjVLWQ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 11:39:57 GMT",
-      "source": "Daily Excelsior",
-      "description": "High pollution levels can complicate skin, hair procedures; doctors advise checking AQI before treatment Daily Excelsior",
-      "summary": "Doctors advise checking the AQI before undergoing skin and hair procedures because high pollution levels can complicate these treatments. This was reported by Daily Excelsior on December 19, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:16:10.170Z"
-    },
-    {
       "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
@@ -147,6 +136,20 @@
         "Unverified number(s) not found in original article: 5."
       ],
       "summarizedAtIso": "2026-12-19T21:51:50.386Z"
+    },
+    {
+      "id": "title:delhi wakes up to dense fog as aqi slips into very poor category",
+      "title": "Delhi wakes up to dense fog as AQI slips into ‘very poor’ category - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWtFY0tHOWdtck9ydktJeG5SMzlzOU1wV1ptbzlrT1J4UzFjOTM1bGkxWGFkUzNibFFoM3YxanFZeExYWFhHV2lOcjk4NUxQOXN1b08ybkFXaVpMNlVoaEZiTnlVbFlWOWdpazhFTlYwWkRHeGVrZTNSSkZmeTFmSWFPT2Z2ZWNDQWlWVEVWMklDNzF4eHZiLU82TW5fcUU?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 02:59:46 GMT",
+      "source": "Open Magazine",
+      "description": "Delhi wakes up to dense fog as AQI slips into ‘very poor’ category Open Magazine",
+      "summary": "Delhi woke up to dense fog as its AQI slipped into the 'very poor' category. Open Magazine reported this on December 17, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-20T00:25:08.113Z"
     }
   ]
 }
