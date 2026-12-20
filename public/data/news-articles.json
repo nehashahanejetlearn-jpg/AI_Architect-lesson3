@@ -2,10 +2,24 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-20T11:33:54.610Z",
+  "fetchedAtIso": "2026-12-20T16:45:02.043Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "id": "title:not enough bmc hands to monitor aqi",
+      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 22:06:42 GMT",
+      "source": "Mumbai Mirror",
+      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
+      "summary": "There are not enough BMC hands available to monitor the AQI. This was reported by Mumbai Mirror on December 19, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-20T16:44:51.854Z"
+    },
     {
       "id": "title:delhi air turns very poor at 395 is winter pollution worsening",
       "title": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? - Open Magazine",
@@ -19,6 +33,48 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-20T11:33:46.205Z"
+    },
+    {
+      "id": "title:delhi air quality slips back into very poor zone aqi jumps to 304 relief unlikely in coming days",
+      "title": "Delhi air quality slips back into ‘very poor’ zone, AQI jumps to 304; relief unlikely in coming days - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdy1ESVd0b29LcGVtT0lfTmVWVXJFUExqTXBQQVBmVkROcGc0WWFfTjU2YUFCYnF5aUJja0RRWDE1alJ0anNvOG13ank4SHp3QjN3ekFQb3pUMFc4M2lFMVNlVE4wZVluOFFsemlGYlNTc3k5M0I5Rm9PdEFJX1k5NEdlQWZDQnpka1JZOS1fYmZEdDFGMkdsWFg3T3IzUDV2dWNDd0JfQWRwVzBrZTNteURDR0JhQUxsMFFKaXA0SGhUNWttT04tSTlNbHJfdWdpWHR2enVyOTFaU2dpdGJGTm0wdE1oekVFS2xYVGItZ3J5VmPSAfgBQVVfeXFMTV9yNVpKazQ4RVJnZGtfNUc4Y0RLcl92YnNMTHdDdDlWc2xydktYVUd5OEJNc2VCVjZLcVhicWlIX3ozYS0zUDJrYmlCaHQwdjZYd0hzSllYWTQxTGtQcjVoY2diSlZvZ2o3dTg5a2NsRXREY0NBNlcyUG9tMFYyWEY4WGpENHppRXNxeGthSVZEQVlUaVdaOUpHX2wwVm1yUFMxTjgzdUg0QmthT21iOWZUZk9TNmlkOGtXc19ZVTgwaVNnYjRETzEwMTdPYnVuOEVIbHVSeHFoai1XdjY5U3hieC0tSmItXy1yUUZJTVAtMWIyZGREd1E?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 13:38:43 GMT",
+      "source": "The Economic Times",
+      "description": "Delhi air quality slips back into ‘very poor’ zone, AQI jumps to 304; relief unlikely in coming days The Economic Times",
+      "summary": "Delhi's air quality has slipped back into the 'very poor' zone with the AQI jumping to 304, and relief is unlikely in the coming days. The Economic Times reported this update on December 20, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-20T16:44:53.157Z"
+    },
+    {
+      "id": "title:delhi s aqi soars to 314 as air quality worsens to very poor",
+      "title": "Delhi’s AQI soars to 314 as air quality worsens to ‘very poor’ - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVjlHWVBhV19TVXJESllFb2NPbUJZbDZvRjk3U2tsYVFmYjNRX0gxUmZ1NUU0Z0M0RFZqNThqZjhjNkFSLVZhY3JOcG1BRWdZNzFLVFhQTXFxZUNnclNkWnh2NVkxeldKeDBOVmVaYXdERjNTYnVJYVJoazNSOVBBNGRnejF3amZSekxHUzhqbFM4dFB5X3dFVmtR0gGfAUFVX3lxTE5ROUFqUklGdGlzeDVvT2lOWFljbGc1X29QNmxuVzlUUXEwcHQ5eUwtQzAxQ3RvU0F5R0NGVFRqRzJxbFJRcXV4VEdWdmt0R3hCbUFuZnN0MllTcWdSb0hMQWdPc3E1bEE2RW5IeFRxVURUT0c5N2FBUjJJb1NkWWllLTdMWFR4Mkg4NUFCYTBrdmRMNS1ZUzB1Y2Fpc19NRQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 13:48:50 GMT",
+      "source": "ThePrint",
+      "description": "Delhi’s AQI soars to 314 as air quality worsens to ‘very poor’ ThePrint",
+      "summary": "Delhi’s Air Quality Index (AQI) has soared to 314, worsening the city's air quality to the 'very poor' category. ThePrint reported this update on December 20, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-20T16:44:58.485Z"
+    },
+    {
+      "id": "title:delhi s aqi soars to 304 as air quality worsens to very poor relief unlikely for 3 days latest news delhi",
+      "title": "Delhi's AQI soars to 304 as air quality worsens to 'very poor'; relief unlikely for 3 days | Latest News Delhi - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPekxlSnU5WlI2bHpER3VCQXY2YjFjNVZoLVgxX1ZaM3UwbE1ucVZNMEpCMURhQVVDOFMwNTRKX0FiYlNLZVpUR2dpVWdJTFdGdEFQUlFIb0gzRGxiMTd3R1lJODNlaWRocjUtN0h5X3VxNmkxbnVCd1FOdlF2b0dTZk42WXdUUXExRkcyRDNLR0wzcDZkM0E3SnQzY0ZJb0Z0WldhYWl4Vk1GM2JjNTFZNllvV3YtZk4tTEJGUGIxcUJzWjVmSkpYRU1oNm4wa3dOM3NmV0FVcWc5U2RXbmV3Sm1wS2N2UDNMc0ZFMdIB8gFBVV95cUxPeDE0ZTBwYkRieGxyRE5oNjMwVzhyRVNnTTV3aTBqWlVnOW51VWlzVElhemtJUGNxSnJvb2FKT05sRTg2LWNjXy15cmpucHlydFg2bGtlYUhLcll1RlRoOUpRbEV6QW1lWklBVFhYQ0NveHZuTlRNdXJ6RE0xb2JTZVh2Z3ZmdEZrUWVGZnNaTFdZYzB0QS1ndGtpMkFJUU1vdzQ1SVpVQkZCV1Y3Qm41VVRqdFJHQlgtN0lZaUFTZjNiVVFQWjV1MWhXV3hDYTNBMnpjRjQweUxtQkdRWlNXUzliZWFEMjBhQ0tweHFVWXd1QQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 13:00:47 GMT",
+      "source": "Hindustan Times",
+      "description": "Delhi's AQI soars to 304 as air quality worsens to 'very poor'; relief unlikely for 3 days | Latest News Delhi Hindustan Times",
+      "summary": "Delhi's Air Quality Index (AQI) rose to 304, moving the city's air quality into the 'very poor' category with relief unlikely for three days. Hindustan Times reported this on December 20, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-20T16:45:01.793Z"
     },
     {
       "id": "title:delhi wakes up to fog cold weather air quality stays poor at 286",
@@ -35,20 +91,6 @@
       "summarizedAtIso": "2026-12-20T05:54:18.672Z"
     },
     {
-      "id": "title:delhi battles very poor air chilly weather fog disrupts movement across north india",
-      "title": "Delhi battles ‘Very Poor’ air, chilly weather; fog disrupts movement across North India - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDh4dURFaTdJQmxrb21McV9lYWtXcnowdFZQTDdRTXhRTVRkNTZKSVNEVUNTQThnb3R4R1Q3S0Fad2w3RW1xakZ1b1BrNzljLTRKOGN6bm5FbnpRNjFNTFJCSXVqRE5OaUc2T1VKUG1RRGliY3ZzYXJyZHR6WG9uUVpIOGJpQlVPV2x6R0dQdGFqT29nRjlJb2hyWnBjYmhGOWxVeVIzeWkyTFpmZmJlRm42SnVhRnMxY3E1RtIBwgFBVV95cUxPY2xoUlY3M0hUWFROcjBKdG5VNHc3OUV5OEZWNTBUTkxhWXBLbk9uc3N5REN2LUkxYmVqamUzSEc4QTNLdk9Da1BlMTZVbXEtcFEwNTN6OFRZMkhCczZUZ1NDUmVNeEhicXFoR29Dd0JULXhxQWt2RXNxZ3JUZzVTcVRtbWFMek1odngyaWF5Y2pRNFZUTzhHRHhvNFAzOGpLS1M3U2FxLWRGejc1akVhVlZldzVXazRQZ1FsR3djM2Rmdw?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 04:06:00 GMT",
-      "source": "The Statesman",
-      "description": "Delhi battles ‘Very Poor’ air, chilly weather; fog disrupts movement across North India The Statesman",
-      "summary": "Delhi is experiencing 'Very Poor' air quality and chilly weather, while fog is disrupting movement across North India. This was reported by The Statesman on December 20, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-20T05:55:28.052Z"
-    },
-    {
       "id": "title:delhi misses key air pollution targets on road dust waste management caqm report",
       "title": "Delhi misses key air pollution targets on road dust, waste management: CAQM report - The Indian Express",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdW5iMDB0WlpZa0NZajRnSnQtc19TYkF1YzFPNzZWeFZMeE5JSy04MzMzYlhUYzQzNFZJbjNtc25HWWx2OHZqNVFaUmlPSDh0bk9idndLV3d3b1pXOVN1RllHcGV0azh0Yk1waUswMEpwb1JiZnZNTFNmMjQtaVluRzIxUVJxc2lBb3kwRTF1eGZTZ0k0YjM4UUlGeE9CZmRmTDZ0YzdCU3dpU2NUckpyYVVTRUVEd9IBvAFBVV95cUxPWFFQRGQ0UzE5Ykc2dDFTSjBWTzVJdUM0M3hUbVNVWUthS3djVWFVOWxLUHRodkdlWi1wS1o4M0dVMGNiTk85aTA0WmFsV1lla0NkN05KQ0pybEhBRjU2SV8tZnpJS1BaTEh4WmlvckJTMWp4YktpVTNkdFVaZjl6aERMTDBhMzNvY2EzWk5ibjBpTHhoZ0p3SEVUZ0t4dXZlY2thVUJNdzhOMDRGUjR0by1YV043SUdLcmdzQg?oc=5",
@@ -61,6 +103,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-19T18:15:09.233Z"
+    },
+    {
+      "id": "title:delhi battles very poor air chilly weather fog disrupts movement across north india",
+      "title": "Delhi battles ‘Very Poor’ air, chilly weather; fog disrupts movement across North India - The Statesman",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDh4dURFaTdJQmxrb21McV9lYWtXcnowdFZQTDdRTXhRTVRkNTZKSVNEVUNTQThnb3R4R1Q3S0Fad2w3RW1xakZ1b1BrNzljLTRKOGN6bm5FbnpRNjFNTFJCSXVqRE5OaUc2T1VKUG1RRGliY3ZzYXJyZHR6WG9uUVpIOGJpQlVPV2x6R0dQdGFqT29nRjlJb2hyWnBjYmhGOWxVeVIzeWkyTFpmZmJlRm42SnVhRnMxY3E1RtIBwgFBVV95cUxPY2xoUlY3M0hUWFROcjBKdG5VNHc3OUV5OEZWNTBUTkxhWXBLbk9uc3N5REN2LUkxYmVqamUzSEc4QTNLdk9Da1BlMTZVbXEtcFEwNTN6OFRZMkhCczZUZ1NDUmVNeEhicXFoR29Dd0JULXhxQWt2RXNxZ3JUZzVTcVRtbWFMek1odngyaWF5Y2pRNFZUTzhHRHhvNFAzOGpLS1M3U2FxLWRGejc1akVhVlZldzVXazRQZ1FsR3djM2Rmdw?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 04:06:00 GMT",
+      "source": "The Statesman",
+      "description": "Delhi battles ‘Very Poor’ air, chilly weather; fog disrupts movement across North India The Statesman",
+      "summary": "Delhi is experiencing 'Very Poor' air quality and chilly weather, while fog is disrupting movement across North India. This was reported by The Statesman on December 20, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-20T05:55:28.052Z"
     },
     {
       "id": "title:delhi haryana up fail to resolve 113 of 122 air pollution complaints gurugram tops list experts flag staff shortages",
@@ -77,22 +133,6 @@
       "summarizedAtIso": "2026-12-19T18:15:01.177Z"
     },
     {
-      "id": "title:delhi continues to breathe poor air as minimum temperature expected at 7 9 c",
-      "title": "Delhi continues to breathe poor air as minimum temperature expected at 7-9°C - Madhyamam",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMU0zU2hxUHZPajh3S2tqNlJCUlV1Q2c4SG1YLWdRX3ExVnE1THU1Z3hsN0hXMXhkbnY0bEM4aHFqY3BwSXV5clN4NzZWWDl1c3J5ZUlRYlExOU9oQ3M1T0tyY0Fmclc3Sm05NFFmem1WeE1EUnVvYkxPWUdYWnRIY1NxSXoxWm1yaEp6bGVZTWl0cjVUTTJpTkI5WmJ4ZXdjT0dXWmhHMFBpMTNUZHBHbFBoODRLLXd30gG-AUFVX3lxTE9OVjZnaGdIQUFnVDhWZWg2X1NCc3labm1RWmRnZDNNRVNzUzlWTEtVU193VzgzN0xubWxKMzhWQUR2djdMbDFDM1VTZHJIcmZjQVNXWF9sNFA5bHZzSU5LMGtJMlBjeGtvM3V4ejBfSlZKNkI4SnBKS0dyUE0waExFUkRWZjllRzRGQS1pcHdvMk5XZDRndjI2ZWJJUmhQVlhhc2tJNXNPNlFwTXlJbnlZU1c5Uy13TzVvMFVGTmc?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 06:57:39 GMT",
-      "source": "Madhyamam",
-      "description": "Delhi continues to breathe poor air as minimum temperature expected at 7-9°C Madhyamam",
-      "summary": "Delhi continues to breathe poor air as the minimum temperature is expected to be between 7 and 9 degrees Celsius. This was reported by Madhyamam on December 20, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Celsius."
-      ],
-      "summarizedAtIso": "2026-12-20T11:33:47.901Z"
-    },
-    {
       "id": "title:delhi shivers at 12 c as air quality slips to very poor",
       "title": "Delhi Shivers at 12°C as Air Quality Slips to 'Very Poor' - Deccan Chronicle",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQTVyM1RPUFNTTk45VklETEtmV3p5b2tWcU1fdjZFLVByWWxmcGF2Tzg5TXItdG1UVEFSR0FsU3pwSUxrMkV6N3EwN2pQODlxcVhjcmxlVHVqckZWQjJlOWt2dTJHR1BRZEVqenNRdkFTbnNqYVM2WEVkQ0I4T1dhYXBOejQ0MWQ2YTJRRThjejFDS1ZydEVCeGhfUW96eE8wNUZTU2IzZEJPcVctZTgxMDNrcTRLZ9IBuwFBVV95cUxNYUd4ZkFmTl92enBETGhRZnBsRHFidndkUzZlLUhuNmpNa1dOSTVoQU03cHdSV3FWcmtUT1ZjNVlBWlhOa1pPb0NMNzYyYV9JS09xUU1SdGhFQ09WcFlYbnNwUWg3Wldib0tHX2dwZXBYR1hVTGkteXE0OWRPc0ZMVUg4V1NSeUp0QXNBRnBlRVZkcGctb3BHTFBEel81SVprZmh3VE9xeGR3VXBLZE84ajdaNlNtR1pqVFIw?oc=5",
@@ -105,48 +145,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-20T11:33:50.935Z"
-    },
-    {
-      "id": "title:sulphate pollution from coal plants can travel hundreds of kilometres study finds",
-      "title": "Sulphate pollution from coal plants can travel hundreds of kilometres, study finds - Mongabay India",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWczczFNaW5BTWZxMjBZZ0FOVUZ1cmxNYTNlUUZRMU93YVhHUGc2cmFiYjd4MklWTHJhWi00bGpPYWFqRy1mTE9ZdjBPdDJ4TVRjZjZ2LUduZ0U2YjhyNjBza251bkVFUEhWY25GRG5sVFZycjIwQ1JNQ2dzUlhTZ0MyTTZIUjFBcnlQdWJPNi13TFI4dVVSRmUxcE85a1BQNXlXbER4d2YwQjhhT2hSRFJRa283UXRJ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 09:20:32 GMT",
-      "source": "Mongabay India",
-      "description": "Sulphate pollution from coal plants can travel hundreds of kilometres, study finds Mongabay India",
-      "summary": "A study has found that sulphate pollution from coal plants can travel hundreds of kilometres. Mongabay India reported this finding on December 18, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-20T11:33:52.572Z"
-    },
-    {
-      "id": "title:delhi s aqi hovers at 231 cold mornings and poor air quality to persist",
-      "title": "Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist - India Today",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDdGb1dZQW9ueUxHUjlFTU5sN0pxNWRaQlNmVlgzVHZtV2kyWnZGR0dJSlhxaW1CRmw2dXhNeUxhSjc3bFEwQnNJMnR0UndxZFd0cDhxOVNMeGhnbG85RmVLYTUtN0EtSTFrZHY3UFhteE5ZVllLUzF2b1RjZlRVdzV3bS1HUWtadGNVcGVtQjhnTG9IQWxIR2hfajN2bDBhb0d4RHV2REtxSGcxZ2ZuNXYzck9FLXNjcUdCT1hJUGPSAcYBQVVfeXFMUHd1NEFjQU55aXhZNnpJWk5YN1kzeDZyeWxEQk9qTFltMURfNXhNYVVzZ1VlcDZJYnEwMzRXbVE2VHgybEJMenMzWXVQcTlZS2ozX2FyQTNrTnoxTnY0ZWgwOEJBQU9KcWlURUx0MERpLU1aVlVyZkNndjRVcWtYOTVtMzV2YjNuZ0Z5Y2hTbDdLSGhGSlFhMXJBVGE5djRvcEVXRHFOZ0IzejIwZHJhbEU0a0x1ejBfcW1ZV2FaNy1tcm9qVlJR?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 04:45:26 GMT",
-      "source": "India Today",
-      "description": "Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist India Today",
-      "summary": "Delhi's Air Quality Index (AQI) is hovering at 231, with cold mornings and 'poor' air quality expected to persist. India Today reported this update on December 19, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:15:05.233Z"
-    },
-    {
-      "id": "title:delhi s aqi remains poor as the city sees a drop in visibility latest news delhi",
-      "title": "Delhi's AQI remains 'poor' as the city sees a drop in visibility | Latest News Delhi - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYWtRNDBBdGN4OWpBVUpMY3pZb2Y3T2pHSTJNa2FURWZPaDBkZk50RWt3YWdHZDk4NEJ6VVNkT1BkeGo3Yl9qQUQ2WjZPMVRvcFk5ZFVBS1RzU3VkOGZEaEJqMml5dnVfZTZjQ2tSUVpYYmZLS2NyV3pTWTNRd3RZeTlrTnBiblJuOFZUYWdUZUFWTFhkX0pFcnA4Ny1DZzNkc1pUX05sODBLYU53X1poSG9fSU1seUhJT0JYVmpVbC1rTU5pdEU0SFRicHlKNXJZUUU3b25GZElOQkxSSWpjeC1R0gHnAUFVX3lxTE5YNVluTl9aUDljZV81dk8wQXRvcUlXS3VFemJGMFNBUVc5dDVNRFJydVRiNDBjVmJmYjdoZ21sbWJpa1MzamZIcnhDcTNBYnhha0I0TDEzOXZpUDR3cktlSEw3TFJJTUg4VjhObmZGTEtkZGFaUklISHE1Yy12NUI0OFVVY1dFQlJESFNnd3Bad1U0RUxmQlROcElPaVp5R2tHTWdqZlo2QUJGTkZKXy1BdlNFeXk5SFlCak1fOFRQblFqV0xUQUlJTEhEbFBBRU9pZnZpMjgwVTFSaWl3OHdPaFY4S1ptRQ?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 05:00:38 GMT",
-      "source": "Hindustan Times",
-      "description": "Delhi's AQI remains 'poor' as the city sees a drop in visibility | Latest News Delhi Hindustan Times",
-      "summary": "Delhi's Air Quality Index remains in the 'poor' category as the city experiences a drop in visibility. This update was reported by Hindustan Times on December 20, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-20T11:33:54.360Z"
     }
   ]
 }
