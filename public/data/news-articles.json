@@ -2,10 +2,37 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-20T00:25:08.364Z",
+  "fetchedAtIso": "2026-12-20T05:58:46.352Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "id": "title:delhi air turns very poor at 395 is winter pollution worsening",
+      "title": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm52NWg5VVA3NDR0UmwtUW1iem8wcFRYYzg0ZlN5U3ZzTVplMTNyWUZUR1BXcTZsOXhyZXgzcEFnTGtJSnlYaW12RXpESTBSSzdyN2Y4RVJVZENNUUhsSDdKOXpYaGFkamdrLWxydjhGTHlmRmtkS2E2aEVJZVhobi11NzU3MXYxN3l6bWhSdnpLVHdDT21qZFRYN1M?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 05:08:04 GMT",
+      "source": "Open Magazine",
+      "description": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
+      "summary": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
+      "id": "title:delhi wakes up to fog cold weather air quality stays poor at 286",
+      "title": "Delhi wakes up to fog, cold weather; air quality stays poor at 286 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcVNFb3cxcG1hYkJnNkl5dG15U2d1UzBLb2R3bnEybGtHSlBOeGFHNU9FNlBSdktpcnhYUjFuTmRhajZKbWZ4T1kyOVluMTJwWnJCOWR0RGZMOHNtUHhGWjdlNDZHRXYzMVRTbklkUmJXZ3IwX25KN05vMF83b0o2aExQX2FZV2h1VTIyS3YyQzdRbkpHcFVKb2xfNjFkdTJWOXJzdkpXQmhRakk0dWJKWS1tVW5vYXdZOU92SnZpQ2VQaGpqeVd4U1lOLXNkdFQ4dGROem5PdELSAd4BQVVfeXFMTlU0TVVpSnBoalFYUVlJakpBSFRuaVdrTTMyQmNZamc3V0JYakhfdGY3NGRNRWd3UlVubzF4NHZOdGhfeFc3VVFxT2ppNUpXRXdVQWJ5VjZDWmhEY1FBRzlqUkI0WE9nelVpTm1MQlhlaTl0OVd1eW5SeWZ0VVc1WlMtd0xPQW5ZVV9JWFlxaVpNMVE3ODh0SjF2Z1Z0MFVPUDR5d085NHJsaThFOWpDakVfS2Q3Rk1QNWFuRUpDUDNOZjVVOU5SQWFHWU1IVER5dFhwSGcyemwtb2RncFZ3?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 02:20:36 GMT",
+      "source": "Business Standard",
+      "description": "Delhi wakes up to fog, cold weather; air quality stays poor at 286 Business Standard",
+      "summary": "Delhi woke up to fog and cold weather while its air quality remained in the poor category at 286. This was reported by Business Standard on December 20, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-20T05:54:18.672Z"
+    },
     {
       "id": "title:delhi haryana up fail to resolve 113 of 122 air pollution complaints gurugram tops list experts flags staff shortages",
       "title": "Delhi, Haryana, UP Fail To Resolve 113 Of 122 Air Pollution Complaints; Gurugram Tops List, Experts Flags Staff Shortages - ETV Bharat",
@@ -21,18 +48,31 @@
       "summarizedAtIso": "2026-12-19T18:15:01.177Z"
     },
     {
-      "id": "title:delhi s aqi hovers at 231 cold mornings and poor air quality to persist",
-      "title": "Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist - India Today",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDdGb1dZQW9ueUxHUjlFTU5sN0pxNWRaQlNmVlgzVHZtV2kyWnZGR0dJSlhxaW1CRmw2dXhNeUxhSjc3bFEwQnNJMnR0UndxZFd0cDhxOVNMeGhnbG85RmVLYTUtN0EtSTFrZHY3UFhteE5ZVllLUzF2b1RjZlRVdzV3bS1HUWtadGNVcGVtQjhnTG9IQWxIR2hfajN2bDBhb0d4RHV2REtxSGcxZ2ZuNXYzck9FLXNjcUdCT1hJUGPSAcYBQVVfeXFMUHd1NEFjQU55aXhZNnpJWk5YN1kzeDZyeWxEQk9qTFltMURfNXhNYVVzZ1VlcDZJYnEwMzRXbVE2VHgybEJMenMzWXVQcTlZS2ozX2FyQTNrTnoxTnY0ZWgwOEJBQU9KcWlURUx0MERpLU1aVlVyZkNndjRVcWtYOTVtMzV2YjNuZ0Z5Y2hTbDdLSGhGSlFhMXJBVGE5djRvcEVXRHFOZ0IzejIwZHJhbEU0a0x1ejBfcW1ZV2FaNy1tcm9qVlJR?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 04:45:26 GMT",
-      "source": "India Today",
-      "description": "Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist India Today",
-      "summary": "Delhi's Air Quality Index (AQI) is hovering at 231, with cold mornings and 'poor' air quality expected to persist. India Today reported this update on December 19, 2026.",
+      "id": "title:delhi battles very poor air chilly weather fog disrupts movement across north india",
+      "title": "Delhi battles ‘Very Poor’ air, chilly weather; fog disrupts movement across North India - The Statesman",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDh4dURFaTdJQmxrb21McV9lYWtXcnowdFZQTDdRTXhRTVRkNTZKSVNEVUNTQThnb3R4R1Q3S0Fad2w3RW1xakZ1b1BrNzljLTRKOGN6bm5FbnpRNjFNTFJCSXVqRE5OaUc2T1VKUG1RRGliY3ZzYXJyZHR6WG9uUVpIOGJpQlVPV2x6R0dQdGFqT29nRjlJb2hyWnBjYmhGOWxVeVIzeWkyTFpmZmJlRm42SnVhRnMxY3E1RtIBwgFBVV95cUxPY2xoUlY3M0hUWFROcjBKdG5VNHc3OUV5OEZWNTBUTkxhWXBLbk9uc3N5REN2LUkxYmVqamUzSEc4QTNLdk9Da1BlMTZVbXEtcFEwNTN6OFRZMkhCczZUZ1NDUmVNeEhicXFoR29Dd0JULXhxQWt2RXNxZ3JUZzVTcVRtbWFMek1odngyaWF5Y2pRNFZUTzhHRHhvNFAzOGpLS1M3U2FxLWRGejc1akVhVlZldzVXazRQZ1FsR3djM2Rmdw?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 04:06:00 GMT",
+      "source": "The Statesman",
+      "description": "Delhi battles ‘Very Poor’ air, chilly weather; fog disrupts movement across North India The Statesman",
+      "summary": "Delhi is experiencing 'Very Poor' air quality and chilly weather, while fog is disrupting movement across North India. This was reported by The Statesman on December 20, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:15:05.233Z"
+      "summarizedAtIso": "2026-12-20T05:55:28.052Z"
+    },
+    {
+      "id": "title:delhi shivers at 12 c as air quality slips to very poor",
+      "title": "Delhi Shivers at 12°C as Air Quality Slips to 'Very Poor' - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQTVyM1RPUFNTTk45VklETEtmV3p5b2tWcU1fdjZFLVByWWxmcGF2Tzg5TXItdG1UVEFSR0FsU3pwSUxrMkV6N3EwN2pQODlxcVhjcmxlVHVqckZWQjJlOWt2dTJHR1BRZEVqenNRdkFTbnNqYVM2WEVkQ0I4T1dhYXBOejQ0MWQ2YTJRRThjejFDS1ZydEVCeGhfUW96eE8wNUZTU2IzZEJPcVctZTgxMDNrcTRLZ9IBuwFBVV95cUxNYUd4ZkFmTl92enBETGhRZnBsRHFidndkUzZlLUhuNmpNa1dOSTVoQU03cHdSV3FWcmtUT1ZjNVlBWlhOa1pPb0NMNzYyYV9JS09xUU1SdGhFQ09WcFlYbnNwUWg3Wldib0tHX2dwZXBYR1hVTGkteXE0OWRPc0ZMVUg4V1NSeUp0QXNBRnBlRVZkcGctb3BHTFBEel81SVprZmh3VE9xeGR3VXBLZE84ajdaNlNtR1pqVFIw?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 03:52:46 GMT",
+      "source": "Deccan Chronicle",
+      "description": "Delhi Shivers at 12°C as Air Quality Slips to 'Very Poor' Deccan Chronicle",
+      "summary": "Delhi Shivers at 12°C as Air Quality Slips to 'Very Poor' Deccan Chronicle",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
     },
     {
       "id": "title:delhi misses key air pollution targets on road dust waste management caqm report",
@@ -47,20 +87,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-19T18:15:09.233Z"
-    },
-    {
-      "id": "title:delhi s air quality poor with 248 aqi likely to deteriorate on monday",
-      "title": "Delhi’s air quality ‘poor’ with 248 AQI, likely to deteriorate on Monday - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbk5YT2dJR1VxbUNjcG9IWndrQmc4ekxCMEtqTS1tZnpXdVBzRmZkMjBla0xWWFhVM3BlTF93bUxPSHZoUWhHNUxDTDI2RzVxVFBZMTlDekpHQVQ0cmxxM1R2MUdUUWNycXluUFZQcllocFJQNkxDNE9aeVZ2cFlSTFlqcEZsWDZOOC1HTVA3R2NneTZCYTVXLV95NmFtdDNYbGZxTVp30gGrAUFVX3lxTE90NzFDc2huSmxVaFF5Vk9KTmJuOWFqMGVDZFY4YjJZN1NraE9LUzhMWW9rVjVsMG1jS09FUXJNcXl4TGhCUE5CUmJjRFpvMTNibG95UU9uQm1zekhLU2F3aWFabnVDRjhsVXQwcG9zQzNUVUJRZnV6TXhyVVRDeHExdXhSS2ZRTnVvUTFjVlV0bXV1UjMwR3ROT1ZzRGRxektuQ2xEc0stVng3cw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 11:48:17 GMT",
-      "source": "ThePrint",
-      "description": "Delhi’s air quality ‘poor’ with 248 AQI, likely to deteriorate on Monday ThePrint",
-      "summary": "Delhi’s air quality is rated as poor with an AQI of 248, and it is likely to deteriorate on Monday. This update was reported by ThePrint on December 19, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:15:07.099Z"
     },
     {
       "id": "title:delhi s children can breathe clean air says environment minister as pollution levels remain high",
@@ -80,76 +106,45 @@
       "summarizedAtIso": "2026-12-20T00:25:03.025Z"
     },
     {
-      "id": "title:delhi records poor air quality with aqi at 231 dense fog engulfs parts of north india",
-      "title": "Delhi records 'poor' air quality with AQI at 231; dense fog engulfs parts of North India - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMWMxNGl4Nl9RdExuek92ZUJGSFRuQ3lVZERuVWM2ZTN0aVpLMTVnaVkyOEVLd0VPMHhyakdhS25Pc2ttdkpoMDRPX09qa1pSQnhveF9tdEJCdWZGTVlOTGpxeGtKVkp6RW5UVkVMU1lsbGM2NGV5UERKQ0JtdGttX1hEVDNNT0JyQk1CQXNZc1BEZnJWU1YyU3RVQXR1QndGZzIyRk5pUTI0VUxJS29UdmlpVWVSNWo3V1pzRnB3NzM2MmtUQ1VxN0tZcElXcnNkUE51bG1KazEzLTQwMmhIbWFoeXU?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 03:27:00 GMT",
-      "source": "ANI News",
-      "description": "Delhi records 'poor' air quality with AQI at 231; dense fog engulfs parts of North India ANI News",
-      "summary": "Delhi recorded 'poor' air quality with an AQI of 231, while dense fog engulfed parts of North India. This was reported by ANI News on December 19, 2026.",
+      "id": "title:delhi s air quality poor with 248 aqi likely to deteriorate on monday",
+      "title": "Delhi’s air quality ‘poor’ with 248 AQI, likely to deteriorate on Monday - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbk5YT2dJR1VxbUNjcG9IWndrQmc4ekxCMEtqTS1tZnpXdVBzRmZkMjBla0xWWFhVM3BlTF93bUxPSHZoUWhHNUxDTDI2RzVxVFBZMTlDekpHQVQ0cmxxM1R2MUdUUWNycXluUFZQcllocFJQNkxDNE9aeVZ2cFlSTFlqcEZsWDZOOC1HTVA3R2NneTZCYTVXLV95NmFtdDNYbGZxTVp30gGrAUFVX3lxTE90NzFDc2huSmxVaFF5Vk9KTmJuOWFqMGVDZFY4YjJZN1NraE9LUzhMWW9rVjVsMG1jS09FUXJNcXl4TGhCUE5CUmJjRFpvMTNibG95UU9uQm1zekhLU2F3aWFabnVDRjhsVXQwcG9zQzNUVUJRZnV6TXhyVVRDeHExdXhSS2ZRTnVvUTFjVlV0bXV1UjMwR3ROT1ZzRGRxektuQ2xEc0stVng3cw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 11:48:17 GMT",
+      "source": "ThePrint",
+      "description": "Delhi’s air quality ‘poor’ with 248 AQI, likely to deteriorate on Monday ThePrint",
+      "summary": "Delhi’s air quality is rated as poor with an AQI of 248, and it is likely to deteriorate on Monday. This update was reported by ThePrint on December 19, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:15:11.403Z"
+      "summarizedAtIso": "2026-12-19T18:15:07.099Z"
     },
     {
-      "id": "title:delhi s pollution spike aqi climbs to 308 ncr cities also battle bad air",
-      "title": "Delhi's pollution spike: AQI climbs to 308, NCR cities also battle bad air - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWS03alBCZzhXR1hqTy1RdjRvbkNkeDBET0hLRm5zbmJxQkpaOXAzYzFqN1F6bDFFbGw4b1F0SkhNa2FEZkY4UmprZkpxU3RtZ0hJdm5QcE1BY3JGVXdxbkdZam8xOTZ5TURKVEVWWFQ0dGM0TXd6T19vazZjX2ZRY1M4WlY1UEZlaFBYZzJCQmR1dWt1UE43UnpDWGRoQWVoVUFHa0dRRjFWbENHZHBDTnotbmFDbk1WbnljNmRFZUV3U21kQjhXaGdGMFAycWRoT2dJ0gHYAUFVX3lxTE5MbUFCT21Ub050RUNNa0ZVQTlqLXZVVGZ5ckVEVV83bHFpYkFNeEtCTkpraDBSYTJrX3FIT093c3VlbE13TjZ6TmJnYlJfV2pxVE43TUpTaFUzcFVFOTEwMjdMNmpINDZaMmNoYmhDc1h4ZC1jeGJhcVoxUU1pdlp0RFFnaU5SRnFraEs5X3RqVUFaTk5uWVdlZmVhenUtTXg2bllaQVkwVFRXRWd1VmMzN1AxcUJMSHl1N3J4S2ptRHJYaEF0bl9qM0hDZC1JOUJrajFJTDdVVg?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 02:25:35 GMT",
-      "source": "Business Standard",
-      "description": "Delhi's pollution spike: AQI climbs to 308, NCR cities also battle bad air Business Standard",
-      "summary": "Delhi is experiencing a pollution spike with its Air Quality Index climbing to 308, while NCR cities are also battling bad air. This update was reported by Business Standard on December 17, 2026.",
+      "id": "title:sulphate pollution from coal plants can travel hundreds of kilometres study finds",
+      "title": "Sulphate pollution from coal plants can travel hundreds of kilometres, study finds - Mongabay India",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWczczFNaW5BTWZxMjBZZ0FOVUZ1cmxNYTNlUUZRMU93YVhHUGc2cmFiYjd4MklWTHJhWi00bGpPYWFqRy1mTE9ZdjBPdDJ4TVRjZjZ2LUduZ0U2YjhyNjBza251bkVFUEhWY25GRG5sVFZycjIwQ1JNQ2dzUlhTZ0MyTTZIUjFBcnlQdWJPNi13TFI4dVVSRmUxcE85a1BQNXlXbER4d2YwQjhhT2hSRFJRa283UXRJ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 09:20:32 GMT",
+      "source": "Mongabay India",
+      "description": "Sulphate pollution from coal plants can travel hundreds of kilometres, study finds Mongabay India",
+      "summary": "Sulphate pollution from coal plants can travel hundreds of kilometres, study finds Mongabay India",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
+      "id": "title:delhi s aqi hovers at 231 cold mornings and poor air quality to persist",
+      "title": "Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist - India Today",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDdGb1dZQW9ueUxHUjlFTU5sN0pxNWRaQlNmVlgzVHZtV2kyWnZGR0dJSlhxaW1CRmw2dXhNeUxhSjc3bFEwQnNJMnR0UndxZFd0cDhxOVNMeGhnbG85RmVLYTUtN0EtSTFrZHY3UFhteE5ZVllLUzF2b1RjZlRVdzV3bS1HUWtadGNVcGVtQjhnTG9IQWxIR2hfajN2bDBhb0d4RHV2REtxSGcxZ2ZuNXYzck9FLXNjcUdCT1hJUGPSAcYBQVVfeXFMUHd1NEFjQU55aXhZNnpJWk5YN1kzeDZyeWxEQk9qTFltMURfNXhNYVVzZ1VlcDZJYnEwMzRXbVE2VHgybEJMenMzWXVQcTlZS2ozX2FyQTNrTnoxTnY0ZWgwOEJBQU9KcWlURUx0MERpLU1aVlVyZkNndjRVcWtYOTVtMzV2YjNuZ0Z5Y2hTbDdLSGhGSlFhMXJBVGE5djRvcEVXRHFOZ0IzejIwZHJhbEU0a0x1ejBfcW1ZV2FaNy1tcm9qVlJR?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 04:45:26 GMT",
+      "source": "India Today",
+      "description": "Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist India Today",
+      "summary": "Delhi's Air Quality Index (AQI) is hovering at 231, with cold mornings and 'poor' air quality expected to persist. India Today reported this update on December 19, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T18:16:07.877Z"
-    },
-    {
-      "id": "title:delhi air turns toxic again aqi nears 300 as winter pollution returns",
-      "title": "Delhi Air Turns Toxic Again: AQI Nears 300 as Winter Pollution Returns - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91WlloSXhJamxEMzYxc1JoMTJsbU8yQ0R0M2wtZk9MZWVsOFJTT1FMaXYzOXV1NXlJOVFsT0FuMWxXRzN4SXJjZUNxc19mRllQWUk4RC1LQzExUEp5YjZNMDFtWnZ1X3d0VjlXUHRQNUdrM1NldmtTbnMzWG5jQdIBgwFBVV95cUxPYjYzMHByT1lUU2ZpSndmb1NRNC0tTjNCWHkwRUJLOEpCYVlzWFpWWUNsM0U0TFZHLUpoOEtFREI0M2xBLVgwRW1iNThlUlIzM1RaT0NaWGhRcEctQWlDRVVtNjFMZUc4SzVjemlkN0dfTWxjU3ZvQWJOb3NZQVFLXzRfQQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 02:30:10 GMT",
-      "source": "Dynamite News",
-      "description": "Delhi Air Turns Toxic Again: AQI Nears 300 as Winter Pollution Returns Dynamite News",
-      "summary": "Delhi's air has turned toxic again, with the Air Quality Index nearing 300 as winter pollution returns. This update was reported by Dynamite News on December 18, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-19T21:51:31.963Z"
-    },
-    {
-      "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "BBC",
-      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC",
-      "summary": "Residents say the air in their city has become so toxic that they now limit their three-year-old child's time outdoors. The BBC reported this story on December 5, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 5."
-      ],
-      "summarizedAtIso": "2026-12-19T21:51:50.386Z"
-    },
-    {
-      "id": "title:delhi wakes up to dense fog as aqi slips into very poor category",
-      "title": "Delhi wakes up to dense fog as AQI slips into ‘very poor’ category - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWtFY0tHOWdtck9ydktJeG5SMzlzOU1wV1ptbzlrT1J4UzFjOTM1bGkxWGFkUzNibFFoM3YxanFZeExYWFhHV2lOcjk4NUxQOXN1b08ybkFXaVpMNlVoaEZiTnlVbFlWOWdpazhFTlYwWkRHeGVrZTNSSkZmeTFmSWFPT2Z2ZWNDQWlWVEVWMklDNzF4eHZiLU82TW5fcUU?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 02:59:46 GMT",
-      "source": "Open Magazine",
-      "description": "Delhi wakes up to dense fog as AQI slips into ‘very poor’ category Open Magazine",
-      "summary": "Delhi woke up to dense fog as its AQI slipped into the 'very poor' category. Open Magazine reported this on December 17, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-20T00:25:08.113Z"
+      "summarizedAtIso": "2026-12-19T18:15:05.233Z"
     }
   ]
 }
