@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-21T16:47:00.472Z",
+  "fetchedAtIso": "2026-12-21T23:33:34.215Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -49,6 +49,19 @@
       "summarizedAtIso": "2026-12-21T16:35:13.986Z"
     },
     {
+      "id": "title:delhi ncr air pollution records long term decline",
+      "title": "Delhi-NCR air pollution records long-term decline - www.newsage.in",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OR1RGaDNhcWp1QXF4Z3A1WktJb2lGcW5lWVBfUGJRaHBZeXBVaEdJeDRiOTJHUmlGV0FTNjNrVkRQd25lUVNZMW55RmVEZ1R6NWNGWnlyTWdreW1BaTJXR3NwX1hBNTJJLUJzemNIWnd5aHM?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 20:38:56 GMT",
+      "source": "www.newsage.in",
+      "description": "Delhi-NCR air pollution records long-term decline www.newsage.in",
+      "summary": "Delhi-NCR air pollution records long-term decline www.newsage.in",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
       "id": "title:another delhi winter another round of parties and convenient excuses",
       "title": "Another Delhi winter, another round of parties and convenient excuses - Newslaundry",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnllOElKSkJuaVhkRlo4N1UzM1Q5cFMxRHJTWHpZN2lJQVFZMTk5d3RoV3h6TUcxdXRmMF9LU1pMZ19NZTVTUjdqdURsc0prdUU1TTBrdkotak5VR1BGZmd3YzJPZDBEMWloX0Y5cHVpMElTaUhjMlFxSlJmX1UwSm5VbWVBUjJ3ODEzdFdURWt3bHdJVXBDN3hBWl80aFNjSDlYR2ZweWNhdnPSAcABQVVfeXFMTk95T3VVVzZ5QTRnUUhQR1A0YllKMWw4UzE2VzRQX1V4c2wzaFppa2NTZE9SbUw2QWVGUFlPSWFjdUl3NmpqSUxlNVI0M0gzcG0xM0hTQmRZUktkbWhsUEw3X2l4Wk10UVh2SEk5UXFxNnlEdzJSdkQ4VmNsV1VDYWtYTEJkRWY4ZkFtY25LUF9iQUV1ZWVpSGVjR3pJTTdJRmVGT3FkUGJtdUtaZ0hpMUpDdlRmSFRhOGJlT082RDBY?oc=5",
@@ -61,6 +74,32 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-21T16:35:41.931Z"
+    },
+    {
+      "id": "title:delhi s air quality remains very poor with aqi touching 350 cold foggy conditions persist",
+      "title": "Delhi’s air quality remains ‘very poor’ with AQI touching 350; cold, foggy conditions persist - The Statesman",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQmF1ZHVsbHNicVdWMDBQc2pSdDhyalM2elZMeHVzOWVBNUkxZFlxNHdlT3YwR0l2YVgxWUxBSGw2aG1xRFk4WHNTaHNnXzgwREdTeklSOUpzS0QyQm9JNE5xQ0prMnlWdkNkSXBtNXdjc3c1ZHg2YUlPamFHcG9LcXNWcER3cDQ0TlhEN3NMNktJQkhsN2RFbUhzQjZNaWtLWTBpMjd2NTYwZVdaR3AyYVdSOVYyYnFWOEVEQjJmR2wzMEwwUWd4ZUY2VVd6Nm04OVpsRkFlWXBkXzlhdHVZ0gHkAUFVX3lxTE5SOU1DZ0piVXN3QU1fd0ZJTmd2VlczMmdtTWxVdkFYZ2ZUZlBCSngwaWZnbndzSHhndmF2LXh3b09TSk5VRlF4YVRtcHdtOWxvM2x2MkNCU1RSVWtlMWtlbkJtVWpDdFJFVXVHUFVmQ2x0M0tIM0o0dWZkTDQ2TERONm9VUUNYNVpZTzVsdkZtbTRfaVRfUWRLTWgzWTJmT190Qkhwa0ZrV294MW92NDJkVUo1YXU4ZjJzVzhMVURMR0RPajc1NTlZaWpGRFktMVdZSFhmMWJfTWh5WnEzQ3pQT0RCQQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 16:11:00 GMT",
+      "source": "The Statesman",
+      "description": "Delhi’s air quality remains ‘very poor’ with AQI touching 350; cold, foggy conditions persist The Statesman",
+      "summary": "Delhi’s air quality remains ‘very poor’ with AQI touching 350; cold, foggy conditions persist The Statesman",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
+      "id": "title:delhi air turns very poor at 395 is winter pollution worsening",
+      "title": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm52NWg5VVA3NDR0UmwtUW1iem8wcFRYYzg0ZlN5U3ZzTVplMTNyWUZUR1BXcTZsOXhyZXgzcEFnTGtJSnlYaW12RXpESTBSSzdyN2Y4RVJVZENNUUhsSDdKOXpYaGFkamdrLWxydjhGTHlmRmtkS2E2aEVJZVhobi11NzU3MXYxN3l6bWhSdnpLVHdDT21qZFRYN1M?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 05:08:04 GMT",
+      "source": "Open Magazine",
+      "description": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
+      "summary": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
     },
     {
       "id": "title:delhi recorded just one good air day in 2026 so far government data shows",
@@ -90,32 +129,6 @@
       "verificationNotes": []
     },
     {
-      "id": "title:delhi aqi at 344 in very poor category 12 monitoring stations record severe air quality",
-      "title": "Delhi AQI at 344 in very poor category, 12 monitoring stations record severe air quality - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQklTVWFtU1BncEp1MHZBSU9ENWdlcVZNZW9Dbll0QWphX21nZkJBWUJSLU45a29QeWdSSDlIWkVpUmY0UkdoQVVuMXp5SjRoNXNDNmtSSWpWX2pvSXVDZXc1cDM0OHE5NFRjdFhlSjBGX1hjdTBVZkFUcU1HRWk5VWlfNVZ2RHc5dWpDRllZRUtQNnBkV3RXeTlYWDk5MGxSUGE5bndrRHdQNFpBMEF5OFlvbUdpczQ1cFItclM0LTlmclU5QW5sR2hYZ9IB0AFBVV95cUxNZkRNWVJPQnd6TzVkdEw2Wk94NVBVSTFuNVpDVm9mQU1rdHU0dTBteUJVT2pGMHhBUjFVcTJCZ2ZJdGNNMkNfazdCbFV0Wmg3YmQ0eVoyeHZPOFhxR1YzQ2I0RTNOcktCci0xZVo3UU9fQzRqZkVRWV9kZGtSeW95UGY4QkV3cTNiM1RvcFUyMndnWFJFYjYtV011V1hUMjJ5VTQ0elg4Um5oRGV4VEJmazFMTU9kSjRQSWNUMzNNd3VjTEJGX19XcVZJV3BJWHBC?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 03:44:06 GMT",
-      "source": "CNBC TV18",
-      "description": "Delhi AQI at 344 in very poor category, 12 monitoring stations record severe air quality CNBC TV18",
-      "summary": "Delhi AQI at 344 in very poor category, 12 monitoring stations record severe air quality CNBC TV18",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
-    },
-    {
-      "id": "title:delhi air turns very poor at 395 is winter pollution worsening",
-      "title": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm52NWg5VVA3NDR0UmwtUW1iem8wcFRYYzg0ZlN5U3ZzTVplMTNyWUZUR1BXcTZsOXhyZXgzcEFnTGtJSnlYaW12RXpESTBSSzdyN2Y4RVJVZENNUUhsSDdKOXpYaGFkamdrLWxydjhGTHlmRmtkS2E2aEVJZVhobi11NzU3MXYxN3l6bWhSdnpLVHdDT21qZFRYN1M?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 05:08:04 GMT",
-      "source": "Open Magazine",
-      "description": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
-      "summary": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
-    },
-    {
       "id": "title:air quality in delhi slips into very poor category",
       "title": "Air quality in Delhi slips into very poor category - Revoi.in",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVFvdzEyMzQ1ZjlGajlQZkZRcU4zeTFYSHkwbWtBcTBmOV9JSC1SY19ucnhVVjc2dlhTbW1hUEFJOC0zMjc5VWFLYzdJNXQ3WmFQRmhOUC14elpfbUE4VG9YdVdhbW9KNUcxT1hnbDdyb0dLNWxxRE9aTU80MGhEaXFB?oc=5",
@@ -123,19 +136,6 @@
       "source": "Revoi.in",
       "description": "Air quality in Delhi slips into very poor category Revoi.in",
       "summary": "Air quality in Delhi slips into very poor category Revoi.in",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
-    },
-    {
-      "id": "title:delhi shivers as minimum temperature dips to 8 c air quality remains very poor at aqi 333",
-      "title": "Delhi shivers as minimum temperature dips to 8°C; air quality remains ‘very poor’ at AQI 333 - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbnhvVkZuYmFTeGtZMFN2Z19HcHJJejlObUw0MC1ib1NRWm1fWUVSUkRFakRxTUlmNk1qaU1KT0g0aUc3LW5MUjdWQVp3LUgzLXlKOWRxd3R5dFBhYjhFUjBaMVFWVGJlWDNLOUVvLWMzeTJTTWo5LXhXRzIxbzhnd2tsTGxydXp4dlR5RDVWTkJCaDZsY0I0dUViaGFRQnNiVEV2OVdESkt6cnZvNkx2WURETHp5ckpnSTh5RWFrT3FtWVhLa1dZVEVWRG94cjJfaDVlUDF6ZzZxNmxOZHQ00gHsAUFVX3lxTE1xUTcyOHFMZThUU0dpWnZoSzJxUjdQWGFaelNQSXpUbTQtZTZCSlJrZ1lLNjRxZXd2VTJ1cXdtRHIxWGExVTF0aXJ2ZGk2amhPTUhTVXg1bGp6U1VDVjA1LUlWRExXdTkyWmhCQ04xMXVtR1Vud0VMUG5vZ3hoaUs3TDB0VkRZX2hWYkNKMmZhZVpiTURuaFl1R1pBblZBSi0wS1lOcUY5RXBqUGtZX21TdFZHT19pTEE0MkZHZm9XZDA0aF82NmtBWC12QldtbVhpV2tEdW8tRnpvc1djblY5VkhhaWdMOWl1bFdT?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 04:25:45 GMT",
-      "source": "The New Indian Express",
-      "description": "Delhi shivers as minimum temperature dips to 8°C; air quality remains ‘very poor’ at AQI 333 The New Indian Express",
-      "summary": "Delhi shivers as minimum temperature dips to 8°C; air quality remains ‘very poor’ at AQI 333 The New Indian Express",
       "summarySource": "original",
       "verificationStatus": "not_checked",
       "needsVerification": false,
