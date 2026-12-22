@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-22T13:27:19.304Z",
+  "fetchedAtIso": "2026-12-22T20:15:25.770Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -33,6 +33,32 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-20T16:44:51.854Z"
+    },
+    {
+      "id": "title:caqm discusses measures to curb air pollution in delhi ncr",
+      "title": "CAQM discusses measures to curb air pollution in Delhi-NCR - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0JLaWhNVEN0YTJPc1B5VUFzOFpyM0xfZzIzaWZfN2F4eS1hOGdSZkM4R0pWT2xTZ0tzWjhCVnl6dXZPNkp3WWIzNGJ3N09mYnBLVE1VLXBhS3VZRU5GWWZWSEtwaDcydlFYOXgxZ1NGQm5oaFZQenE5X2VqeWE0X2FNUF9iMk5EeEtoLU50SHgtVzRjdGVmLdIBngFBVV95cUxPd1d5ZmRiWHZvWmg3Y01ORFhJZ0p3enJpY25mc2QwMzRjdmY5OVkzaldCNVl6SlVqWklnZUUzZlpfd1JHWWV3MmZjVDBkTWx0VE5NODdfakhyRnQtRkRwVFE0RHVIby1RLUZYMEJPYmtHYTRoQkpnRnJKWUVzRngyTGNpcXhNcG0yTzlnd1ZRWnMtc2Y3Mmt1YkhCN1J2UQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 12:47:03 GMT",
+      "source": "ThePrint",
+      "description": "CAQM discusses measures to curb air pollution in Delhi-NCR ThePrint",
+      "summary": "CAQM discusses measures to curb air pollution in Delhi-NCR ThePrint",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
+      "id": "title:delhi pollution news is leaving delhi answer to worsening pollution expert on pollution crisis",
+      "title": "Delhi Pollution News | Is Leaving Delhi Answer To Worsening Pollution? Expert On Pollution Crisis - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYlg4NFBnZG9kMG1POFZkVGxaUjJqRlRRU0JfZ2pSZUFSeUpSZDJfclVJY0FMMVhTQ3R3UVFSaWV6dlhRanVxVXRnZTZkWmNtOVhISjZYLVFURjdBTmNYNFZEQjVVY2hqRE5kY2pKbUYzU1E3MDZSbFZtaVRfZW1zQVQ5ckgzR05MQ2RsMjRialRuMFdaYTV2NlVjS1lOWVRwblNxVjRzRTBQVl9lejg0VThIb21XeXd4SUJjR0FuQmotSWJFT3c4Q3lyWi1uekhrc3hBaU1yN1VTSkFqQzVXbkR0d2dxazlWSFQxXzVoek9PemdXMnlmLUNneEpWU1FJWjdPQm03VU5hS01sVThWQnpuM3NuQQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 13:43:26 GMT",
+      "source": "NDTV",
+      "description": "Delhi Pollution News | Is Leaving Delhi Answer To Worsening Pollution? Expert On Pollution Crisis NDTV",
+      "summary": "Delhi Pollution News | Is Leaving Delhi Answer To Worsening Pollution? Expert On Pollution Crisis NDTV",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
     },
     {
       "id": "title:delhi pollution refuses to ease aqi at 337 transport tops local sources",
@@ -91,18 +117,17 @@
       "summarizedAtIso": "2026-12-22T13:26:16.249Z"
     },
     {
-      "id": "title:mercury drops aqi spikes in delhi why this winter duo is tough on your lungs and how to stay safe",
-      "title": "Mercury Drops, AQI Spikes In Delhi: Why This Winter Duo Is Tough On Your Lungs And How To Stay Safe - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdkF2Y2w4ODFHNGFBR3RSeUFTVmFfeE01UkhJWnI0S1QwUjduelFUaDN3UDZJNGh1XzlMektsY1dEZ2Y4cFBRVUZ0MHVZNTdGTU5uajRrOE9WVWtidm5oR3JLTkJSQU9URkhjZWVoU3hCcG1hbjJyM050RnVlWG9TTjJQbFlXdVhnNHFxbjV6M0hUXy10UTAzQkg5d3FZYnpWVXphWW1mVHA1Wm9Hd1Q0NW8xM256NkdScnZBVnFaMG1HVE90MWVFcmhJNmFwMVROVEY4ZlFLNVZGX05UTUV1dWpZZw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 01:56:00 GMT",
-      "source": "NDTV",
-      "description": "Mercury Drops, AQI Spikes In Delhi: Why This Winter Duo Is Tough On Your Lungs And How To Stay Safe NDTV",
-      "summary": "In Delhi, temperatures have dropped while the Air Quality Index has spiked, creating a winter combination that is tough on the lungs. NDTV reported on this and how to stay safe on December 22, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
+      "id": "title:delhi recorded 2 43 lakh cases of acute respiratory influenza like illnesses since october 2023 nadda",
+      "title": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda - ET Government",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNy1lVWt2SlhLRGhwRnN5QjE4WjgxOXRfbTlLWjQ0RW9MeHhwNTc3dW43TnlVeXQ1RDB5ZXczSmtwT25pMXhscVA5NjA4STZwRmItQ0pZTGdHd3FNd2pPYm9TYWZXYWQwUDN2cXlJUm5VYk55SlJVOGlIc0ZqTVQ4b0NzWFJyWUhWYS0xa3hxUmJteHlLTDFFSkVjMUZROHB1QWVIUmhfcEV5b2dqU1E5ZnE3dUVDWkxXUzRrUWtncGF3VHdJdFZORkVQVkpvdXRzdW9wRGJoeGstWkxXTVhzekx4Mm1lUkkxTXBtV05HS0l0alZlb1o2U3RsUDJsd0w0WkEtZjlB0gGLAkFVX3lxTE5tV2RlU25oQWxpTWZrc3kwdWFmaGRyYjh0Z0VIZlExLXhaSUZ1ai02MU5KUEIxQ3V0SEVYcXhoQmpmRmtLV3NkLXlTeTd2ZTlhQl9aVGtQRXJfS3BxMGQ1UEk3elEtcDc1b2RPVks2Z0pBYmN2am9Sb192aVNsUW5yR0EzMkROYW90YlFhNDRqbFJRa3diNWJJa181YS14MkIzc3EtLWRzeFZOelBjVFZ0OFFvYm5IOVFHMVVwRVYwSmdyR2ZiVjltaFZCQ0U1SGxrSGsyMmFucXNMaV95RjJnZTFnc0RmVHRGcE84amdyWlRuaWhpenZsYmc3N3NxS3pjX2M0Y2ZRQ2dDaw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 15:09:11 GMT",
+      "source": "ET Government",
+      "description": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda ET Government",
+      "summary": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda ET Government",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
       "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T13:26:24.897Z"
+      "verificationNotes": []
     },
     {
       "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
@@ -119,34 +144,6 @@
         "Unverified number(s) not found in original article: 5."
       ],
       "summarizedAtIso": "2026-12-22T13:26:37.650Z"
-    },
-    {
-      "id": "title:delhi aqi today air quality remains very poor at 339 sonia vihar worst hit",
-      "title": "Delhi AQI today: Air quality remains very poor at 339, Sonia Vihar worst-hit - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRTF3MmJSUEc1VFhpTC0tVVNiaDlUSFM0OUNCaW5IUlpHcmRnTlZ0MWFGVUtvcHg0bEtTVFp2ZDZZZHZsZVgxUG5sd2RZVkR3N0dIU1hNT1h1Zk85ZHh6TGdyTm9xWkRsdmFtX0stb1A1ZHlmb3ZTbGZnSzhSVGQyUGNTenI0Vm9SeXhSdmhINWx2djNOaElic1Z1YU14SmN0V1l3MkYxSU9tRklfVjhKcjVXRE5oQzRlZW9OU09Qc9IBvwFBVV95cUxNRTF3MmJSUEc1VFhpTC0tVVNiaDlUSFM0OUNCaW5IUlpHcmRnTlZ0MWFGVUtvcHg0bEtTVFp2ZDZZZHZsZVgxUG5sd2RZVkR3N0dIU1hNT1h1Zk85ZHh6TGdyTm9xWkRsdmFtX0stb1A1ZHlmb3ZTbGZnSzhSVGQyUGNTenI0Vm9SeXhSdmhINWx2djNOaElic1Z1YU14SmN0V1l3MkYxSU9tRklfVjhKcjVXRE5oQzRlZW9OU09Qcw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 02:08:48 GMT",
-      "source": "CNBC TV18",
-      "description": "Delhi AQI today: Air quality remains very poor at 339, Sonia Vihar worst-hit CNBC TV18",
-      "summary": "Delhi's air quality remains in the very poor category with an Air Quality Index (AQI) of 339, and Sonia Vihar is the worst-hit area. This update was reported by CNBC TV18 on December 22, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T13:27:00.723Z"
-    },
-    {
-      "id": "title:delhi weather today capital wakes up to chilly morning at 12 c as aqi hits 352",
-      "title": "Delhi weather today: Capital wakes up to chilly morning at 12°C as AQI hits 352 - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenRQMlVWdk15aGpPQXNvLUhYRmhOU2pPcmFwLWxkakh6bWhyNE5SX1VkRmtiM3Y0NUtCZVFHcmg1bzVxMHItc19DSFJxRmNJTnFHdG02b21MeHFCelU1NjF1UFhvZmJ3b3lLTDdFaFhiSmh2bEZFbHpLNGxoUzFLVXg4aFF0aUZYT1poelpnR1NKRnV0TG9OZFRtcUhmMFAtWkctcklVWFRUZlVRTmNsMXliMUlacldRZVVDN25xSDZKNFlkVXdISmpRT1IyQ2vSAdQBQVVfeXFMTWhTdFgyUzlJWE9yV0FOQ2pYZlROWDNHd2k3UmNyNUE0T3R1aVFSTkdpYnBEcHhYSjJiSjY4U1EwRWJBTWtOYWdVRWlYNGF1M0h3cGJrQ2d1MEE5Nmk1aklld1dmbG0wUmlrQ05tOW4xazY3U0FhTVlZNGl6eGlOcXMyaHZVdm9aZUpXLV9uRks5Y2lNNk9VNWxHOG5NeVRuU0Ria1J5dnZEeGYtbldMRnpGSS0zZWZSMFVzZEpFRWhpYW52ckVlVlBQYk05YmdxNllJb0w?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 03:00:46 GMT",
-      "source": "Livemint",
-      "description": "Delhi weather today: Capital wakes up to chilly morning at 12°C as AQI hits 352 Livemint",
-      "summary": "Delhi woke up to a chilly morning with a temperature of 12°C as the city's Air Quality Index reached 352. This weather and air quality update was reported by Livemint on December 22, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T13:27:19.054Z"
     }
   ]
 }
