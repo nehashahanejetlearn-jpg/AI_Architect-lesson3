@@ -2,24 +2,10 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-22T20:15:25.770Z",
+  "fetchedAtIso": "2026-12-23T01:06:41.839Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
-    {
-      "id": "title:delhi s air remains very poor as aqi hits 331 fog forecasted",
-      "title": "Delhi’s air remains ‘very poor’ as AQI hits 331; fog forecasted - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGlEQm5LYVF2SndSSG5pSzVPbHFrS1FuanFScnJsU1BJLWdqb2NKMVRoYmE0OUtxNjR5MTRfSHVYcTRjMWVMdkJfUm4tR1dZZ0tBYmZXbU1EUmxJRWFLSDFxY3Vicm9BZUxiVXNKajFlSDZuU0JRWTQ4R3lORWpMWFc0Qy1HczBIWkxnMmhXeDU0OUs5VF81RGstTkVac0xIUXBiQk1sUXRIVjNjVG1EWGVSRzRxQU50WGtXOVpLb9IBxgFBVV95cUxPRmJwZGlfck45a1JnMFpuZUhvMklHZ2N2YVRjcmZWekVOSFNiVndOWmE4NjB4SWdHQkZ2bTdjRHM3ZmY3SjNLWENucm95QlJQZFFmTEsxXzU5QVNOVGg1eEZ2UHZqN1Q0MUdlNTlrVGI1ZF93RzdrLWptXzJ5bzRXUUE3QlBMd01haUVyMm9wbF9YdjM3VzdfZ2wyRnlvTDc0NkhmeEJxRVk2MHROZ2ZBOXB6Sk1FckdpT3VXanRtZ2h2UVRjTFE?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 07:41:41 GMT",
-      "source": "The Hindu",
-      "description": "Delhi’s air remains ‘very poor’ as AQI hits 331; fog forecasted The Hindu",
-      "summary": "Delhi’s air quality remains in the ‘very poor’ category as the Air Quality Index hits 331, with fog forecasted. This was reported by The Hindu on December 22, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T13:25:11.455Z"
-    },
     {
       "id": "title:not enough bmc hands to monitor aqi",
       "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
@@ -33,6 +19,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-20T16:44:51.854Z"
+    },
+    {
+      "id": "title:delhi s air remains very poor as aqi hits 331 fog forecasted",
+      "title": "Delhi’s air remains ‘very poor’ as AQI hits 331; fog forecasted - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGlEQm5LYVF2SndSSG5pSzVPbHFrS1FuanFScnJsU1BJLWdqb2NKMVRoYmE0OUtxNjR5MTRfSHVYcTRjMWVMdkJfUm4tR1dZZ0tBYmZXbU1EUmxJRWFLSDFxY3Vicm9BZUxiVXNKajFlSDZuU0JRWTQ4R3lORWpMWFc0Qy1HczBIWkxnMmhXeDU0OUs5VF81RGstTkVac0xIUXBiQk1sUXRIVjNjVG1EWGVSRzRxQU50WGtXOVpLb9IBxgFBVV95cUxPRmJwZGlfck45a1JnMFpuZUhvMklHZ2N2YVRjcmZWekVOSFNiVndOWmE4NjB4SWdHQkZ2bTdjRHM3ZmY3SjNLWENucm95QlJQZFFmTEsxXzU5QVNOVGg1eEZ2UHZqN1Q0MUdlNTlrVGI1ZF93RzdrLWptXzJ5bzRXUUE3QlBMd01haUVyMm9wbF9YdjM3VzdfZ2wyRnlvTDc0NkhmeEJxRVk2MHROZ2ZBOXB6Sk1FckdpT3VXanRtZ2h2UVRjTFE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 07:41:41 GMT",
+      "source": "The Hindu",
+      "description": "Delhi’s air remains ‘very poor’ as AQI hits 331; fog forecasted The Hindu",
+      "summary": "Delhi’s air quality remains in the ‘very poor’ category as the Air Quality Index hits 331, with fog forecasted. This was reported by The Hindu on December 22, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-22T13:25:11.455Z"
     },
     {
       "id": "title:caqm discusses measures to curb air pollution in delhi ncr",
@@ -54,53 +54,26 @@
       "pubDate": "Tue, 22 Dec 2026 13:43:26 GMT",
       "source": "NDTV",
       "description": "Delhi Pollution News | Is Leaving Delhi Answer To Worsening Pollution? Expert On Pollution Crisis NDTV",
-      "summary": "Delhi Pollution News | Is Leaving Delhi Answer To Worsening Pollution? Expert On Pollution Crisis NDTV",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
-    },
-    {
-      "id": "title:delhi pollution refuses to ease aqi at 337 transport tops local sources",
-      "title": "Delhi pollution refuses to ease: AQI at 337, transport tops local sources - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0xaejhBN2VjTndzUFp3QmRKOXQ0TFFZRmZvNURUQ2RZalRVVEtBWG5JTWg2RDZJVFRZeGRFdGU3UU9MT0Z4Q2t1bHpKdTMxY0d4czk4NGJlYVZ6T0pnaXlDbnhSVDByWWZsOFhMb3NhWTJtUTdXZDNqdllKVVdnY2dBZ1YwOG9fQW5zZXU2RnFpUEdrR1Z0MXhQZndJaWxOWXBPUEVqOUh0Mm1zUWNIazNfZ3AtZnIySkVLVUpNYXh0NnJRbktoSFY5TUJVdTlYOFHSAdcBQVVfeXFMTzhEM09MVjdoQzhZaGZUN0dPRmZEZ21fZXFZaGpOYjRIbVRwVGFMVWpMWFpqcnp4MUZWTkkxM1ptNElMOVpNNFlMRHdBZGcxa3VUZHpudjBaRG5MOE1JVlpzSkVpVnV4czluZUtmY3VRZ29wVzdDUFd4Sks3SEZWZTJwdzR3cmlQc3pDQXRQSm1maFp6WTR2TFVoNjd0ZVF0Vk9YWHRBYnpnMUZkY2xjZVBqdTExS1FHY0RfOU1fQ0VhY3NabjFSeUlJdGg1VE5MMjd3V2twQlU?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 02:52:02 GMT",
-      "source": "Business Standard",
-      "description": "Delhi pollution refuses to ease: AQI at 337, transport tops local sources Business Standard",
-      "summary": "Delhi's air pollution has not eased, with the Air Quality Index (AQI) recorded at 337 and transport identified as the top local source of pollution. This update was reported by Business Standard on December 22, 2026.",
+      "summary": "An expert addresses the question of whether leaving Delhi is the answer to the city's worsening pollution crisis. This report was published by NDTV on December 22, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T13:25:16.784Z"
+      "summarizedAtIso": "2026-12-23T01:02:36.297Z"
     },
     {
-      "id": "title:delhi weather aqi nears 360 as pollution and winter fog grip the capital",
-      "title": "Delhi weather: AQI nears 360 as pollution and winter fog grip the capital - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUUdVQnBDeEVTMFA1OWhkcDY2SUx4MFY3LTAweWFVZVkzMkIzUGpDNjhQVUF1Z3FxeWZpTzQwU083VlRIZHl2SzRyWkJnNkoxZVJHd3V2dzdiUDZJb3ZmQXZkbEdzNmlMR0VQaDllMXRSbWItWEE3QTRKdDFGNHUyTmNFVkZ4cDRVaDVPYV9CWklmNVFRR2p6OFRJMTVQcDMwcDFNM2QtdFBBUQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 03:33:45 GMT",
+      "id": "title:delhi air turns very poor at 395 is winter pollution worsening",
+      "title": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm52NWg5VVA3NDR0UmwtUW1iem8wcFRYYzg0ZlN5U3ZzTVplMTNyWUZUR1BXcTZsOXhyZXgzcEFnTGtJSnlYaW12RXpESTBSSzdyN2Y4RVJVZENNUUhsSDdKOXpYaGFkamdrLWxydjhGTHlmRmtkS2E2aEVJZVhobi11NzU3MXYxN3l6bWhSdnpLVHdDT21qZFRYN1M?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 05:08:04 GMT",
       "source": "Open Magazine",
-      "description": "Delhi weather: AQI nears 360 as pollution and winter fog grip the capital Open Magazine",
-      "summary": "In Delhi, the Air Quality Index (AQI) is nearing 360 as pollution and winter fog grip the capital. This was reported by Open Magazine on December 22, 2026.",
+      "description": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
+      "summary": "Delhi's air quality has turned 'Very Poor' at a reading of 395, raising questions about whether winter pollution is worsening. This was reported by Open Magazine on December 20, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T13:25:22.208Z"
-    },
-    {
-      "id": "title:delhi aqi at 346 how polluted are mumbai and bengaluru check city wise air quality comparison",
-      "title": "Delhi AQI at 346: How polluted are Mumbai and Bengaluru? Check city-wise air quality comparison - IBTimes India",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeVoyYjRoalhPdGFVazBQTzVHZWdNLWJVVWxmUE5jakhxMnotTUxoQWVnN2Ryc0phaklkd3hkR1VqN0tBQW5ZeVlQWHVYdmQwRWZaSkUwYVpiNHk4OFdYMGlod0daSk9qRjliaVdLT2xTT3pVTkxhLXVHZGVRM1dIOHR2U3dJSlZnMmw5ZVRJUGh4TFZwRVBiTEREOEg2Nzg0aFY2OWxoYUtZTk9KQmFmQzdueFZ4SE1WY1Yw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 11:48:00 GMT",
-      "source": "IBTimes India",
-      "description": "Delhi AQI at 346: How polluted are Mumbai and Bengaluru? Check city-wise air quality comparison IBTimes India",
-      "summary": "Delhi recorded an Air Quality Index of 346, prompting a city-wise air quality comparison with Mumbai and Bengaluru. IBTimes India reported this update on December 22, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T13:25:37.454Z"
+      "summarizedAtIso": "2026-12-23T01:05:02.030Z"
     },
     {
       "id": "title:delhi aqi remains very poor at 328 weak winter winds keep pollution trapped",
@@ -117,17 +90,32 @@
       "summarizedAtIso": "2026-12-22T13:26:16.249Z"
     },
     {
-      "id": "title:delhi recorded 2 43 lakh cases of acute respiratory influenza like illnesses since october 2023 nadda",
-      "title": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda - ET Government",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNy1lVWt2SlhLRGhwRnN5QjE4WjgxOXRfbTlLWjQ0RW9MeHhwNTc3dW43TnlVeXQ1RDB5ZXczSmtwT25pMXhscVA5NjA4STZwRmItQ0pZTGdHd3FNd2pPYm9TYWZXYWQwUDN2cXlJUm5VYk55SlJVOGlIc0ZqTVQ4b0NzWFJyWUhWYS0xa3hxUmJteHlLTDFFSkVjMUZROHB1QWVIUmhfcEV5b2dqU1E5ZnE3dUVDWkxXUzRrUWtncGF3VHdJdFZORkVQVkpvdXRzdW9wRGJoeGstWkxXTVhzekx4Mm1lUkkxTXBtV05HS0l0alZlb1o2U3RsUDJsd0w0WkEtZjlB0gGLAkFVX3lxTE5tV2RlU25oQWxpTWZrc3kwdWFmaGRyYjh0Z0VIZlExLXhaSUZ1ai02MU5KUEIxQ3V0SEVYcXhoQmpmRmtLV3NkLXlTeTd2ZTlhQl9aVGtQRXJfS3BxMGQ1UEk3elEtcDc1b2RPVks2Z0pBYmN2am9Sb192aVNsUW5yR0EzMkROYW90YlFhNDRqbFJRa3diNWJJa181YS14MkIzc3EtLWRzeFZOelBjVFZ0OFFvYm5IOVFHMVVwRVYwSmdyR2ZiVjltaFZCQ0U1SGxrSGsyMmFucXNMaV95RjJnZTFnc0RmVHRGcE84amdyWlRuaWhpenZsYmc3N3NxS3pjX2M0Y2ZRQ2dDaw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 15:09:11 GMT",
-      "source": "ET Government",
-      "description": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda ET Government",
-      "summary": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda ET Government",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
+      "id": "title:delhi pollution refuses to ease aqi at 337 transport tops local sources",
+      "title": "Delhi pollution refuses to ease: AQI at 337, transport tops local sources - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0xaejhBN2VjTndzUFp3QmRKOXQ0TFFZRmZvNURUQ2RZalRVVEtBWG5JTWg2RDZJVFRZeGRFdGU3UU9MT0Z4Q2t1bHpKdTMxY0d4czk4NGJlYVZ6T0pnaXlDbnhSVDByWWZsOFhMb3NhWTJtUTdXZDNqdllKVVdnY2dBZ1YwOG9fQW5zZXU2RnFpUEdrR1Z0MXhQZndJaWxOWXBPUEVqOUh0Mm1zUWNIazNfZ3AtZnIySkVLVUpNYXh0NnJRbktoSFY5TUJVdTlYOFHSAdcBQVVfeXFMTzhEM09MVjdoQzhZaGZUN0dPRmZEZ21fZXFZaGpOYjRIbVRwVGFMVWpMWFpqcnp4MUZWTkkxM1ptNElMOVpNNFlMRHdBZGcxa3VUZHpudjBaRG5MOE1JVlpzSkVpVnV4czluZUtmY3VRZ29wVzdDUFd4Sks3SEZWZTJwdzR3cmlQc3pDQXRQSm1maFp6WTR2TFVoNjd0ZVF0Vk9YWHRBYnpnMUZkY2xjZVBqdTExS1FHY0RfOU1fQ0VhY3NabjFSeUlJdGg1VE5MMjd3V2twQlU?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 02:52:02 GMT",
+      "source": "Business Standard",
+      "description": "Delhi pollution refuses to ease: AQI at 337, transport tops local sources Business Standard",
+      "summary": "Delhi's air pollution has not eased, with the Air Quality Index (AQI) recorded at 337 and transport identified as the top local source of pollution. This update was reported by Business Standard on December 22, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
       "needsVerification": false,
-      "verificationNotes": []
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-22T13:25:16.784Z"
+    },
+    {
+      "id": "title:delhi aqi at 346 how polluted are mumbai and bengaluru check city wise air quality comparison",
+      "title": "Delhi AQI at 346: How polluted are Mumbai and Bengaluru? Check city-wise air quality comparison - IBTimes India",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeVoyYjRoalhPdGFVazBQTzVHZWdNLWJVVWxmUE5jakhxMnotTUxoQWVnN2Ryc0phaklkd3hkR1VqN0tBQW5ZeVlQWHVYdmQwRWZaSkUwYVpiNHk4OFdYMGlod0daSk9qRjliaVdLT2xTT3pVTkxhLXVHZGVRM1dIOHR2U3dJSlZnMmw5ZVRJUGh4TFZwRVBiTEREOEg2Nzg0aFY2OWxoYUtZTk9KQmFmQzdueFZ4SE1WY1Yw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 11:48:00 GMT",
+      "source": "IBTimes India",
+      "description": "Delhi AQI at 346: How polluted are Mumbai and Bengaluru? Check city-wise air quality comparison IBTimes India",
+      "summary": "Delhi recorded an Air Quality Index of 346, prompting a city-wise air quality comparison with Mumbai and Bengaluru. IBTimes India reported this update on December 22, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-22T13:25:37.454Z"
     },
     {
       "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
@@ -144,6 +132,19 @@
         "Unverified number(s) not found in original article: 5."
       ],
       "summarizedAtIso": "2026-12-22T13:26:37.650Z"
+    },
+    {
+      "id": "title:delhi recorded 2 43 lakh cases of acute respiratory influenza like illnesses since october 2023 nadda",
+      "title": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda - ET Government",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNy1lVWt2SlhLRGhwRnN5QjE4WjgxOXRfbTlLWjQ0RW9MeHhwNTc3dW43TnlVeXQ1RDB5ZXczSmtwT25pMXhscVA5NjA4STZwRmItQ0pZTGdHd3FNd2pPYm9TYWZXYWQwUDN2cXlJUm5VYk55SlJVOGlIc0ZqTVQ4b0NzWFJyWUhWYS0xa3hxUmJteHlLTDFFSkVjMUZROHB1QWVIUmhfcEV5b2dqU1E5ZnE3dUVDWkxXUzRrUWtncGF3VHdJdFZORkVQVkpvdXRzdW9wRGJoeGstWkxXTVhzekx4Mm1lUkkxTXBtV05HS0l0alZlb1o2U3RsUDJsd0w0WkEtZjlB0gGLAkFVX3lxTE5tV2RlU25oQWxpTWZrc3kwdWFmaGRyYjh0Z0VIZlExLXhaSUZ1ai02MU5KUEIxQ3V0SEVYcXhoQmpmRmtLV3NkLXlTeTd2ZTlhQl9aVGtQRXJfS3BxMGQ1UEk3elEtcDc1b2RPVks2Z0pBYmN2am9Sb192aVNsUW5yR0EzMkROYW90YlFhNDRqbFJRa3diNWJJa181YS14MkIzc3EtLWRzeFZOelBjVFZ0OFFvYm5IOVFHMVVwRVYwSmdyR2ZiVjltaFZCQ0U1SGxrSGsyMmFucXNMaV95RjJnZTFnc0RmVHRGcE84amdyWlRuaWhpenZsYmc3N3NxS3pjX2M0Y2ZRQ2dDaw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 15:09:11 GMT",
+      "source": "ET Government",
+      "description": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda ET Government",
+      "summary": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda ET Government",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
     }
   ]
 }
