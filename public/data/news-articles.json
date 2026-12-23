@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-23T14:49:15.581Z",
+  "fetchedAtIso": "2026-12-23T20:29:15.717Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -21,18 +21,17 @@
       "summarizedAtIso": "2026-12-23T14:43:35.088Z"
     },
     {
-      "id": "title:not enough bmc hands to monitor aqi",
-      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 07:56:15 GMT",
-      "source": "Mumbai Mirror",
-      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
-      "summary": "There are not enough BMC hands available to monitor the AQI. This was reported by Mumbai Mirror on December 19, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
+      "id": "title:air pollution claimed above 20l lives in india in 2023",
+      "title": "Air pollution claimed above 20L lives in India in 2023 - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUlRqWFhpdExFUHZjN1lOX1lJWXZIWV84QXNfME01Rm4yaXVXRklWbzZsd3lKdEZ0eFZBb2tiaTYzY29rNmxmb0ZzYVhZdlY4cEhCbk5HSjVkWDZiSzJiUUFnZW02ajZYWTRhSkx1aTlsdW5aTThOcHQ1QmZzdFdzN0NGMDRyLVByM3JXa3NpQkpuRW90cWFzZkRCdkNZc1RpOWg3X0xTcUJxcmRYd01yVDNDUUFsWVN6Z2NzOUREcUFTWEo0bXfSAcsBQVVfeXFMT2xJVDE5amlGNjJsdWVzbEQ0OU81LTVKRnJBcmZXMGE0aUY0Ri1sR3A2MEUtaWtvTWh1X01MUXFwdndUODdwRS13VWd5WV9DZ3BPbmluZ01KTVFtcjlya25tbTRjY0NXY2FRTHhTMGx5ZFlDWVczSXF4R3VSdTdtTmQ4WFp6TEhSc1dkNGNqczU4ZnlwMExrWjFBUXo5WUN5YkptbE5nd1BFdUk4YXNXNmlaQjQtTHJvMkRoa29TWkZPVDQ0ZEFhdEEwazA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 19:43:00 GMT",
+      "source": "The Times of India",
+      "description": "Air pollution claimed above 20L lives in India in 2023 The Times of India",
+      "summary": "Air pollution claimed above 20L lives in India in 2023 The Times of India",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
       "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-20T16:44:51.854Z"
+      "verificationNotes": []
     },
     {
       "id": "title:delhi aqi today is delhi running out of clean air aqi remains in very poor category",
@@ -47,6 +46,34 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-23T14:43:37.957Z"
+    },
+    {
+      "id": "title:air pollution killed over 20 lakh people in india in 2023 study",
+      "title": "Air pollution killed over 20 lakh people in India in 2023: study - Madhyamam",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3dwSkNlNmM4MHVrTWVZbGRweGtFSWN6cWVLMHd3azlzMUxGMVEtRGVjVHJKeVJURDdYY2JKc0VaOGt4YWhoZUlnaGxLQzNTNHY5TDVwOFU0aUNWWkU3a2ZwV3lZVnAzRmkyUzJ1WklINElLRktQWENEUnBnbUJkVGh3UWdNdDRmN1NNZlZnLWM5QlVzWnJVa3ZQWXk2X3Ez0gGmAUFVX3lxTE1ZVFM4Nmc2cWhvbmJ4Q3E5NjZVTEJwekJOWFlDemtiaEhaeUlfbTBpc2RvZkRzMHVTb3NTeFNoRUlQbXpmcEl0ZWhkOHdPNU40T3hMQ1hrRW54bHFDVkFPamhDZE9jUDNlMjRxdlE0Q29BLTBObXh2RE5ld3VTT0hROEF2VjM4ZXFkbFlMTHY1dGlZR1B2N21LdXpZTzNtTnNNM1RvWXc?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:23:34 GMT",
+      "source": "Madhyamam",
+      "description": "Air pollution killed over 20 lakh people in India in 2023: study Madhyamam",
+      "summary": "A study found that air pollution killed over 20 lakh people in India in 2023. The report was published by Madhyamam on December 23, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-23T14:45:46.293Z"
+    },
+    {
+      "id": "title:delhi s air quality very poor with 359 aqi likely to turn severe by wednesday",
+      "title": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xPSjgyeFl0X2oxNjFZRjRhbzlob1poc0lsWDlWeUtGRHV1NWVveEJiemJaLVEzeDhtTTg0bUF5bkR4WXlFU0RmWU1QVmd2S0V1OGF2OUlic290VXRoX2NTb0VieWZJMmsydEllZHliYkdVSElzakpuZ3ZhZmlpaUltWG8wRUIyQ0poYllHSnZmUDBIY2FmWE1rRklmX2dMdk5uNndfR1BvU1pvM19BX2ZTUktaRkZscEpCSEZ2QVRRNER5aEhDYjBNOHNZUG5qOHJ6d1Vn0gHcAUFVX3lxTFAyREc3WklBazRPcFFQSHB5aFF4dEJMbjB0cXhIUDZJU3BBc1VpSVhnRFJFMTRTNUxhcGpCcTc2eno3WUE4ZUI5Yk5BZ2YxSGdkdlFyNE05NHc2YVM0U2dYeTFKNVRnUDFnX2E2dGp2a21zaW1zTW95TU1QWUtXTnpvUzJNZ3JhUFNJb3Fxc05LRWFTR2pPOG5IcS1DU2NxaHJjcTZ4ZkVFNnhlWUFTTzU1VjA3blZnQzNkcGYtZU9NUUp5cUVPUWpmdjVTeENKWXY3U0UwUE00WWV3Nlo?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 13:26:04 GMT",
+      "source": "The Hindu",
+      "description": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday The Hindu",
+      "summary": "Delhi's air quality is classified as 'very poor' with an AQI of 359 and is likely to turn 'severe' by Wednesday. This report was published by The Hindu on December 21, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-23T14:45:24.646Z"
     },
     {
       "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
@@ -65,6 +92,19 @@
       "summarizedAtIso": "2026-12-23T14:43:58.744Z"
     },
     {
+      "id": "title:delhi govt cites 2015 study says vehicular emissions open burning dust major pollution sources",
+      "title": "Delhi govt cites 2015 study; says vehicular emissions, open burning, dust major pollution sources - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenVTeEEzM1lRMWgwY3FLY3B6WjAyeS01cFpLYXVIZ1cwQno3bms2RGwyX0JPRFdwd0c5S1ozZFg0ZURFOERUMndTakpHOXlTZ1hfMlVhTksyN213VjU0cEVVSzROSm9QeFFvcEpjY3dsN0F6VFpSYVFaSEZ4X3VPOTRLMDVzR0Y3Q1Etd0lZQWhmWUJuSGx4OC1LTW12UDBrMVE4Mmt6R1dVNWhSS0kxN0cwbTZRSUNqUjc5SEdqSnhnWkdmY2NpVdIBzgFBVV95cUxQb2o1dHhjZ284S3A5VS1CcHhZQXlCQmd2TkVCMUtQenhZQVVyY0pONUZRTGpnQVdpN3NoeW53V1hnM3NSek4yTG41NU1TWXJudV9JUVl1VU9hSWc4UU10eXkyQURFcTVHV0I0R3BQV1IwUzlOVnZSSFlORlcxT0taVjljcVZzdUJabnNKb0gwN2FyZmh6c3ItclVobTRxa0RzTElCTXp0aFRsQV9uR1dkUndYQkRwUEQxcWlSa1p2Q0YxSmFvdVNzN282MWE0QQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:49:13 GMT",
+      "source": "ThePrint",
+      "description": "Delhi govt cites 2015 study; says vehicular emissions, open burning, dust major pollution sources ThePrint",
+      "summary": "Delhi govt cites 2015 study; says vehicular emissions, open burning, dust major pollution sources ThePrint",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
       "id": "title:delhi aqi today pollution stays above 300 as fog and christmas rain loom",
       "title": "Delhi AQI today: Pollution stays above 300 as fog and Christmas rain loom - Open Magazine",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWZmRk9RcEFVdkZVSElFY0V5UXhzWU03SkYwYVRrQ2F6cmdEaGVtWm5rWjJzNG5FRFZBck1ackpaMGhfQ0JFS1NKRjd2SGVjNlA0dnZpczB0bmNCMzdVb29nc05mN1MxUy1SYS0wcFFlNG5wVjdkMDVVOXNIZDhkRzA1b1RiV0V5YkR5MUFXSVlCQXJhVk84c3pubEtlWjJNVl9nMC12T0EwUQ?oc=5",
@@ -77,20 +117,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-23T14:44:19.738Z"
-    },
-    {
-      "id": "title:delhi s air quality very poor with 359 aqi likely to turn severe by wednesday",
-      "title": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xPSjgyeFl0X2oxNjFZRjRhbzlob1poc0lsWDlWeUtGRHV1NWVveEJiemJaLVEzeDhtTTg0bUF5bkR4WXlFU0RmWU1QVmd2S0V1OGF2OUlic290VXRoX2NTb0VieWZJMmsydEllZHliYkdVSElzakpuZ3ZhZmlpaUltWG8wRUIyQ0poYllHSnZmUDBIY2FmWE1rRklmX2dMdk5uNndfR1BvU1pvM19BX2ZTUktaRkZscEpCSEZ2QVRRNER5aEhDYjBNOHNZUG5qOHJ6d1Vn0gHcAUFVX3lxTFAyREc3WklBazRPcFFQSHB5aFF4dEJMbjB0cXhIUDZJU3BBc1VpSVhnRFJFMTRTNUxhcGpCcTc2eno3WUE4ZUI5Yk5BZ2YxSGdkdlFyNE05NHc2YVM0U2dYeTFKNVRnUDFnX2E2dGp2a21zaW1zTW95TU1QWUtXTnpvUzJNZ3JhUFNJb3Fxc05LRWFTR2pPOG5IcS1DU2NxaHJjcTZ4ZkVFNnhlWUFTTzU1VjA3blZnQzNkcGYtZU9NUUp5cUVPUWpmdjVTeENKWXY3U0UwUE00WWV3Nlo?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 13:26:04 GMT",
-      "source": "The Hindu",
-      "description": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday The Hindu",
-      "summary": "Delhi's air quality is classified as 'very poor' with an AQI of 359 and is likely to turn 'severe' by Wednesday. This report was published by The Hindu on December 21, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-23T14:45:24.646Z"
     },
     {
       "id": "title:delhi pollution worsens as aqi crosses 400 mark air turns severely toxic",
@@ -107,44 +133,18 @@
       "summarizedAtIso": "2026-12-23T14:45:35.549Z"
     },
     {
-      "id": "title:air pollution killed over 20 lakh people in india in 2023 study",
-      "title": "Air pollution killed over 20 lakh people in India in 2023: study - Madhyamam",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3dwSkNlNmM4MHVrTWVZbGRweGtFSWN6cWVLMHd3azlzMUxGMVEtRGVjVHJKeVJURDdYY2JKc0VaOGt4YWhoZUlnaGxLQzNTNHY5TDVwOFU0aUNWWkU3a2ZwV3lZVnAzRmkyUzJ1WklINElLRktQWENEUnBnbUJkVGh3UWdNdDRmN1NNZlZnLWM5QlVzWnJVa3ZQWXk2X3Ez0gGmAUFVX3lxTE1ZVFM4Nmc2cWhvbmJ4Q3E5NjZVTEJwekJOWFlDemtiaEhaeUlfbTBpc2RvZkRzMHVTb3NTeFNoRUlQbXpmcEl0ZWhkOHdPNU40T3hMQ1hrRW54bHFDVkFPamhDZE9jUDNlMjRxdlE0Q29BLTBObXh2RE5ld3VTT0hROEF2VjM4ZXFkbFlMTHY1dGlZR1B2N21LdXpZTzNtTnNNM1RvWXc?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:23:34 GMT",
-      "source": "Madhyamam",
-      "description": "Air pollution killed over 20 lakh people in India in 2023: study Madhyamam",
-      "summary": "A study found that air pollution killed over 20 lakh people in India in 2023. The report was published by Madhyamam on December 23, 2026.",
+      "id": "title:delhi s air quality remains poor as ashok vihar reports aqi of 401",
+      "title": "Delhi’s Air Quality Remains Poor as Ashok Vihar Reports AQI of 401 - The CSR Journal",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOakF4YWc0MWZmWkJHNE0xS2VDODhCaDRqX0tTM0drZTh1TDZsTmtqQjU2NFk3N0EtQjlaVXJSTTRkQ1Jvc1dIckxXS2QtdjJ1OEM0c191VVdCSzhxSVZxQnVLVjN1MzdVRTNUS3ljOU9TTGtELUQ5Z3FUUHIzdVRHX3RRaEstVS0zUkJaMGJ6R0MwY09jQ2IyaGFlQzBXN1Y1NGRvZ090YXFaOWFybWhpYjc4bDYydUhXZkI3WDZxNzlKN0hoXzhhZ3UyZFB1VWlqdXN4VXZDbExOZ0xoNzUtMzRydmdzOTdGX19IVGRLekpBX2FPZ3kxazdnUU9wcVFmUWc?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 20:13:20 GMT",
+      "source": "The CSR Journal",
+      "description": "Delhi’s Air Quality Remains Poor as Ashok Vihar Reports AQI of 401 The CSR Journal",
+      "summary": "Delhi’s air quality remains poor as Ashok Vihar reports an AQI of 401. This was reported by The CSR Journal on December 23, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-23T14:45:46.293Z"
-    },
-    {
-      "id": "title:exclusive sufiya sufi shares how she trains during delhi s winter pollution and high altitude challenges",
-      "title": "Exclusive | Sufiya Sufi Shares How She Trains During Delhi's Winter Pollution And High-Altitude Challenges - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMi1qYVA3SlFCT1JLdEJWOXM5M2RiS2dqTDRnX1hzbTBDSElhMjJDS0I5akoxQTlveURMQUxyUjZxQmo3a2xXR3BMLWJLVWtlUWFoWGFKVEhRc2VwTWpBREhBLUt4Q2hkRjZXMzBNcUJTM25TSXFYbE1OS0xkaXBBTHRNX0dMMzZNZ2RYTkZqV1ZXNkJBdDROZXpPaWJmVkktc0lmb2NpMkhYWW5YcjkyT0hna0dtRl9ROGxlR1pkdDItd291QzE2QzNxNlExS2NmTFlSb1RTNFJnejF4eDR2ZEhB?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:50:17 GMT",
-      "source": "NDTV",
-      "description": "Exclusive | Sufiya Sufi Shares How She Trains During Delhi's Winter Pollution And High-Altitude Challenges NDTV",
-      "summary": "Exclusive | Sufiya Sufi Shares How She Trains During Delhi's Winter Pollution And High-Altitude Challenges NDTV",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
-    },
-    {
-      "id": "title:delhi s children can breathe clean air says environment minister as pollution levels remain high",
-      "title": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High - TheWire.in",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRFdqRUhFc3lDaHZRbzRKVWxTc09Vb2tfeWpmakJFVTNBWDhRRUJTdGpfQk9nejZxNVpzajY2SFF6U2VjZnJvZTd1VHJhc2tSOVJVd2ctY3V5VmNIdXFLcVBpZUdmbGxkZ25yR3kyWktRQmNFMnBVZ0VXaGRlZ19ZY2JxODZkQWFjaWZBVHpIQnlSbGlPaS1EV2ltYXRFZlEwemUzVDlYam5zZlNQMGsyTXBqWDctcWdkbFZIU3NJWWhkdzhzcTNmUk5YQlRwa0tuUUE?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "source": "TheWire.in",
-      "description": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High TheWire.in",
-      "summary": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High TheWire.in",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
+      "summarizedAtIso": "2026-12-23T20:29:15.466Z"
     }
   ]
 }
