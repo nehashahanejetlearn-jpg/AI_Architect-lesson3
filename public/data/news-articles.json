@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-24T08:30:21.123Z",
+  "fetchedAtIso": "2026-12-24T16:06:37.866Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -63,20 +63,6 @@
       "summarizedAtIso": "2026-12-23T14:45:24.646Z"
     },
     {
-      "id": "title:dense fog blankets delhi as air quality remains very poor igi airport warns of flight disruptions",
-      "title": "Dense fog blankets Delhi as air quality remains 'very poor'; IGI airport warns of flight disruptions - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONk40Rzc0NzRkRUZVSzRDb0JaeS1qZkdISXFXdWtmOE9ZMERMOTZSSTJXMUlYQ0MteWNRSjBrbkVPWm9UQ2FaOWt6RFdDMW1VaGhnV2MyX3BzckFJUU4tU3lnVmlVTUExY2JpcEhmdXZOVTRmTmNtMktyR3F6NFF5V0Nha25WRDQ4QUs3Nm45NnVrUHh1MDdJYkxsdjVWMTNJdnYtNzBPTzhlU3V0RVUzVTV5VVhaelRIRkoxczRUdzZicWtaZUpGMURCSTU2ZWN4eXpvaUdza0lZZ3dvODN4dUdwblBEYklubGNn0gH4AUFVX3lxTE9iOFQ5WlR3anh6dEJBekFOZlJ5MW5CMmpGNGpma0FLb0Z0SmVwS21LZ2JKeHFLREo1TzNGQlJnQ2g1aEhEb1QwSURlQUMzVWRtYUdDdEdXbjRPM3JVc2VtODEyMk5wZGlkQjVxdGVMNmJZanJCZmRCOERUbVZXcmFyY1JtNzk2aURvVmNrT0c0U1lQRFNQNXBqLXktSlRHcnFCYTI5T1pTWmdZTFdnTll0a3M2SjU3aGVNWjU1aDNKN28xUDJWTzNlSU13V1NSdHFRX2dhZjFVWHlFLVJnam5WSDlmb0VwaUJwN0FXVlVHN290M1ljM0E0?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 03:57:22 GMT",
-      "source": "The New Indian Express",
-      "description": "Dense fog blankets Delhi as air quality remains 'very poor'; IGI airport warns of flight disruptions The New Indian Express",
-      "summary": "Dense fog blanketed Delhi while air quality remained 'very poor', prompting IGI airport to warn of flight disruptions. The New Indian Express reported this on December 24, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-24T08:21:15.271Z"
-    },
-    {
       "id": "title:dense fog disrupts delhi flights trains aqi hits 367",
       "title": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 - Deccan Chronicle",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMk81T2E5SENlYnhXU0NzYmZZeVpEaC1mdnRnWXZZZFIwSk42cVBacEl2NmZrSlc0M1pYUjhiU24xdEE3N2tXb3V4OUdtZWw0ekF6R0FwQnlZajltLXlHc2xtalRpZlFWQl9CN3dXbm9SZWdFbTVkYXRBMEpxOGpXc3pWVllUMGlOcFdvQlhJRm5BV1dTLVp1Vno5M2IwNFNpbnVSSDY5c2RQRVQxRkxndEQwWkF1UdIBuwFBVV95cUxOYXh4RVhDaHF6Q3pqRnNscllPM0NfZHBDbGhyb1luR3dyVEtadXN0NERDRkY3UXRxQVUwcDAzeFRKTG5JWVRZQTZ6OVJVV0Fod3JfYm15UWh2LUNqTDRQSXlZUlExUm1LUE5reUdFVG1KUmhzcGpaWk5sNkxfN2FTY01NTDY4SWlibmVxZTRlSDI1LURtN3VLeG0xNlEzaW5MNmFjZUNNYTBVUUdRREg3a3IwcHIyUTVLVG9Z?oc=5",
@@ -93,7 +79,7 @@
     {
       "id": "title:delhi on red alert for dense fog aqi hits 372 as 25 stations record severe pollution",
       "title": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkhrRjMzY1JvX2daSUtjVm14a2dEUEV2SFpXQlFkTDV5ZXEyQzUzZGlzLVFJZmVQSUZPa3A0NEpsWDRlNzRJOXZnVzA5dzRxUk9FVnR6MWRzTVBLWEJvTEtfY0lOR0FjcUM4NzFxbmYxbU91RmtMMUpoSWttWlJxQjRPUkpfLW9IN1ZSeW0wVFNLbWRjYXl0ckpDQ0lwSEZsQlR1Q1g3bGVsY1hrR0tCU041eHNVUVhkUmQ2cHc2bVRJYTNvd2t30gHMAUFVX3lxTE9qbEJvTXdUSXRmNmxXVU5RSGZNRV9NbFlxTUlLYllkcWpaMjM5UFdjRDMwaloyZlBZU1dJcUtQcVVWM29hc1MtZHU4Z0d4M3JxaU5jX0RxZE5MM2d1TFlTZUFHTWI5MHFGTFBQckJCZGZDMDNhNmZpZXZxaVZCNXgtTEZ4MzhkSlJ3R0ZEWVcwbzhuQnFyY3JLQlk2WXV0UG51cDhIX0ZkU3Q2T1N1NzdPVndoZGo3RVdobEpQSEpMZmNVZDAxV3BybXFIdg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkhrRjMzY1JvX2daSUtjVm14a2dEUEV2SFpXQlFkTDV5ZXEyQzUzZGlzLVFJZmVQSUZPa3A0NEpsWDRlNzRJOXZnVzA5dzRxUk9FVnR6MWRzTVBLWEJvTEtfY0lOR0FjcUM4NzFxbmYxbU91RmtMMUpoSWttWlJxQjRPUkpfLW9IN1ZSeW0wVFNLbWRjYXl0ckpDQ0lwSEZsQlR1Q1g3bGVsY1hrR0tCU041eHNVUVhkUmQ2cHc2bVRJYTNvd2t3?oc=5",
       "pubDate": "Thu, 24 Dec 2026 05:44:50 GMT",
       "source": "CNBC TV18",
       "description": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution CNBC TV18",
@@ -103,6 +89,36 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-24T08:26:58.816Z"
+    },
+    {
+      "id": "title:dense fog blankets delhi as air quality remains very poor igi airport warns of flight disruptions",
+      "title": "Dense fog blankets Delhi as air quality remains 'very poor'; IGI airport warns of flight disruptions - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONk40Rzc0NzRkRUZVSzRDb0JaeS1qZkdISXFXdWtmOE9ZMERMOTZSSTJXMUlYQ0MteWNRSjBrbkVPWm9UQ2FaOWt6RFdDMW1VaGhnV2MyX3BzckFJUU4tU3lnVmlVTUExY2JpcEhmdXZOVTRmTmNtMktyR3F6NFF5V0Nha25WRDQ4QUs3Nm45NnVrUHh1MDdJYkxsdjVWMTNJdnYtNzBPTzhlU3V0RVUzVTV5VVhaelRIRkoxczRUdzZicWtaZUpGMURCSTU2ZWN4eXpvaUdza0lZZ3dvODN4dUdwblBEYklubGNn0gH4AUFVX3lxTE9iOFQ5WlR3anh6dEJBekFOZlJ5MW5CMmpGNGpma0FLb0Z0SmVwS21LZ2JKeHFLREo1TzNGQlJnQ2g1aEhEb1QwSURlQUMzVWRtYUdDdEdXbjRPM3JVc2VtODEyMk5wZGlkQjVxdGVMNmJZanJCZmRCOERUbVZXcmFyY1JtNzk2aURvVmNrT0c0U1lQRFNQNXBqLXktSlRHcnFCYTI5T1pTWmdZTFdnTll0a3M2SjU3aGVNWjU1aDNKN28xUDJWTzNlSU13V1NSdHFRX2dhZjFVWHlFLVJnam5WSDlmb0VwaUJwN0FXVlVHN290M1ljM0E0?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 03:57:22 GMT",
+      "source": "The New Indian Express",
+      "description": "Dense fog blankets Delhi as air quality remains 'very poor'; IGI airport warns of flight disruptions The New Indian Express",
+      "summary": "Dense fog blanketed Delhi while air quality remained 'very poor', prompting IGI airport to warn of flight disruptions. The New Indian Express reported this on December 24, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-24T08:21:15.271Z"
+    },
+    {
+      "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "source": "BBC",
+      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC",
+      "summary": "Residents say the air in their city has become so toxic that they now limit the time their three-year-old spends outside. This report was published by the BBC on December 5, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 5."
+      ],
+      "summarizedAtIso": "2026-12-24T08:30:20.873Z"
     },
     {
       "id": "title:parl panel pulls up centre over air pollution safeguards reiterates demand for gst cut on air purifiers india news",
@@ -121,34 +137,18 @@
       "summarizedAtIso": "2026-12-24T08:27:44.766Z"
     },
     {
-      "id": "title:delhi s air quality remains very poor with aqi at 319 imd forecasts fog the business guardian newspaper",
-      "title": "Delhi's air quality remains 'very poor' with AQI at 319, IMD forecasts fog | The Business Guardian - newspaper - Magzter",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlRCc1hlM2p3LTEtOWEyS2hIU1oyeFR3ZElwMWVyQV9YWnBRVU9WS0lhd29panRyREJxbk4xcVN0YV9DblVldnRiXzE5azgxaHZVWTdyR0ZkVlZZdy1OQXZ5WndFZmloVnFoVWRINWZmWVJEMDBiQ01RZGlKS01pdVhGTXZybk80MmVXWXE1S3g5ZEs0Q1VfRkkyTC12LWFkX3oyYy11NU5SMExsVDVzallnZU95eUFVTnhXTTVrWWktOGFpaV9Bd005am9jcGs?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 01:55:00 GMT",
-      "source": "Magzter",
-      "description": "Delhi's air quality remains 'very poor' with AQI at 319, IMD forecasts fog | The Business Guardian - newspaper Magzter",
-      "summary": "Delhi's air quality remains in the 'very poor' category with an AQI of 319, while the IMD has forecast fog. This was reported by Magzter, featuring The Business Guardian newspaper, on December 24, 2026.",
+      "id": "title:caqm discusses measures to curb air pollution in delhi ncr",
+      "title": "CAQM discusses measures to curb air pollution in Delhi-NCR - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0JLaWhNVEN0YTJPc1B5VUFzOFpyM0xfZzIzaWZfN2F4eS1hOGdSZkM4R0pWT2xTZ0tzWjhCVnl6dXZPNkp3WWIzNGJ3N09mYnBLVE1VLXBhS3VZRU5GWWZWSEtwaDcydlFYOXgxZ1NGQm5oaFZQenE5X2VqeWE0X2FNUF9iMk5EeEtoLU50SHgtVzRjdGVmLdIBngFBVV95cUxPd1d5ZmRiWHZvWmg3Y01ORFhJZ0p3enJpY25mc2QwMzRjdmY5OVkzaldCNVl6SlVqWklnZUUzZlpfd1JHWWV3MmZjVDBkTWx0VE5NODdfakhyRnQtRkRwVFE0RHVIby1RLUZYMEJPYmtHYTRoQkpnRnJKWUVzRngyTGNpcXhNcG0yTzlnd1ZRWnMtc2Y3Mmt1YkhCN1J2UQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 12:47:03 GMT",
+      "source": "ThePrint",
+      "description": "CAQM discusses measures to curb air pollution in Delhi-NCR ThePrint",
+      "summary": "The CAQM discussed measures to curb air pollution in Delhi-NCR. This report was published by ThePrint on December 22, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-24T08:28:41.687Z"
-    },
-    {
-      "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "BBC",
-      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC",
-      "summary": "Residents say the air in their city has become so toxic that they now limit the time their three-year-old spends outside. This report was published by the BBC on December 5, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 5."
-      ],
-      "summarizedAtIso": "2026-12-24T08:30:20.873Z"
+      "summarizedAtIso": "2026-12-24T16:06:37.616Z"
     }
   ]
 }
