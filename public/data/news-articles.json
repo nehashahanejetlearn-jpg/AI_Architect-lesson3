@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-23T20:29:15.717Z",
+  "fetchedAtIso": "2026-12-24T01:13:36.243Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -34,18 +34,18 @@
       "verificationNotes": []
     },
     {
-      "id": "title:delhi aqi today is delhi running out of clean air aqi remains in very poor category",
-      "title": "Delhi AQI Today: Is Delhi Running Out of Clean Air? AQI Remains in Very Poor Category - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSnZFcUY1ZGs0cUZfaXBCRzRjT3ZnbjVLaTU2akRIRTVXd1FxOGVZSXNDRGYxR0JsTUlUb2lHWmQxOXl4ZlRYeFUyUEpjenFKOXZHLWl1Sk1tVXJhQmtwTFlNRi1WeEtSX3VqX21Uc210WTlYaWfSAXtBVV95cUxNZUZKNGdYVDVOQ0xURmZReXF6UHN0Tm1aR1hpUlU3eTFwMEFLOEdaNTJjdmNZX1VlX1NMY0lZTDJISGtWZWs2MV96ZU9xYlk0S2VoRjZheTBnaUwzZjg5UHpwYjBHUHhZRnQwRzhwa0xLNXY3aUQ4Vnhwbjg?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 02:27:03 GMT",
-      "source": "Dynamite News",
-      "description": "Delhi AQI Today: Is Delhi Running Out of Clean Air? AQI Remains in Very Poor Category Dynamite News",
-      "summary": "Delhi's AQI remains in the very poor category, raising the question of whether Delhi is running out of clean air. Dynamite News reported this on December 23, 2026.",
+      "id": "title:delhi s air quality very poor with 359 aqi likely to turn severe by wednesday",
+      "title": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xPSjgyeFl0X2oxNjFZRjRhbzlob1poc0lsWDlWeUtGRHV1NWVveEJiemJaLVEzeDhtTTg0bUF5bkR4WXlFU0RmWU1QVmd2S0V1OGF2OUlic290VXRoX2NTb0VieWZJMmsydEllZHliYkdVSElzakpuZ3ZhZmlpaUltWG8wRUIyQ0poYllHSnZmUDBIY2FmWE1rRklmX2dMdk5uNndfR1BvU1pvM19BX2ZTUktaRkZscEpCSEZ2QVRRNER5aEhDYjBNOHNZUG5qOHJ6d1Vn0gHcAUFVX3lxTFAyREc3WklBazRPcFFQSHB5aFF4dEJMbjB0cXhIUDZJU3BBc1VpSVhnRFJFMTRTNUxhcGpCcTc2eno3WUE4ZUI5Yk5BZ2YxSGdkdlFyNE05NHc2YVM0U2dYeTFKNVRnUDFnX2E2dGp2a21zaW1zTW95TU1QWUtXTnpvUzJNZ3JhUFNJb3Fxc05LRWFTR2pPOG5IcS1DU2NxaHJjcTZ4ZkVFNnhlWUFTTzU1VjA3blZnQzNkcGYtZU9NUUp5cUVPUWpmdjVTeENKWXY3U0UwUE00WWV3Nlo?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 13:26:04 GMT",
+      "source": "The Hindu",
+      "description": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday The Hindu",
+      "summary": "Delhi's air quality is classified as 'very poor' with an AQI of 359 and is likely to turn 'severe' by Wednesday. This report was published by The Hindu on December 21, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-23T14:43:37.957Z"
+      "summarizedAtIso": "2026-12-23T14:45:24.646Z"
     },
     {
       "id": "title:air pollution killed over 20 lakh people in india in 2023 study",
@@ -62,18 +62,17 @@
       "summarizedAtIso": "2026-12-23T14:45:46.293Z"
     },
     {
-      "id": "title:delhi s air quality very poor with 359 aqi likely to turn severe by wednesday",
-      "title": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xPSjgyeFl0X2oxNjFZRjRhbzlob1poc0lsWDlWeUtGRHV1NWVveEJiemJaLVEzeDhtTTg0bUF5bkR4WXlFU0RmWU1QVmd2S0V1OGF2OUlic290VXRoX2NTb0VieWZJMmsydEllZHliYkdVSElzakpuZ3ZhZmlpaUltWG8wRUIyQ0poYllHSnZmUDBIY2FmWE1rRklmX2dMdk5uNndfR1BvU1pvM19BX2ZTUktaRkZscEpCSEZ2QVRRNER5aEhDYjBNOHNZUG5qOHJ6d1Vn0gHcAUFVX3lxTFAyREc3WklBazRPcFFQSHB5aFF4dEJMbjB0cXhIUDZJU3BBc1VpSVhnRFJFMTRTNUxhcGpCcTc2eno3WUE4ZUI5Yk5BZ2YxSGdkdlFyNE05NHc2YVM0U2dYeTFKNVRnUDFnX2E2dGp2a21zaW1zTW95TU1QWUtXTnpvUzJNZ3JhUFNJb3Fxc05LRWFTR2pPOG5IcS1DU2NxaHJjcTZ4ZkVFNnhlWUFTTzU1VjA3blZnQzNkcGYtZU9NUUp5cUVPUWpmdjVTeENKWXY3U0UwUE00WWV3Nlo?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 13:26:04 GMT",
-      "source": "The Hindu",
-      "description": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday The Hindu",
-      "summary": "Delhi's air quality is classified as 'very poor' with an AQI of 359 and is likely to turn 'severe' by Wednesday. This report was published by The Hindu on December 21, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
+      "id": "title:delhi air turns very poor at 395 is winter pollution worsening",
+      "title": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm52NWg5VVA3NDR0UmwtUW1iem8wcFRYYzg0ZlN5U3ZzTVplMTNyWUZUR1BXcTZsOXhyZXgzcEFnTGtJSnlYaW12RXpESTBSSzdyN2Y4RVJVZENNUUhsSDdKOXpYaGFkamdrLWxydjhGTHlmRmtkS2E2aEVJZVhobi11NzU3MXYxN3l6bWhSdnpLVHdDT21qZFRYN1M?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 05:08:04 GMT",
+      "source": "Open Magazine",
+      "description": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
+      "summary": "Delhi Air Turns ‘Very Poor’ at 395: Is Winter Pollution Worsening? Open Magazine",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
       "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-23T14:45:24.646Z"
+      "verificationNotes": []
     },
     {
       "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
@@ -92,6 +91,20 @@
       "summarizedAtIso": "2026-12-23T14:43:58.744Z"
     },
     {
+      "id": "title:delhi aqi today is delhi running out of clean air aqi remains in very poor category",
+      "title": "Delhi AQI Today: Is Delhi Running Out of Clean Air? AQI Remains in Very Poor Category - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSnZFcUY1ZGs0cUZfaXBCRzRjT3ZnbjVLaTU2akRIRTVXd1FxOGVZSXNDRGYxR0JsTUlUb2lHWmQxOXl4ZlRYeFUyUEpjenFKOXZHLWl1Sk1tVXJhQmtwTFlNRi1WeEtSX3VqX21Uc210WTlYaWfSAXtBVV95cUxNZUZKNGdYVDVOQ0xURmZReXF6UHN0Tm1aR1hpUlU3eTFwMEFLOEdaNTJjdmNZX1VlX1NMY0lZTDJISGtWZWs2MV96ZU9xYlk0S2VoRjZheTBnaUwzZjg5UHpwYjBHUHhZRnQwRzhwa0xLNXY3aUQ4Vnhwbjg?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 02:27:03 GMT",
+      "source": "Dynamite News",
+      "description": "Delhi AQI Today: Is Delhi Running Out of Clean Air? AQI Remains in Very Poor Category Dynamite News",
+      "summary": "Delhi's AQI remains in the very poor category, raising the question of whether Delhi is running out of clean air. Dynamite News reported this on December 23, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-23T14:43:37.957Z"
+    },
+    {
       "id": "title:delhi govt cites 2015 study says vehicular emissions open burning dust major pollution sources",
       "title": "Delhi govt cites 2015 study; says vehicular emissions, open burning, dust major pollution sources - ThePrint",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenVTeEEzM1lRMWgwY3FLY3B6WjAyeS01cFpLYXVIZ1cwQno3bms2RGwyX0JPRFdwd0c5S1ozZFg0ZURFOERUMndTakpHOXlTZ1hfMlVhTksyN213VjU0cEVVSzROSm9QeFFvcEpjY3dsN0F6VFpSYVFaSEZ4X3VPOTRLMDVzR0Y3Q1Etd0lZQWhmWUJuSGx4OC1LTW12UDBrMVE4Mmt6R1dVNWhSS0kxN0cwbTZRSUNqUjc5SEdqSnhnWkdmY2NpVdIBzgFBVV95cUxQb2o1dHhjZ284S3A5VS1CcHhZQXlCQmd2TkVCMUtQenhZQVVyY0pONUZRTGpnQVdpN3NoeW53V1hnM3NSek4yTG41NU1TWXJudV9JUVl1VU9hSWc4UU10eXkyQURFcTVHV0I0R3BQV1IwUzlOVnZSSFlORlcxT0taVjljcVZzdUJabnNKb0gwN2FyZmh6c3ItclVobTRxa0RzTElCTXp0aFRsQV9uR1dkUndYQkRwUEQxcWlSa1p2Q0YxSmFvdVNzN282MWE0QQ?oc=5",
@@ -103,34 +116,6 @@
       "verificationStatus": "not_checked",
       "needsVerification": false,
       "verificationNotes": []
-    },
-    {
-      "id": "title:delhi aqi today pollution stays above 300 as fog and christmas rain loom",
-      "title": "Delhi AQI today: Pollution stays above 300 as fog and Christmas rain loom - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWZmRk9RcEFVdkZVSElFY0V5UXhzWU03SkYwYVRrQ2F6cmdEaGVtWm5rWjJzNG5FRFZBck1ackpaMGhfQ0JFS1NKRjd2SGVjNlA0dnZpczB0bmNCMzdVb29nc05mN1MxUy1SYS0wcFFlNG5wVjdkMDVVOXNIZDhkRzA1b1RiV0V5YkR5MUFXSVlCQXJhVk84c3pubEtlWjJNVl9nMC12T0EwUQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:10:17 GMT",
-      "source": "Open Magazine",
-      "description": "Delhi AQI today: Pollution stays above 300 as fog and Christmas rain loom Open Magazine",
-      "summary": "Pollution in Delhi stays above 300 as fog and Christmas rain loom. Open Magazine reported this update on December 23, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-23T14:44:19.738Z"
-    },
-    {
-      "id": "title:delhi pollution worsens as aqi crosses 400 mark air turns severely toxic",
-      "title": "Delhi pollution worsens as AQI crosses 400 mark, air turns severely toxic - India Today",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdDVNcnVvWXFEYUt5eDhkSERvMGxJa1N1SkkwdWtXRGVUTi1ITmFlUFJFWE1oSURFQmFsUXpSb1loOVNMTlRIVk9hUjExNXVQei11UWpQZV9takhoMzUtMVlDdXNzeFFCUXNjVk5Ub1pvcU1FT1k2NnVibXNKc0R6Z3BqUGRtTG5FY0lnV1BzNVB1aUlMNW80MjZhUThfOFRfRDZOZ2FhTVA0YWhNR2xlZEZBX1VVdVN6cXhabg?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 05:57:51 GMT",
-      "source": "India Today",
-      "description": "Delhi pollution worsens as AQI crosses 400 mark, air turns severely toxic India Today",
-      "summary": "Pollution in Delhi has worsened as the Air Quality Index (AQI) crossed the 400 mark, making the air severely toxic. India Today reported this update on December 23, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-23T14:45:35.549Z"
     },
     {
       "id": "title:delhi s air quality remains poor as ashok vihar reports aqi of 401",
@@ -145,6 +130,19 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-23T20:29:15.466Z"
+    },
+    {
+      "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "source": "BBC",
+      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC",
+      "summary": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
     }
   ]
 }
