@@ -2,10 +2,24 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-25T10:02:53.226Z",
+  "fetchedAtIso": "2026-12-25T17:00:52.549Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "id": "title:static for days near zero logically impossible researcher flags anomalies in delhi air pollution data",
+      "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 16:46:14 GMT",
+      "source": "TheWire.in",
+      "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in",
+      "summary": "A researcher has flagged anomalies in Delhi air pollution data, describing the readings as static for days, near-zero, and logically impossible. TheWire.in reported this on December 25, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-25T17:00:46.847Z"
+    },
     {
       "id": "title:delhi air remains very poor at 358 17 stations record severe aqi",
       "title": "Delhi air remains 'very poor' at 358; 17 stations record severe AQI - Business Standard",
@@ -63,34 +77,6 @@
       "summarizedAtIso": "2026-12-24T08:20:15.071Z"
     },
     {
-      "id": "title:video from heatwaves to toxic air how extreme weather shook india in 2026",
-      "title": "Video | From Heatwaves To Toxic Air: How Extreme Weather Shook India In 2026 - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMEh6UlRoajJJTlVsOW9aWDVkX3FWREtGVnlQdDNhZlhmSm5jSkFWZXZmcTh5QkxIZzRzMzhWRnhiRHFuNzNqVFVMU3RkY2ZSMktFdHJEN0ViZEY1c3puMzc1LVowVndzU3lJNE0wdS1UVWJHNGdRdFN3d25GUkg0a0tpeURyZkl0bWh4Q1pvV3F0djROS0x4b1hRSnVmWExNZ3Bmeg?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 08:42:20 GMT",
-      "source": "NDTV",
-      "description": "Video | From Heatwaves To Toxic Air: How Extreme Weather Shook India In 2026 NDTV",
-      "summary": "A video examines how extreme weather, from heatwaves to toxic air, shook India in 2026. The report was published by NDTV on December 25, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-25T09:54:24.074Z"
-    },
-    {
-      "id": "title:delhi s pollution tracking network raises questions as monitors report identical readings for days near",
-      "title": "Delhi's pollution tracking network raises questions as monitors report identical readings for days, near- - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOSmlLcG83X1FkWmhiZk43SkVJWEVSWEZPMENvZlBwNktZQzFOZHpIRnlZbWtLdjc2Vy1yWlZ3b21Yb2g1RDQ4N0tUMkJkNnA3NDdQdjVwUktQWlhqcFdYLXFQaWxrTkREb0lmbXVFU2xJMDgxV2NJSldZMXVwV0FDU2N3eEkzMFNKYTg4UzRoWnY2OTFudkVJTkRMMVF4bVcwX1hlWnhZMXpzaFNTMHJ4RERabjFSS3VyRmRqaEgxeDJzNXRNcndLRnl6eFZSUThBcEhESFBGUDJHV01QUmNMSzduRElwS04xc2drSU04UGVBY291aTNZbVZzaHdmdFk3eG9ZYXlqU2pETFJwQkRXU1I1R1Zhd0FlMUtFdlFNbXJpUkV0d0NMSWRIN2NnR3diVWNvSUJYbFFnenpicy1tUWhUZVk1MkVwSE12c3lXQ09qeVBCM1dYOEVPNEzSAeICQVVfeXFMT01mRVZaX0dNTTAybWc1RjdMQWxnYThlUnlTZEVscFFGZF9qc0VqUnpNT3oxaXF4VF9ySXNiTWVzYmJ1MHBsUk5wZFZJeUJvck8xWndFMEJzTGk1czA3TWN6X3VDRk1rRHBOWXVWZS1WTzlJZGlOWDZGMklHOEU1UlNSR2pFMHRBaXR5aHVzZXNMT05aanU1eFBZZm91TXE3NEw4bDBsV0JlcGRpSnVPOVJnVG5TaWJuUGFzQW5SV2Z3NEp1WGdnZkJ4UDJ6RFVTLXJUU3BaQW5vZ05TUmxMYVR0alpHbk1seU5XU2o2S3FNZUZMZHBfbmJWaXlLUGNZSHgyb3BKU21uclRqaG1fVHJoSnkzc05BdTdOdko2M3UzN1NsNFVUVVUybW1nRk9CZkNkZld3UXpJX2hzdFNVVGdBaW5neGVnWW1peTd6aHQ3U0RCUDc4Zlo1R2N6Zk5ya1hn?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 09:33:00 GMT",
-      "source": "The Times of India",
-      "description": "Delhi's pollution tracking network raises questions as monitors report identical readings for days, near- The Times of India",
-      "summary": "Delhi's pollution tracking network has raised questions after monitors reported identical readings for days. The Times of India reported this on December 25, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-25T09:55:21.465Z"
-    },
-    {
       "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
       "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
@@ -107,32 +93,18 @@
       "summarizedAtIso": "2026-12-24T08:30:20.873Z"
     },
     {
-      "id": "title:delhi public toilets face safai karamchari shortage cag",
-      "title": "Delhi public toilets face safai karamchari shortage: CAG - Mathrubhumi English",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0FRUG5xQ1FqRzJZZ01VeW5HaUR5QUFoVURBTnVyTGh1eWZHSm1paktMTDd4VUZmYVViN2tQMlFDNzVwT3FLSWhCSzNMQmhGdlZKR1lvd09GSEZSM1JlbHVpaXpyVEloQkxNY2kxMmt4VV83eUg5SkZ2dkVPMUYxc3B2NGw4bzJUMllYN2cxYjRMYW9MNGhlaUo0Vk51ZzRwSGNvWndvSmlqcDljTmY3aktmWVRvZ9IBuwFBVV95cUxNNnlEZVl3RTNxRGxITzNDMFhsX1V0dnBSS1FCRDNlLU5uY0VITF9mcE00Ul9rdkhrUUVfS3NFNXNRTW5TRjQtVzd0OGpBN2wxQ05HTjIwOWJEbU1rdFo4cGlBRENRWnhqeC0wS196Zy1WUGtWNGpOUTE1Rk9YdU5obmJPcmZSazY5M1preDNoT1Q3VWI1bldfQm9aSUFUcXcxamMtOFZmRXNNXy1JTVVacS13dEdvVl9jaVRN?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 09:35:46 GMT",
-      "source": "Mathrubhumi English",
-      "description": "Delhi public toilets face safai karamchari shortage: CAG Mathrubhumi English",
-      "summary": "Public toilets in Delhi are facing a shortage of safai karamcharis, according to the CAG. Mathrubhumi English reported this on December 25, 2026.",
+      "id": "title:delhi s pollution tracking network raises questions as monitors report identical readings for days near",
+      "title": "Delhi's pollution tracking network raises questions as monitors report identical readings for days, near- - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOSmlLcG83X1FkWmhiZk43SkVJWEVSWEZPMENvZlBwNktZQzFOZHpIRnlZbWtLdjc2Vy1yWlZ3b21Yb2g1RDQ4N0tUMkJkNnA3NDdQdjVwUktQWlhqcFdYLXFQaWxrTkREb0lmbXVFU2xJMDgxV2NJSldZMXVwV0FDU2N3eEkzMFNKYTg4UzRoWnY2OTFudkVJTkRMMVF4bVcwX1hlWnhZMXpzaFNTMHJ4RERabjFSS3VyRmRqaEgxeDJzNXRNcndLRnl6eFZSUThBcEhESFBGUDJHV01QUmNMSzduRElwS04xc2drSU04UGVBY291aTNZbVZzaHdmdFk3eG9ZYXlqU2pETFJwQkRXU1I1R1Zhd0FlMUtFdlFNbXJpUkV0d0NMSWRIN2NnR3diVWNvSUJYbFFnenpicy1tUWhUZVk1MkVwSE12c3lXQ09qeVBCM1dYOEVPNEzSAeICQVVfeXFMT01mRVZaX0dNTTAybWc1RjdMQWxnYThlUnlTZEVscFFGZF9qc0VqUnpNT3oxaXF4VF9ySXNiTWVzYmJ1MHBsUk5wZFZJeUJvck8xWndFMEJzTGk1czA3TWN6X3VDRk1rRHBOWXVWZS1WTzlJZGlOWDZGMklHOEU1UlNSR2pFMHRBaXR5aHVzZXNMT05aanU1eFBZZm91TXE3NEw4bDBsV0JlcGRpSnVPOVJnVG5TaWJuUGFzQW5SV2Z3NEp1WGdnZkJ4UDJ6RFVTLXJUU3BaQW5vZ05TUmxMYVR0alpHbk1seU5XU2o2S3FNZUZMZHBfbmJWaXlLUGNZSHgyb3BKU21uclRqaG1fVHJoSnkzc05BdTdOdko2M3UzN1NsNFVUVVUybW1nRk9CZkNkZld3UXpJX2hzdFNVVGdBaW5neGVnWW1peTd6aHQ3U0RCUDc4Zlo1R2N6Zk5ya1hn?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 09:33:00 GMT",
+      "source": "The Times of India",
+      "description": "Delhi's pollution tracking network raises questions as monitors report identical readings for days, near- The Times of India",
+      "summary": "Delhi's pollution tracking network has raised questions after monitors reported identical readings for days. The Times of India reported this on December 25, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-25T09:55:39.891Z"
-    },
-    {
-      "id": "title:delhi sees blanket of fog on christmas morning aqi remains very poor india news",
-      "title": "Delhi sees blanket of fog on Christmas morning, AQI remains ‘very poor’ | India News - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbldaWkpxc2E3aFdxaUFNWjlCSVZQM0R2bzRHcHgzcVNMZUVTUkVUdjVMM2VEMmZXQllmQTFLbG9jd0ZnSmJ4eXJPUWkxN0VmaTluME1JYzdvR0JnMDY2NUNvaDlnSzBqT1ZxSG1kMUptN2h6TTRvOGh0SlZjWEZoVXd4dkUtc00tSUdfdzBWSnJwTG1IVW1pZG4tbGE0NWVweC1mWDZMNkZnaVpaQ0VWZUxVTWxlQktkd2VKZFlkelpISmtFY3NnQ1F3WkEyQkRyOEtYeG5XWGQydTVCLW9NY9IB5gFBVV95cUxPTXM1YXhUUDc5bzNFS3E5MTJnVFFTLUFVYmF2RndTMDhGY3VRQmZhYU0tMjViS2dNczFEdlJob1FoTnQ2YmFZTWx4NUhFV3o3T1VfV05DRUhWcGFZaDl6RjZKYmpuNzM3SzQydlhvRWZwQXdiN0NhUWxCTlp4RnR0MWlvSEpKeHRuU3hxLUtwelBuMVZieDRkZFM3dmlPVVRqSGVaNFA1emJSd201Q0thaWJUc1pmaHpFajBWXzEyTUNSOWJacng5a29kRkJZZHRpS3dQZWxUMy1hN2hPd2FNV0RGUnVKUQ?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 04:05:16 GMT",
-      "source": "Hindustan Times",
-      "description": "Delhi sees blanket of fog on Christmas morning, AQI remains ‘very poor’ | India News Hindustan Times",
-      "summary": "Delhi experienced a blanket of fog on Christmas morning, while its air quality index (AQI) remained in the 'very poor' category. This update was reported by Hindustan Times on December 25, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-25T10:01:05.551Z"
+      "summarizedAtIso": "2026-12-25T09:55:21.465Z"
     },
     {
       "id": "title:delhi aqi today is delhi running out of clean air aqi remains in very poor category",
@@ -147,6 +119,34 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-25T10:02:52.975Z"
+    },
+    {
+      "id": "title:delhi air monitoring stations flag anomalies in pm2 5 pm10 readings crea analysis",
+      "title": "Delhi air monitoring stations flag anomalies in PM2.5, PM10 readings: CREA analysis - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTGtoUDRRcXRXNVlrWTRoMWJFTGdPUjBHbUlwZkQwTlRvLUlsQ1pWUS1iX3lDZllocXVtTWxITFZ4a2NLZjdWaDF2Q2ZJbUs4NWFjdmZ3NEtTVE1kajJDQXliamF5allEUmNHTnV4b3BVU2RGblZnNVRzUG9qUXlPY1Y2ektoUE5ZQkUxaFVweDRoSWpYZHVOb2VTN1pIN0VSYU1IdnQ1akpaRlFiRDFZS1FhTXdqZm1pUXZ1d2VJWdIBwwFBVV95cUxNQ0h5TE4zRG9TcUFBQk12a3BMdjhPSlJ5dmJQZi1Ja1hEbnd6UGZYWE9XVVpOeUpJTzlVQ2tFbmUxU0pMaGhoSWh4UEU4NFdaNGN1ZVFxbjY3dUUyY2RWdTljczlyOGNqaTJmbGVJeGg3Qlh3Nm5fcUxqMVZ1UGwyYlhNT0VCNTVOaWhIdHZzR25QZEFKaXV3cHBOTG1LRGlIQnBSRWhoenJJR3k0ckRJNWlrZTNLdmRpVUVFWkFzcmZvQzg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 10:07:20 GMT",
+      "source": "The Tribune",
+      "description": "Delhi air monitoring stations flag anomalies in PM2.5, PM10 readings: CREA analysis The Tribune",
+      "summary": "An analysis by CREA indicates that air monitoring stations in Delhi have flagged anomalies in PM2.5 and PM10 readings. This report was published by The Tribune on December 25, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-25T17:00:50.019Z"
+    },
+    {
+      "id": "title:caqm discusses measures to curb air pollution in delhi ncr",
+      "title": "CAQM discusses measures to curb air pollution in Delhi-NCR - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0JLaWhNVEN0YTJPc1B5VUFzOFpyM0xfZzIzaWZfN2F4eS1hOGdSZkM4R0pWT2xTZ0tzWjhCVnl6dXZPNkp3WWIzNGJ3N09mYnBLVE1VLXBhS3VZRU5GWWZWSEtwaDcydlFYOXgxZ1NGQm5oaFZQenE5X2VqeWE0X2FNUF9iMk5EeEtoLU50SHgtVzRjdGVmLdIBngFBVV95cUxPd1d5ZmRiWHZvWmg3Y01ORFhJZ0p3enJpY25mc2QwMzRjdmY5OVkzaldCNVl6SlVqWklnZUUzZlpfd1JHWWV3MmZjVDBkTWx0VE5NODdfakhyRnQtRkRwVFE0RHVIby1RLUZYMEJPYmtHYTRoQkpnRnJKWUVzRngyTGNpcXhNcG0yTzlnd1ZRWnMtc2Y3Mmt1YkhCN1J2UQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 12:47:03 GMT",
+      "source": "ThePrint",
+      "description": "CAQM discusses measures to curb air pollution in Delhi-NCR ThePrint",
+      "summary": "The CAQM discussed measures to curb air pollution in Delhi-NCR. This brief update was reported by ThePrint on December 22, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-25T17:00:52.299Z"
     }
   ]
 }
