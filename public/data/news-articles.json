@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-24T21:52:58.541Z",
+  "fetchedAtIso": "2026-12-25T02:09:27.240Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -13,11 +13,12 @@
       "pubDate": "Thu, 24 Dec 2026 17:59:27 GMT",
       "source": "NDTV",
       "description": "Video | Air Pollution: Beyond The Lungs NDTV",
-      "summary": "Video | Air Pollution: Beyond The Lungs NDTV",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
+      "summary": "A video report titled \"Air Pollution: Beyond The Lungs\" focuses on air pollution. The report was published by NDTV on December 24, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
       "needsVerification": false,
-      "verificationNotes": []
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-25T02:07:52.450Z"
     },
     {
       "id": "title:delhi aqi at 370 23 stations record severe air quality amid dense fog",
@@ -64,18 +65,18 @@
       "summarizedAtIso": "2026-12-24T21:51:19.233Z"
     },
     {
-      "id": "title:delhi chokes under toxic smog as aqi crosses 400 in multiple areas",
-      "title": "Delhi Chokes Under Toxic Smog as AQI Crosses 400 in Multiple Areas - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpBenNnUWRTem9RNmkwTDVTRm1qRUN2RHFIcWxTeWdfNjhUNGdfMUo4eE81MUdKS1o5dkViRE1GQW1XSV9KY1ZCaXNXeFE0aG8wUXI1UlJqUGU0dEs5aEloWjdfNjl0TFNzYk82NlFfNlJpZ2J2MFVvRHFSTW5LONIBhgFBVV95cUxQOHNfNzNYTzJwUGhWLW41bnJmek5tNlg5OElSUWR5dzM1YlNpNVZhdDdQd2dGT1d3SWdiRHB4blFhenRzS284TktZZ3RuN0N3U1hpRVFhbHlEYnAwVmxwTmNnZV9YSXRza3ZUMHkyN1FSWjduRDllLTJiTWN2elJrRHdFOUNyQQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:42:26 GMT",
-      "source": "Dynamite News",
-      "description": "Delhi Chokes Under Toxic Smog as AQI Crosses 400 in Multiple Areas Dynamite News",
-      "summary": "Delhi is experiencing toxic smog, with the Air Quality Index (AQI) crossing 400 in multiple areas. Dynamite News reported this on December 24, 2026.",
+      "id": "title:aqi slips to 373 delhi sees worst pollution since diwali latest news delhi",
+      "title": "AQI slips to 373: Delhi sees worst pollution since Diwali | Latest News Delhi - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMzJjOXJERk9waWo3eVMtaThkVFRQSGtYYzVrZmdFSTlWNGVvQVpCVGtpd0ltWHRVcU5iNFJua0Z6WTlibTBrS0p2MWQ4WVdTdF9OUEVBcllaMmJjQUhfYW4ySmxveFk1WkZZekdjZDBTbG9RbjhzeUNXN0xleHpwWm1SV0tLNjhHVmgtUGVQMDZJMmRGcjJkNEJiVWUtLVNHR0VxU2JnbUJHYWxpZm9JMVp1MVNfbHZXdnE4RDNKRWF4c2Q30gHKAUFVX3lxTE0wZExGTTFOSmpDOUgxNmc1RC1fam9SUUpxY29IUFpGc3J1WGxwd0U2YWFIQnl6MHJvdnRhZ0hHdjg4M0Mzam1rNWdCZThoZTlhTlZMLWp5Q25yM3JEOUYyZWdVbzNfWUxUT0lZWnE2VGxTWnJyOXRvX0ZjVVdtX3M0ZG9UaHFGUHlnaVptd29RWkMtMzl6SG95MkRXOXdndy1qYkNvaDhibFBqb19iSEdHYjE0a3pMVUhJTHFCazcwZFFvVnZwbEFhU1E?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:14:05 GMT",
+      "source": "Hindustan Times",
+      "description": "AQI slips to 373: Delhi sees worst pollution since Diwali | Latest News Delhi Hindustan Times",
+      "summary": "Delhi is experiencing its worst pollution since Diwali as the city's Air Quality Index (AQI) slipped to 373. Hindustan Times reported this development on December 25, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-24T08:21:06.039Z"
+      "summarizedAtIso": "2026-12-25T02:08:03.697Z"
     },
     {
       "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
@@ -94,32 +95,32 @@
       "summarizedAtIso": "2026-12-24T08:30:20.873Z"
     },
     {
-      "id": "title:dense fog disrupts delhi flights trains aqi hits 367",
-      "title": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMk81T2E5SENlYnhXU0NzYmZZeVpEaC1mdnRnWXZZZFIwSk42cVBacEl2NmZrSlc0M1pYUjhiU24xdEE3N2tXb3V4OUdtZWw0ekF6R0FwQnlZajltLXlHc2xtalRpZlFWQl9CN3dXbm9SZWdFbTVkYXRBMEpxOGpXc3pWVllUMGlOcFdvQlhJRm5BV1dTLVp1Vno5M2IwNFNpbnVSSDY5c2RQRVQxRkxndEQwWkF1UdIBuwFBVV95cUxOYXh4RVhDaHF6Q3pqRnNscllPM0NfZHBDbGhyb1luR3dyVEtadXN0NERDRkY3UXRxQVUwcDAzeFRKTG5JWVRZQTZ6OVJVV0Fod3JfYm15UWh2LUNqTDRQSXlZUlExUm1LUE5reUdFVG1KUmhzcGpaWk5sNkxfN2FTY01NTDY4SWlibmVxZTRlSDI1LURtN3VLeG0xNlEzaW5MNmFjZUNNYTBVUUdRREg3a3IwcHIyUTVLVG9Z?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:57:03 GMT",
-      "source": "Deccan Chronicle",
-      "description": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 Deccan Chronicle",
-      "summary": "Dense fog disrupted flights and trains in Delhi as the Air Quality Index reached 367. The report was published by the Deccan Chronicle on December 24, 2026.",
+      "id": "title:delhi chokes under toxic smog as aqi crosses 400 in multiple areas",
+      "title": "Delhi Chokes Under Toxic Smog as AQI Crosses 400 in Multiple Areas - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpBenNnUWRTem9RNmkwTDVTRm1qRUN2RHFIcWxTeWdfNjhUNGdfMUo4eE81MUdKS1o5dkViRE1GQW1XSV9KY1ZCaXNXeFE0aG8wUXI1UlJqUGU0dEs5aEloWjdfNjl0TFNzYk82NlFfNlJpZ2J2MFVvRHFSTW5LONIBhgFBVV95cUxQOHNfNzNYTzJwUGhWLW41bnJmek5tNlg5OElSUWR5dzM1YlNpNVZhdDdQd2dGT1d3SWdiRHB4blFhenRzS284TktZZ3RuN0N3U1hpRVFhbHlEYnAwVmxwTmNnZV9YSXRza3ZUMHkyN1FSWjduRDllLTJiTWN2elJrRHdFOUNyQQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 02:42:26 GMT",
+      "source": "Dynamite News",
+      "description": "Delhi Chokes Under Toxic Smog as AQI Crosses 400 in Multiple Areas Dynamite News",
+      "summary": "Delhi is experiencing toxic smog, with the Air Quality Index (AQI) crossing 400 in multiple areas. Dynamite News reported this on December 24, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-24T08:21:23.811Z"
+      "summarizedAtIso": "2026-12-24T08:21:06.039Z"
     },
     {
-      "id": "title:delhi on red alert for dense fog aqi hits 372 as 25 stations record severe pollution",
-      "title": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkhrRjMzY1JvX2daSUtjVm14a2dEUEV2SFpXQlFkTDV5ZXEyQzUzZGlzLVFJZmVQSUZPa3A0NEpsWDRlNzRJOXZnVzA5dzRxUk9FVnR6MWRzTVBLWEJvTEtfY0lOR0FjcUM4NzFxbmYxbU91RmtMMUpoSWttWlJxQjRPUkpfLW9IN1ZSeW0wVFNLbWRjYXl0ckpDQ0lwSEZsQlR1Q1g3bGVsY1hrR0tCU041eHNVUVhkUmQ2cHc2bVRJYTNvd2t3?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:44:50 GMT",
-      "source": "CNBC TV18",
-      "description": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution CNBC TV18",
-      "summary": "Delhi is on a red alert for dense fog, and its Air Quality Index has reached 372 as 25 stations record severe pollution. This was reported by CNBC TV18 on December 24, 2026.",
+      "id": "title:caqm widens ncr pollution net",
+      "title": "CAQM widens NCR pollution net - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DeE5wUVN1SVlObTJXY1JuSWktMkttLXFDSWNFZnRwUUFqY3N4WGZHNjByd193NHdjcUkwaWlqbHdSMXV3NUFPcUF0eVdhS1N2RnJ3blF3S3pYUzdlbG9fNE9DbTFRZ0tmXzlfN1RCTTllX01RbjdGczVR0gF-QVVfeXFMTktfSG5US0pzbDRRYmR3Rko4c000WjVpSC1yYjBwMW1iSXE4TTMtdE5RMm01NnhIZERWMEpPb21LVWFqUFhtalVIZUxkR0ltUTlmT3hfdVVYUXZzdFc2akhxdHM5a1Z6ZjN5enhFWGl0UDF4eEhkS1lacDdQaU9n?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 23:44:20 GMT",
+      "source": "The Tribune",
+      "description": "CAQM widens NCR pollution net The Tribune",
+      "summary": "The CAQM has widened its pollution net in the NCR. This report was published by The Tribune on December 24, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-24T08:26:58.816Z"
+      "summarizedAtIso": "2026-12-25T02:08:55.237Z"
     },
     {
       "id": "title:caqm discusses measures to curb air pollution in delhi ncr",
@@ -142,11 +143,15 @@
       "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
       "source": "TheWire.in",
       "description": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High TheWire.in",
-      "summary": "Delhi’s Children Can Breathe ‘Clean Air’, Says Environment Minister, as Pollution Levels Remain High TheWire.in",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
+      "summary": "The Environment Minister said that Delhi's children can breathe 'clean air' even as pollution levels remain high. This was reported by TheWire.in on December 3, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 3.",
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-25T02:09:26.990Z"
     }
   ]
 }
