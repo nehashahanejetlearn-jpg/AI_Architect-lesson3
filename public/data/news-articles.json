@@ -2,10 +2,38 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-26T09:34:18.635Z",
+  "fetchedAtIso": "2026-12-26T15:59:40.727Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "id": "title:environment minister reviews measures to mitigate air pollution in delhi ncr",
+      "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 10:38:42 GMT",
+      "source": "News On AIR",
+      "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR",
+      "summary": "The Environment Minister is reviewing measures to mitigate air pollution in Delhi-NCR. This report was published by News On AIR on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T15:59:34.940Z"
+    },
+    {
+      "id": "title:delhi s air quality improves marginally but remains very poor",
+      "title": "Delhi's air quality improves marginally, but remains 'very poor' - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLV9WVjV1cUZ6b0w2T2RkNGZ1dE12bDJVX000eUFmWTZRckdoVHdmSVBTR3dfUHhMNDU4OFE1Qy02SEFZWndFbThCOHlpSmRzNUpvNWxILVZYLXZRbkhNN1VJUmFLWkJCdmlzUHRBbE5qWk0zeWZoYklISVE1dXpBREVraS1jVW5sNXN3M0RXcEMyaHQ0UzRpVjNYbnRMd2czaWNBaEQ5RXl0UDcyVjI2d0ozdGl6QjJEaGR2cVluYjN4S0Ji0gHKAUFVX3lxTE03YVNnTVFkLWcwcDJ6Z29ZOUdSTXZWZFdDOEF0U3RneEhzTVJnZlFtUnZrN1RaemZPQ1RHalR2cjR4Q0lGcFVmc3UzTU8wZkJJZTZjR0xneHpvZVdyRGc3djc1SjFMQ1k2SlVtT2ZIM1dlQUY4SHBTMy1kOUI2bjloUDhhVFExUVVhNzdSM25BNVJGNl9PLXBla3paOGxiRnplSnlkZFl4VUxZZzNKdThyQ2Fucy1nT1FaMnlyQndKdkV4bGtHYXlqVlE?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 12:51:39 GMT",
+      "source": "Business Standard",
+      "description": "Delhi's air quality improves marginally, but remains 'very poor' Business Standard",
+      "summary": "Delhi's air quality has improved marginally, though it remains in the 'very poor' category. This update was reported by Business Standard on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T15:59:36.881Z"
+    },
     {
       "id": "title:not enough bmc hands to monitor aqi",
       "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
@@ -24,7 +52,7 @@
       "id": "title:static for days near zero logically impossible researcher flags anomalies in delhi air pollution data",
       "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 16:46:14 GMT",
+      "pubDate": "Fri, 25 Dec 2026 16:36:36 GMT",
       "source": "TheWire.in",
       "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in",
       "summary": "A researcher has flagged anomalies in Delhi air pollution data, describing the readings as static for days, near-zero, and logically impossible. TheWire.in reported this on December 25, 2026.",
@@ -33,34 +61,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-25T17:00:46.847Z"
-    },
-    {
-      "id": "title:delhi air very poor as aqi tops 400 at many stations rain likely today",
-      "title": "Delhi air 'very poor' as AQI tops 400 at many stations; rain likely today - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLV9QaFdqMXF0b19QWlhzNFMtRkhJWk9UY1VMMldOaTgyLUNqVHVsZTUyTFhsNGZYYXpicld4TnpvbTJMamE3Q0Vqak5PSFFjUzA1dldzWnRjZVdqRjdEampfc0E0cHZiTE01NUNxOXRXeFdpX0MyTXZjSUMwYlZRVW14bmJMeDNvTzNVTUNaNDdYVEZrQXk5VndzU3RQQTR1SzR2QktvaFZocFg1M0phSG8xYUJ4YTN2aEc3OXFIaGVnOTE2NnpFR2UxN1ZXVFFf0gHWAUFVX3lxTE5ZMnlzUjVsMS11alUwTGFTak1DaXY0UzRZODI4Skc0Z1JxSTQtTEI5d2V0VHNtR2dGRTdzYzM4S2tvbkJKQzRXb2RCR2Y1YnBlS1Nvbk5JaEZKbEVxVF94VV8xbmp4MmZSNXhoZmRWdVhiY2RGT3RINlAwY1Y3TjBGNGJTR0RiYXBoTVJNMXM4SHJ3RWRtdDg1NktPa1ZSVTlFM21HV0lKQXk3Y2p5bGpoczZNNjlxSjlkYnhLVEt2TFotVmVSYzVCZi1Tam5YNk41bk5sUnc?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 04:18:18 GMT",
-      "source": "Business Standard",
-      "description": "Delhi air 'very poor' as AQI tops 400 at many stations; rain likely today Business Standard",
-      "summary": "Delhi's air quality is very poor, with the AQI topping 400 at many stations, and rain is likely today. Business Standard reported this on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T09:27:21.681Z"
-    },
-    {
-      "id": "title:delhi recorded 2 43 lakh cases of acute respiratory illness in last three years j p nadda",
-      "title": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda - Deccan Herald",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzdRN0w5U1c0MURTU2wzMXhBZXhpZ2I4N1FkOG9IelhXbzBlaXktSmYzZFFoTFBDY0xrcUNmcFk0NnVpaG4wdTR6YTgxc3Z2YUxKX0UzZ0htTjBNOGpjSzgydElnUklWclRRaE1NNDJMaTc0T2pVQm1DbllhVGh0Zk1RWmFlUFR0NVk0NzBqRzM0M1JFYzFETnJwUWJuSkRaS3VJajNRQTk2Vlk4ck9CQkV3dENZSHk5R01STEtZbm90SUlEbkpfWUZmcTdSU2ZPdU1FNnRKLTBFN1E?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 06:19:37 GMT",
-      "source": "Deccan Herald",
-      "description": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda Deccan Herald",
-      "summary": "J P Nadda stated that Delhi recorded 2.43 lakh cases of acute respiratory illness over the last three years. This was reported by Deccan Herald on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T09:29:00.229Z"
     },
     {
       "id": "title:mumbai air pollution bmc issues 800 notices but aqi remains above 100 mid day",
@@ -75,6 +75,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-26T02:46:52.101Z"
+    },
+    {
+      "id": "title:delhi recorded 2 43 lakh cases of acute respiratory illness in last three years j p nadda",
+      "title": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzdRN0w5U1c0MURTU2wzMXhBZXhpZ2I4N1FkOG9IelhXbzBlaXktSmYzZFFoTFBDY0xrcUNmcFk0NnVpaG4wdTR6YTgxc3Z2YUxKX0UzZ0htTjBNOGpjSzgydElnUklWclRRaE1NNDJMaTc0T2pVQm1DbllhVGh0Zk1RWmFlUFR0NVk0NzBqRzM0M1JFYzFETnJwUWJuSkRaS3VJajNRQTk2Vlk4ck9CQkV3dENZSHk5R01STEtZbm90SUlEbkpfWUZmcTdSU2ZPdU1FNnRKLTBFN1E?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 06:19:37 GMT",
+      "source": "Deccan Herald",
+      "description": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda Deccan Herald",
+      "summary": "J P Nadda stated that Delhi recorded 2.43 lakh cases of acute respiratory illness over the last three years. This was reported by Deccan Herald on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T09:29:00.229Z"
     },
     {
       "id": "title:delhi aqi today aqi dips to 317 but danger still lurks across capital",
@@ -105,6 +119,20 @@
       "summarizedAtIso": "2026-12-26T09:33:08.336Z"
     },
     {
+      "id": "title:delhi s air quality improves to 344 but remains very poor",
+      "title": "Delhi’s air quality improves to 344 but remains very poor - Goa Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzB4eDZ4dkhGN1lOU0NsM2hXdDhiS3pyY2xodXZ0X3FkWWlwNzNrX2xLQ2dpeFU2eG1qVkM4Rk5xd1lDQ0p1MkQtZ0VPUGs5TFlqQ0JLeWxQNWkzRHVZbVoxLV9sUU43V0laMk11MEE0ZlBkckVsM1RaY3p2aGpiVVNLTnc2Z3Bacnc?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 04:47:49 GMT",
+      "source": "Goa Chronicle",
+      "description": "Delhi’s air quality improves to 344 but remains very poor Goa Chronicle",
+      "summary": "Delhi's air quality improved to 344, though it remains very poor. This update was reported by Goa Chronicle on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T15:59:40.477Z"
+    },
+    {
       "id": "title:delhi aqi jumps to 367 on christmas eve 10 areas in severe zone as dense fog triggers airport advisory",
       "title": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory - Open Magazine",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1VPY0dXb0hWUDdwVVZBY2p1SjhsT29SQU9ieUs2dmg2T2tURUozelNWNzdNQkprR19LcGtsQ29SbTUyWHhxSlJUVmR4ZkRSNF84a3lySnd5MEJieUxWNHhQY2U0U0pfcjl5bkhmUWx1Zjh3a1UwTGJjT3ZSSHJEbE8wUFJtekh0NlV2d3g4WTRWMl9SR2drbExPMHp6UE1iYTRYOTIyOGt4UzRteVlDQmFPc21RRXhZT043WUJkaGttQS1xTllZYWJPVUM5TW82R3c?oc=5",
@@ -117,36 +145,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-24T08:20:15.071Z"
-    },
-    {
-      "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
-      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "BBC",
-      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC",
-      "summary": "Residents say the air in their city has become so toxic that they now limit the time their three-year-old spends outside. This report was published by the BBC on December 5, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 5."
-      ],
-      "summarizedAtIso": "2026-12-24T08:30:20.873Z"
-    },
-    {
-      "id": "title:delhi braces for rain thunderstorms over weekend aqi remains poor at 297 mumbai temperature to touch 33 c bengaluru to see 28 c",
-      "title": "Delhi braces for rain, thunderstorms over weekend; AQI remains poor at 297; Mumbai temperature to touch 33°C, Bengaluru to see 28°C - IBTimes India",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRnVoRlVoSWp3bmhHQjFwak9TMjBGR0d2b2dVV1FkMUwzYUhtMVdvSXNYUTlwOFVNSzZWanFMb2ZVM0oyUjl3aG0xYjVMZDA2ak4tSm9LRjAwN3pqT0hFLTh5cDNic1hGODlvQktEUURZTjJraXRCTXByeG95Qjh5ZVlTd3QzZXlqeFhzYjJZSU9FUkV3NWRlYzJ6R0FSWVMwMzFrVlBCTTBmT3daQzh4cjgtMGhqOTdWSTRla2lRVlc?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 08:57:05 GMT",
-      "source": "IBTimes India",
-      "description": "Delhi braces for rain, thunderstorms over weekend; AQI remains poor at 297; Mumbai temperature to touch 33°C, Bengaluru to see 28°C IBTimes India",
-      "summary": "Delhi is bracing for rain and thunderstorms over the weekend while its AQI remains poor at 297, with temperatures expected to reach 33°C in Mumbai and 28°C in Bengaluru. This update was reported by IBTimes India on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T09:34:18.384Z"
     }
   ]
 }
