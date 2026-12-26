@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-26T20:00:14.705Z",
+  "fetchedAtIso": "2026-12-26T23:32:38.138Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -105,34 +105,6 @@
       "summarizedAtIso": "2026-12-26T09:31:19.635Z"
     },
     {
-      "id": "title:delhi s air quality improves to 344 but remains very poor",
-      "title": "Delhi’s air quality improves to 344 but remains very poor - Goa Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzB4eDZ4dkhGN1lOU0NsM2hXdDhiS3pyY2xodXZ0X3FkWWlwNzNrX2xLQ2dpeFU2eG1qVkM4Rk5xd1lDQ0p1MkQtZ0VPUGs5TFlqQ0JLeWxQNWkzRHVZbVoxLV9sUU43V0laMk11MEE0ZlBkckVsM1RaY3p2aGpiVVNLTnc2Z3Bacnc?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 04:47:49 GMT",
-      "source": "Goa Chronicle",
-      "description": "Delhi’s air quality improves to 344 but remains very poor Goa Chronicle",
-      "summary": "Delhi's air quality improved to 344, though it remains very poor. This update was reported by Goa Chronicle on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T15:59:40.477Z"
-    },
-    {
-      "id": "title:civic apathy under lens as illegal units thrive in delhi",
-      "title": "Civic apathy under lens as Illegal units thrive in Delhi - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXRYZFdIaFpGN2tKQ0FjaVBGOHVZbDZWNG9CdzlrSDZSbkhRMm1FVnFFUENJSUxrZnZpQVJoZF9zLU1KZ0tINE9MVWdzblFIX01CejAwRHdDQm1HMVk5Qk8zWnp0dFV6UkxlejVaVHR0Nm0zX3pZLUpZQ0Uxc1BHdzFEaUV2VVFRY2Uyell2Sm11YkgzbS1vZS14d2QtMGl3WXl6eEQ5N2doWVlPWjFaN0J5ejnSAcIBQVVfeXFMTTd2Q2ozbGdsY01pRk9RUHRzUXptSWtNN0c1YktkOGZBd0xrNlV1WUtVQjZEM1Y5LWJIZXpYQmxzeVdoX2tGM0hLeVQyN2hCTkw2cDRlcWJ0c1V5UWZ3clZkZzNoTHhnMzNnVHVxX2N5N0d6ci1XMFdGVGdwaGNTNVZsYl9DdlNUYmxWenhETE9vdWJGcXVsTTRldGRTUk8tUURubHdzcW52UTE5Z1lWR0I2M004WWN6OG5aWkpDeVFNMFE?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 02:47:48 GMT",
-      "source": "The New Indian Express",
-      "description": "Civic apathy under lens as Illegal units thrive in Delhi The New Indian Express",
-      "summary": "Civic apathy is under scrutiny as illegal units continue to thrive in Delhi. This was reported by The New Indian Express on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T09:33:08.336Z"
-    },
-    {
       "id": "title:delhi aqi jumps to 367 on christmas eve 10 areas in severe zone as dense fog triggers airport advisory",
       "title": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory - Open Magazine",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1VPY0dXb0hWUDdwVVZBY2p1SjhsT29SQU9ieUs2dmg2T2tURUozelNWNzdNQkprR19LcGtsQ29SbTUyWHhxSlJUVmR4ZkRSNF84a3lySnd5MEJieUxWNHhQY2U0U0pfcjl5bkhmUWx1Zjh3a1UwTGJjT3ZSSHJEbE8wUFJtekh0NlV2d3g4WTRWMl9SR2drbExPMHp6UE1iYTRYOTIyOGt4UzRteVlDQmFPc21RRXhZT043WUJkaGttQS1xTllZYWJPVUM5TW82R3c?oc=5",
@@ -145,6 +117,36 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-24T08:20:15.071Z"
+    },
+    {
+      "id": "title:the air in our city is now so toxic we limit our three year old s time outside",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NSzVDV3Jabnd2QkM0RjNwRzk5ZkJrTEZidXVTLTBLZE1relFKWktjSGViSnh0bG9sZUJEM2swdHVNekhjZ19wY3F6VWhBS1FILWF3ZEFxSXN3bkU?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "source": "BBC",
+      "description": "The air in our city is now so toxic, we limit our three-year-old's time outside BBC",
+      "summary": "Residents say the air in their city has become so toxic that they limit their three-year-old child's time outside. The story was reported by the BBC on December 5, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 5."
+      ],
+      "summarizedAtIso": "2026-12-26T23:32:37.888Z"
+    },
+    {
+      "id": "title:delhi s air quality improves to 344 but remains very poor",
+      "title": "Delhi’s air quality improves to 344 but remains very poor - Goa Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzB4eDZ4dkhGN1lOU0NsM2hXdDhiS3pyY2xodXZ0X3FkWWlwNzNrX2xLQ2dpeFU2eG1qVkM4Rk5xd1lDQ0p1MkQtZ0VPUGs5TFlqQ0JLeWxQNWkzRHVZbVoxLV9sUU43V0laMk11MEE0ZlBkckVsM1RaY3p2aGpiVVNLTnc2Z3Bacnc?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 04:47:49 GMT",
+      "source": "Goa Chronicle",
+      "description": "Delhi’s air quality improves to 344 but remains very poor Goa Chronicle",
+      "summary": "Delhi's air quality improved to 344, though it remains very poor. This update was reported by Goa Chronicle on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T15:59:40.477Z"
     }
   ]
 }
