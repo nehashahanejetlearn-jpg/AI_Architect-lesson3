@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-26T15:59:40.727Z",
+  "fetchedAtIso": "2026-12-26T20:00:14.705Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -21,20 +21,6 @@
       "summarizedAtIso": "2026-12-26T15:59:34.940Z"
     },
     {
-      "id": "title:delhi s air quality improves marginally but remains very poor",
-      "title": "Delhi's air quality improves marginally, but remains 'very poor' - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLV9WVjV1cUZ6b0w2T2RkNGZ1dE12bDJVX000eUFmWTZRckdoVHdmSVBTR3dfUHhMNDU4OFE1Qy02SEFZWndFbThCOHlpSmRzNUpvNWxILVZYLXZRbkhNN1VJUmFLWkJCdmlzUHRBbE5qWk0zeWZoYklISVE1dXpBREVraS1jVW5sNXN3M0RXcEMyaHQ0UzRpVjNYbnRMd2czaWNBaEQ5RXl0UDcyVjI2d0ozdGl6QjJEaGR2cVluYjN4S0Ji0gHKAUFVX3lxTE03YVNnTVFkLWcwcDJ6Z29ZOUdSTXZWZFdDOEF0U3RneEhzTVJnZlFtUnZrN1RaemZPQ1RHalR2cjR4Q0lGcFVmc3UzTU8wZkJJZTZjR0xneHpvZVdyRGc3djc1SjFMQ1k2SlVtT2ZIM1dlQUY4SHBTMy1kOUI2bjloUDhhVFExUVVhNzdSM25BNVJGNl9PLXBla3paOGxiRnplSnlkZFl4VUxZZzNKdThyQ2Fucy1nT1FaMnlyQndKdkV4bGtHYXlqVlE?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 12:51:39 GMT",
-      "source": "Business Standard",
-      "description": "Delhi's air quality improves marginally, but remains 'very poor' Business Standard",
-      "summary": "Delhi's air quality has improved marginally, though it remains in the 'very poor' category. This update was reported by Business Standard on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T15:59:36.881Z"
-    },
-    {
       "id": "title:not enough bmc hands to monitor aqi",
       "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
@@ -47,6 +33,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-26T02:45:06.266Z"
+    },
+    {
+      "id": "title:delhi s air quality improves marginally but remains very poor",
+      "title": "Delhi's air quality improves marginally, but remains 'very poor' - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLV9WVjV1cUZ6b0w2T2RkNGZ1dE12bDJVX000eUFmWTZRckdoVHdmSVBTR3dfUHhMNDU4OFE1Qy02SEFZWndFbThCOHlpSmRzNUpvNWxILVZYLXZRbkhNN1VJUmFLWkJCdmlzUHRBbE5qWk0zeWZoYklISVE1dXpBREVraS1jVW5sNXN3M0RXcEMyaHQ0UzRpVjNYbnRMd2czaWNBaEQ5RXl0UDcyVjI2d0ozdGl6QjJEaGR2cVluYjN4S0Ji0gHKAUFVX3lxTE03YVNnTVFkLWcwcDJ6Z29ZOUdSTXZWZFdDOEF0U3RneEhzTVJnZlFtUnZrN1RaemZPQ1RHalR2cjR4Q0lGcFVmc3UzTU8wZkJJZTZjR0xneHpvZVdyRGc3djc1SjFMQ1k2SlVtT2ZIM1dlQUY4SHBTMy1kOUI2bjloUDhhVFExUVVhNzdSM25BNVJGNl9PLXBla3paOGxiRnplSnlkZFl4VUxZZzNKdThyQ2Fucy1nT1FaMnlyQndKdkV4bGtHYXlqVlE?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 12:51:39 GMT",
+      "source": "Business Standard",
+      "description": "Delhi's air quality improves marginally, but remains 'very poor' Business Standard",
+      "summary": "Delhi's air quality has improved marginally, though it remains in the 'very poor' category. This update was reported by Business Standard on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T15:59:36.881Z"
     },
     {
       "id": "title:static for days near zero logically impossible researcher flags anomalies in delhi air pollution data",
@@ -63,20 +63,6 @@
       "summarizedAtIso": "2026-12-25T17:00:46.847Z"
     },
     {
-      "id": "title:mumbai air pollution bmc issues 800 notices but aqi remains above 100 mid day",
-      "title": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 - Mid-Day",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLTBDeHpHNDI3R3NhTmxvVnZUQjlhLUZnV1lIS1RrVWg0TFFuV29DQVRiVnc4eV9FaTRqSGlJcHJhdDhlRU1VX2MzTU0wbTRZREZvQTBuSEFMaUZCa1hwSmdfR3lwTUtjMzhrd0J0NFd6LUg5YXFCX0prYkNRblMyTHU1ZHNkejhvcm0tTlZTeDZldnY0U2hKMHBDX2p6eG9maDJscUc2TEFtdDRqSnp1Q2hOWDZYZ2plMWlHbG4xWEd0SnVEbG5fSnViS3hUalhQc3hRWUpoYVNOYzdBRG45Qm5tZUhNeEQ2R21nV24wenI?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 01:51:00 GMT",
-      "source": "Mid-Day",
-      "description": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 Mid-Day",
-      "summary": "In Mumbai, the BMC has issued 800 notices regarding air pollution, but the AQI remains above 100. This was reported by Mid-Day on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T02:46:52.101Z"
-    },
-    {
       "id": "title:delhi recorded 2 43 lakh cases of acute respiratory illness in last three years j p nadda",
       "title": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda - Deccan Herald",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzdRN0w5U1c0MURTU2wzMXhBZXhpZ2I4N1FkOG9IelhXbzBlaXktSmYzZFFoTFBDY0xrcUNmcFk0NnVpaG4wdTR6YTgxc3Z2YUxKX0UzZ0htTjBNOGpjSzgydElnUklWclRRaE1NNDJMaTc0T2pVQm1DbllhVGh0Zk1RWmFlUFR0NVk0NzBqRzM0M1JFYzFETnJwUWJuSkRaS3VJajNRQTk2Vlk4ck9CQkV3dENZSHk5R01STEtZbm90SUlEbkpfWUZmcTdSU2ZPdU1FNnRKLTBFN1E?oc=5",
@@ -89,6 +75,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-26T09:29:00.229Z"
+    },
+    {
+      "id": "title:mumbai air pollution bmc issues 800 notices but aqi remains above 100 mid day",
+      "title": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 - Mid-Day",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLTBDeHpHNDI3R3NhTmxvVnZUQjlhLUZnV1lIS1RrVWg0TFFuV29DQVRiVnc4eV9FaTRqSGlJcHJhdDhlRU1VX2MzTU0wbTRZREZvQTBuSEFMaUZCa1hwSmdfR3lwTUtjMzhrd0J0NFd6LUg5YXFCX0prYkNRblMyTHU1ZHNkejhvcm0tTlZTeDZldnY0U2hKMHBDX2p6eG9maDJscUc2TEFtdDRqSnp1Q2hOWDZYZ2plMWlHbG4xWEd0SnVEbG5fSnViS3hUalhQc3hRWUpoYVNOYzdBRG45Qm5tZUhNeEQ2R21nV24wenI?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 01:51:00 GMT",
+      "source": "Mid-Day",
+      "description": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 Mid-Day",
+      "summary": "In Mumbai, the BMC has issued 800 notices regarding air pollution, but the AQI remains above 100. This was reported by Mid-Day on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T02:46:52.101Z"
     },
     {
       "id": "title:delhi aqi today aqi dips to 317 but danger still lurks across capital",
@@ -105,20 +105,6 @@
       "summarizedAtIso": "2026-12-26T09:31:19.635Z"
     },
     {
-      "id": "title:civic apathy under lens as illegal units thrive in delhi",
-      "title": "Civic apathy under lens as Illegal units thrive in Delhi - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXRYZFdIaFpGN2tKQ0FjaVBGOHVZbDZWNG9CdzlrSDZSbkhRMm1FVnFFUENJSUxrZnZpQVJoZF9zLU1KZ0tINE9MVWdzblFIX01CejAwRHdDQm1HMVk5Qk8zWnp0dFV6UkxlejVaVHR0Nm0zX3pZLUpZQ0Uxc1BHdzFEaUV2VVFRY2Uyell2Sm11YkgzbS1vZS14d2QtMGl3WXl6eEQ5N2doWVlPWjFaN0J5ejnSAcIBQVVfeXFMTTd2Q2ozbGdsY01pRk9RUHRzUXptSWtNN0c1YktkOGZBd0xrNlV1WUtVQjZEM1Y5LWJIZXpYQmxzeVdoX2tGM0hLeVQyN2hCTkw2cDRlcWJ0c1V5UWZ3clZkZzNoTHhnMzNnVHVxX2N5N0d6ci1XMFdGVGdwaGNTNVZsYl9DdlNUYmxWenhETE9vdWJGcXVsTTRldGRTUk8tUURubHdzcW52UTE5Z1lWR0I2M004WWN6OG5aWkpDeVFNMFE?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 02:47:48 GMT",
-      "source": "The New Indian Express",
-      "description": "Civic apathy under lens as Illegal units thrive in Delhi The New Indian Express",
-      "summary": "Civic apathy is under scrutiny as illegal units continue to thrive in Delhi. This was reported by The New Indian Express on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T09:33:08.336Z"
-    },
-    {
       "id": "title:delhi s air quality improves to 344 but remains very poor",
       "title": "Delhi’s air quality improves to 344 but remains very poor - Goa Chronicle",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzB4eDZ4dkhGN1lOU0NsM2hXdDhiS3pyY2xodXZ0X3FkWWlwNzNrX2xLQ2dpeFU2eG1qVkM4Rk5xd1lDQ0p1MkQtZ0VPUGs5TFlqQ0JLeWxQNWkzRHVZbVoxLV9sUU43V0laMk11MEE0ZlBkckVsM1RaY3p2aGpiVVNLTnc2Z3Bacnc?oc=5",
@@ -131,6 +117,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-26T15:59:40.477Z"
+    },
+    {
+      "id": "title:civic apathy under lens as illegal units thrive in delhi",
+      "title": "Civic apathy under lens as Illegal units thrive in Delhi - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXRYZFdIaFpGN2tKQ0FjaVBGOHVZbDZWNG9CdzlrSDZSbkhRMm1FVnFFUENJSUxrZnZpQVJoZF9zLU1KZ0tINE9MVWdzblFIX01CejAwRHdDQm1HMVk5Qk8zWnp0dFV6UkxlejVaVHR0Nm0zX3pZLUpZQ0Uxc1BHdzFEaUV2VVFRY2Uyell2Sm11YkgzbS1vZS14d2QtMGl3WXl6eEQ5N2doWVlPWjFaN0J5ejnSAcIBQVVfeXFMTTd2Q2ozbGdsY01pRk9RUHRzUXptSWtNN0c1YktkOGZBd0xrNlV1WUtVQjZEM1Y5LWJIZXpYQmxzeVdoX2tGM0hLeVQyN2hCTkw2cDRlcWJ0c1V5UWZ3clZkZzNoTHhnMzNnVHVxX2N5N0d6ci1XMFdGVGdwaGNTNVZsYl9DdlNUYmxWenhETE9vdWJGcXVsTTRldGRTUk8tUURubHdzcW52UTE5Z1lWR0I2M004WWN6OG5aWkpDeVFNMFE?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 02:47:48 GMT",
+      "source": "The New Indian Express",
+      "description": "Civic apathy under lens as Illegal units thrive in Delhi The New Indian Express",
+      "summary": "Civic apathy is under scrutiny as illegal units continue to thrive in Delhi. This was reported by The New Indian Express on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T09:33:08.336Z"
     },
     {
       "id": "title:delhi aqi jumps to 367 on christmas eve 10 areas in severe zone as dense fog triggers airport advisory",
