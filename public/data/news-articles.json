@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-27T11:39:06.759Z",
+  "fetchedAtIso": "2026-12-27T17:50:54.503Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -21,6 +21,20 @@
         "Unverified proper noun(s): Delhi's."
       ],
       "summarizedAtIso": "2026-12-27T11:36:07.408Z"
+    },
+    {
+      "id": "title:delhi is at last getting serious about cleaning up its air",
+      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
+      "source": "The Economist",
+      "description": "Delhi is at last getting serious about cleaning up its air The Economist",
+      "summary": "Delhi is reportedly at last getting serious about cleaning up its air. This was reported by The Economist on December 27, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-27T17:48:03.007Z"
     },
     {
       "id": "title:not enough bmc hands to monitor aqi",
@@ -51,18 +65,18 @@
       "summarizedAtIso": "2026-12-26T15:59:34.940Z"
     },
     {
-      "id": "title:delhi wakes up to thick smog as aqi stands at 312 in very poor category",
-      "title": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVGp4MjZuTXRVWk5vQjNwWllmeEhNbjZlUWYyV0xPYTZHbm9uOE1wRHN2a3BoTWV2eVdqb0xic2luWGlkZDVtY3RBdlRoaVVHRUUyOHBkcUxTMHdDWFpJbmRZQlFkVUJXS05IVHppb3NDZGVlR0NZWFUzbUVUanAxdjVnemI4M0xFZE1rWmFCZkVlUTJuMmE2WGtSSGxRUUxlcWQ5cXlwUFQxSlM3V2tjZE1vdHpsdnlOMmtvT3VhdnQ5Mlcwbm90TXZfbV9LR21KS0HSAdcBQVVfeXFMTmJXc0lJbnJxeGk4b294ZlI3WENIcDV3LV9PVWNlVWhWZzAwREVUSHRUeE9scGhJLXEyMWxVMjVvNjM1LXRva1hvTkRNcXNhMm9FVzZYTXZWVlJfVGJZMHRLWHBrUlhrOV85NnZsenNBVENzVm5vYVp3NFFvX3VtdXpnSGJhczhRdy05NUpKOFlXVlMydmRYeWhkaEwzTFJOZ2g0Xzc1NzFuTU1CdmFBV2s0N3lhR0NfYWF6ZUxkY1RubEJwV2c4dThCZExZRnR3Tmt1UTNMdFU?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 02:44:43 GMT",
-      "source": "Business Standard",
-      "description": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category Business Standard",
-      "summary": "Delhi woke up to thick smog as its Air Quality Index (AQI) stood at 312, placing it in the 'very poor' category. This update was reported by Business Standard on December 27, 2026.",
+      "id": "title:delhi s air quality worsens to 326 transport emerges as biggest identified local source of pm2 5 pollution",
+      "title": "Delhi's air quality worsens to 326, transport emerges as biggest identified local source of PM2.5 pollution - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV2JpUDA0TDRFYmFCb3AtSnZnMGczTVM3aUYteDdqTTRiZWRwcmQwTXVOdEhWRmZxWlZIS25yR0dfX01XMGNhNnFhTGwxd2d1VGJuQS1KTXNDR1p6T3hzVUZDVk5kVjJLdExDU0RRN29MZjlDTXloYnlHMnQ0SkNNRDEzT1ZhTm5mM2c3b2M3ZVVzNUIwX2RmTWxfQ0JkNUR6UDQ0bXllUmwxeGVNYVhtWEZJTHgyV2dDb01SS0ZRSW1zb3BEZGNTdGt5SC1nSzhaRkxGc25haEVWLXAzeFNKMTdseW9Ia01KT0E2OGh4ZlR6TUo00gGCAkFVX3lxTE1EOUItd2Nmc3o2a0s5SFlXRHRCYW5zek4xSmxLVFJVV1dPRWhzS2QtTDFEMmNLOGZ0VktzMlg2amxKaGdWYWVZTmZiVDcwbTcxemFPVUJEa0VoS2pfY2Y3NXE0aWVRYzM4X2VqWFlqbUh0YUpvWXFON0gzdHhXOG1KUmxZTVdRSDhtbUhOeHEzcHdhcmJ1SENpaUZoYl9raXpLNlEzODBET3Vscm1vOXJRdDRTU0JCZXJpS25HX3Y3OE9aaG54a1dZWW5ld0dzbG9CLWd1RWctRnZBMDBocHlCRW1NT3FzOGdENG4yVEpVSVhtVE5CWjVSX1B1ZEhmSkdnUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:56:22 GMT",
+      "source": "The New Indian Express",
+      "description": "Delhi's air quality worsens to 326, transport emerges as biggest identified local source of PM2.5 pollution The New Indian Express",
+      "summary": "Delhi's air quality has worsened to 326, with transport emerging as the biggest identified local source of PM2.5 pollution. The New Indian Express reported this on December 27, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-27T04:04:01.251Z"
+      "summarizedAtIso": "2026-12-27T17:48:13.065Z"
     },
     {
       "id": "title:static for days near zero logically impossible researcher flags anomalies in delhi air pollution data",
@@ -77,6 +91,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-25T17:00:46.847Z"
+    },
+    {
+      "id": "title:delhi wakes up to thick smog as aqi stands at 312 in very poor category",
+      "title": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVGp4MjZuTXRVWk5vQjNwWllmeEhNbjZlUWYyV0xPYTZHbm9uOE1wRHN2a3BoTWV2eVdqb0xic2luWGlkZDVtY3RBdlRoaVVHRUUyOHBkcUxTMHdDWFpJbmRZQlFkVUJXS05IVHppb3NDZGVlR0NZWFUzbUVUanAxdjVnemI4M0xFZE1rWmFCZkVlUTJuMmE2WGtSSGxRUUxlcWQ5cXlwUFQxSlM3V2tjZE1vdHpsdnlOMmtvT3VhdnQ5Mlcwbm90TXZfbV9LR21KS0HSAdcBQVVfeXFMTmJXc0lJbnJxeGk4b294ZlI3WENIcDV3LV9PVWNlVWhWZzAwREVUSHRUeE9scGhJLXEyMWxVMjVvNjM1LXRva1hvTkRNcXNhMm9FVzZYTXZWVlJfVGJZMHRLWHBrUlhrOV85NnZsenNBVENzVm5vYVp3NFFvX3VtdXpnSGJhczhRdy05NUpKOFlXVlMydmRYeWhkaEwzTFJOZ2g0Xzc1NzFuTU1CdmFBV2s0N3lhR0NfYWF6ZUxkY1RubEJwV2c4dThCZExZRnR3Tmt1UTNMdFU?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 02:44:43 GMT",
+      "source": "Business Standard",
+      "description": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category Business Standard",
+      "summary": "Delhi woke up to thick smog as its Air Quality Index (AQI) stood at 312, placing it in the 'very poor' category. This update was reported by Business Standard on December 27, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-27T04:04:01.251Z"
     },
     {
       "id": "title:delhi records very poor quality with 312 aqi",
@@ -107,50 +135,18 @@
       "summarizedAtIso": "2026-12-27T11:37:55.188Z"
     },
     {
-      "id": "title:city air quality continues to be very poor",
-      "title": "City air quality continues to be ‘very poor’ - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXUwV0VDVnA0LWpVVk5yd0lpbFZJVnhxSDdXbWloVnZZSFMwMXFEbFRJcmNxanR4aE1HcUlYdXpIYnhLMy1HZjZZTkp2ZDQzSkw1NDQ5Szl6a0o5ZEJfYVFjX25IVktOXzB1bzVXYVZpZ0diZ2VBcjV0MDB6ek8xVEY1QWNfRU45ZzJJbjZqaXg3WmR3cHJPdnVMMnZzdHFKUmVvUkp4UnbSAbYBQVVfeXFMUG9qamx0c0JvbzNzRFIxMmZuZDljb0xrRU5fZE5BUkdZdm1mWnVXVkkzbkZjTkliMEVpZVcwNXBKY2EwV0hEVURqOE5lMmtaQmRJYVJNeGxCWUozZFVoSnVydW53MW1KN2l0S2hXQzlYWGNjc0wwdWF2VTR4ZTNLeU90UXRVem9LdldKU1BQbjhqQ0NKMk90Vm9KOHJzUjgxYk9QME5XcDRBS1pBRGd6djZBNUhSbXc?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 02:06:08 GMT",
-      "source": "The New Indian Express",
-      "description": "City air quality continues to be ‘very poor’ The New Indian Express",
-      "summary": "The city's air quality continues to be classified as 'very poor.' This update was reported by The New Indian Express on December 27, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Expected 2 sentences, detected 1."
-      ],
-      "summarizedAtIso": "2026-12-27T04:04:04.152Z"
-    },
-    {
-      "id": "title:delhi aqi at 312 as dense fog disrupts flights and rain looms",
-      "title": "Delhi AQI at 312 as Dense Fog Disrupts Flights and Rain Looms - Sarkaritel.com",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Pa3Z3U29mLVlXTHFvamhWczVtX2N1YXhDSjZoZmtQeUFsNE8tNGlPTXpiNHREX0F1NVV5ZkJ5VDY2TU5RWU1obHh3dVExV3I2R2IwR1N1QkllUUxKZjNJbw?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 04:03:27 GMT",
-      "source": "Sarkaritel.com",
-      "description": "Delhi AQI at 312 as Dense Fog Disrupts Flights and Rain Looms Sarkaritel.com",
-      "summary": "Delhi's Air Quality Index (AQI) is at 312 while dense fog disrupts flights and rain looms. Sarkaritel.com reported this on December 27, 2026.",
+      "id": "title:mumbai air pollution bmc issues 800 notices but aqi remains above 100 mid day",
+      "title": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 - Mid-Day",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLTBDeHpHNDI3R3NhTmxvVnZUQjlhLUZnV1lIS1RrVWg0TFFuV29DQVRiVnc4eV9FaTRqSGlJcHJhdDhlRU1VX2MzTU0wbTRZREZvQTBuSEFMaUZCa1hwSmdfR3lwTUtjMzhrd0J0NFd6LUg5YXFCX0prYkNRblMyTHU1ZHNkejhvcm0tTlZTeDZldnY0U2hKMHBDX2p6eG9maDJscUc2TEFtdDRqSnp1Q2hOWDZYZ2plMWlHbG4xWEd0SnVEbG5fSnViS3hUalhQc3hRWUpoYVNOYzdBRG45Qm5tZUhNeEQ2R21nV24wenI?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 01:51:00 GMT",
+      "source": "Mid-Day",
+      "description": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 Mid-Day",
+      "summary": "In Mumbai, the BMC has issued 800 notices over air pollution, yet the city's Air Quality Index (AQI) remains above 100. Mid-Day reported this update on December 26, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-27T11:39:06.509Z"
-    },
-    {
-      "id": "title:delhi wakes up to fog very poor air imd issues red alert for 6 up districts including noida and ghaziabad",
-      "title": "Delhi wakes up to fog, ‘very poor’ air; IMD issues red alert for 6 UP districts, including Noida and Ghaziabad - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1ctUjdtY2pWcVdTQjFOTThfVS1YTTVtSkJzb1pVbC1KOXNqTzFiY3Q4NHlSZkxkMHNQaWNEOVlSNTNDZy1pWEpGcGtfd0VremliQW5ZcjRlOVhobTRxSW15WmhMQXBPTG9xbjgwZkItVHQ3aHJBWXJIaVRwLTltVlF0REFKNjJ3WUtDQzBMZkJrcm1hWTdncFF5cGt2Z2gyeUR1cXFHV2E2R2Z6UmhvdlZ1WFNudHcwYW9qRUNzLXA5QV9l0gHKAUFVX3lxTFBfQ3pNUWRkQS1lWkFqLTNiNWxkLXhsMnB2d1JFY2lLYXhpQUZ6YmtTSXZ3VW5fVlVCVFhzbjBmQzRjT3RiMmxUQkF4NXRxamJwdTZNSHRNOU9SWTBUV3VjNXJsd1JEVmpfczJJUDFKZ29haXM5X0M4NE1mdklOaWxiN2FZUjBiMnNpVG5tejBqMWVESWt2Q0JSQzdxblIwZWsyb2w2Tjl5RDY3S3ZhVENfTVF5TU9NS0ptbmgwOV9HNF9BMDhDaS13ZlE?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 03:16:00 GMT",
-      "source": "The Statesman",
-      "description": "Delhi wakes up to fog, ‘very poor’ air; IMD issues red alert for 6 UP districts, including Noida and Ghaziabad The Statesman",
-      "summary": "Delhi woke up to fog and 'very poor' air quality, while the IMD issued a red alert for six districts in Uttar Pradesh, including Noida and Ghaziabad. This was reported by The Statesman on Sunday, December 27, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Uttar, Pradesh."
-      ],
-      "summarizedAtIso": "2026-12-27T04:04:10.816Z"
+      "summarizedAtIso": "2026-12-27T17:50:54.253Z"
     }
   ]
 }
