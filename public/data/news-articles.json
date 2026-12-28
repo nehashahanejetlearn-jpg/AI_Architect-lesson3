@@ -2,10 +2,24 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-28T09:31:41.023Z",
+  "fetchedAtIso": "2026-12-28T20:38:04.696Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "id": "title:environment minister reviews measures to mitigate air pollution in delhi ncr",
+      "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 08:07:22 GMT",
+      "source": "News On AIR",
+      "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR",
+      "summary": "The Environment Minister is reviewing measures to mitigate air pollution in Delhi-NCR. This report was published by News On AIR on December 26, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T15:59:34.940Z"
+    },
     {
       "id": "title:not enough bmc hands to monitor aqi",
       "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
@@ -19,6 +33,52 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-28T09:24:45.527Z"
+    },
+    {
+      "id": "title:new proposal puts health at the heart of india s national clean air programme",
+      "title": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme - Health Policy Watch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3BsbS1ncXdGQTBiQ3p6WFpBS0Z5WUFfa1ZfZ2ZnaVRQUTN4Y1RCbGdjeDRHMnIzSjJIV0d5dEVYU3JqWnRvQzFnMWRiVG84R0FEZUNndlBBQkxjUi0yZ1dJZi1mVWxKUjZETE5lQ2VxR0ZDN0stY2V4S2FpTE9JTDhqS1BZVkNJRFpvUU1NUEdXWG9IdU04MHRJSjQtcnFZeUtSZ0NsQ2RaT0YzX1E?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 14:33:49 GMT",
+      "source": "Health Policy Watch",
+      "description": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme Health Policy Watch",
+      "summary": "A new proposal aims to place health at the center of India's National Clean Air Programme. This was reported by Health Policy Watch on December 28, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): India's."
+      ],
+      "summarizedAtIso": "2026-12-28T20:36:38.579Z"
+    },
+    {
+      "id": "title:overnight rain in delhi due to cloud seeding aqi dropped due to exercise officials",
+      "title": "Overnight rain in Delhi due to cloud-seeding, AQI dropped due to exercise: Officials - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbmM1Y0RhcWx0Zkp4cWhaM2JkZTRYY0pqWFZ2SHcwWHZfdkN5RnNRVHhoSlEzYjY1a1lPLWdvdTJCa1VfbUlqWTRoSzlPeHhpRGY4T01YUVZHTTZSWi1ZTVB4WGNTbjRFbm1IaGdnMlQxX2U2TnhfNi1kT21xd21iRlY0OUt2d2xqUnFwX3VPNWhyVWxwMkNXU1BtNUlPM3VKUWlubXUxX3ZfSkJJakFsbnlmdVdaTG1EcUo1WjdkTG1hQ3BCN3Z3YXZpZ2VZRHlMT0pwT1VQeFA5WjV2X3fSAeQBQVVfeXFMUEMxY3RKaUxISENybmZ6c1JZUzlyRDc3dkd3ZG9rWXoyM0FPa2hIaTd1MEk2UWNsMnRWZDdaSnhHMF8yd1c3SGZhemFKRXlxd3c0NWxlQ09tTFJJUWJCTkQzQUVWM0Q1d1E1N0ZKblNTUnoyMjdUQVNWYlJ2TlNLQlRzUHc0ZjNlbDAzWHFORExiOFFjN2t3TVp4dDZ6bXIzSERacDRJT3BZT0xDazBiRzJYV2MxdktJRi1EajczZnQwdUtkSDVDSlM4cUpTOWdHUnZPWWpBMEVsQ1RESjVwQlVYa3dG?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 20:00:00 GMT",
+      "source": "The Hindu",
+      "description": "Overnight rain in Delhi due to cloud-seeding, AQI dropped due to exercise: Officials The Hindu",
+      "summary": "Officials said overnight rain in Delhi occurred due to cloud-seeding and that the Air Quality Index (AQI) dropped as a result of the exercise. The Hindu reported this on December 28, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-28T20:37:07.026Z"
+    },
+    {
+      "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
+      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
+      "source": "orfonline.org",
+      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org",
+      "summary": "An article argues that Delhi's clean air strategy needs a reset because of what it calls the illusion of pollution control. The report was published by orfonline.org on December 27, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-27T11:36:07.408Z"
     },
     {
       "id": "title:explained delhi weather today aqi above 300 despite rain why is the capital still choking",
@@ -49,50 +109,6 @@
       "summarizedAtIso": "2026-12-28T09:26:53.129Z"
     },
     {
-      "id": "title:environment minister reviews measures to mitigate air pollution in delhi ncr",
-      "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 10:38:42 GMT",
-      "source": "News On AIR",
-      "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR",
-      "summary": "The Environment Minister is reviewing measures to mitigate air pollution in Delhi-NCR. This report was published by News On AIR on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T15:59:34.940Z"
-    },
-    {
-      "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
-      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
-      "source": "orfonline.org",
-      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org",
-      "summary": "An article argues that Delhi's clean air strategy needs a reset because of what it calls the illusion of pollution control. The report was published by orfonline.org on December 27, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Delhi's."
-      ],
-      "summarizedAtIso": "2026-12-27T11:36:07.408Z"
-    },
-    {
-      "id": "title:delhi s air quality stays in very poor category as aqi touches 334 latest news delhi",
-      "title": "Delhi's air quality stays in ‘very poor’ category as AQI touches 334 | Latest News Delhi - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUnZpaWdiRXQ0TnItVUw1cGs4eDB3aEtxN0hTLVNScXhkaHc4QklBZnpONGdBcHlxbWUzZkZsazR6NDl2c25neVdOOWVTM0FkTEFMOFFnRl9XZzJLeWdkaVFBcjVNT3c5UEJLRUVXUWhLd2ZaOE1nRVI4OUptMUFlTmFwWmVsa3lIV2J6N0ZGM1EzMlpybjFyYmQzNTZSc2FsbTRvWjRSdEpUd2xYbEFrcklHWDZUTlowemdYZm5GMUM5MXhaZzNma3JtbnFuLXRQ0gHWAUFVX3lxTE82OFRiZXp2RUpDY2Z6QlpJZHAxYUs5bndKNUplZnVHVTJDaW9TUnFNbDZhZi1meDdVZC1fWHF4aFFESk1DLVVtS1FCSWZvUjJHbXB5UGVjWEV0VlFKQ1lacGNsMnI1Y21VTDNNVm54YUdkVll1THY0SDZwV3RqMkU0RC00b1RkSVVTbXBGaGFKTUFzUzlxbXQ1S1NfenViMUlJWHIybjdEbFFVbmZjMHpuNVc2NmNfSDVGYlJwQkxuY25aUEJpQ3lwbXd3eGxWR1AzTl9taXc?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 02:47:14 GMT",
-      "source": "Hindustan Times",
-      "description": "Delhi's air quality stays in ‘very poor’ category as AQI touches 334 | Latest News Delhi Hindustan Times",
-      "summary": "Delhi's air quality remained in the 'very poor' category as the AQI reached 334. Hindustan Times reported this on December 28, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-28T09:29:07.552Z"
-    },
-    {
       "id": "title:static for days near zero logically impossible researcher flags anomalies in delhi air pollution data",
       "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
@@ -107,18 +123,18 @@
       "summarizedAtIso": "2026-12-25T17:00:46.847Z"
     },
     {
-      "id": "title:delhi ncr weather rain dense fog and toxic air mark morning winter chill set to intensify",
-      "title": "Delhi-NCR weather: Rain, dense fog and toxic air mark morning; winter chill set to intensify - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYTd0c3owbzJGSHpRNlN1ZHRCZUpqY3ZsS2o0UnMtZk9KeVZnaFBiTVRSa1V2VzVXdG5IRVFWMTZEOHgwRkU0Wks5M0dkQ0duNTE1SDJOeEJhYzRnaEZJaGt4eG56anFVOHd0QV9HVmtNYU45RWpHYXM2RVduMWw1U1JYdEdxVjE4UTJZdlFHUHg0aEdMVklJTi04NFl3OURWdjdXcElhaklaaUFZT3ZCLXBDdTVJT1hzMUlWTkRKYmRFcFhs0gHKAUFVX3lxTE5uUl9SQ1ZxczlQaGFudjh3R3EyVUdDQXhRelpsWFcyZ3VSTE93Ujd5cDlWQ0FtbU04VnctSjJ2a3R4QTJ2WTBDb1k1MDlEczYwZFpYTjJfX21tTTlPaUhsRFZwVXNOeDQzdVhwWjhhV2dYbHlUZk40S3B2LWxGUmJJRmphWEhCb244TVlacFlKeWVtVnBaQkpUcWlfQVBDQWRYbTNXQnZyRjJ0UU9CNERPWll2UHY0RnVEZHozNHhuZV8tYWhCUEVxY2c?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 03:26:00 GMT",
-      "source": "The Statesman",
-      "description": "Delhi-NCR weather: Rain, dense fog and toxic air mark morning; winter chill set to intensify The Statesman",
-      "summary": "Rain, dense fog, and toxic air marked the morning in Delhi-NCR, with the winter chill set to intensify. The Statesman reported this on December 28, 2026.",
+      "id": "title:rs 406 crore utilised by delhi ncr cities to fight air pollution from 2023 to 2026 kirti vardhan singh",
+      "title": "Rs 406 crore utilised by Delhi-NCR cities to fight air pollution from 2023 to 2026: Kirti Vardhan Singh - tennews.in",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajNlWXlsRGhVUHRVamlteHk0YzMzT1VQSTRsWlVWY2JBNE11SFB6OFc0NWdsSm85YXI4TUdibWlzQW53Y0tKckRMMURkekJYU2ZmNFdicTgxLTNDRG9faS1fRmQ1TXpENVo4ZlVIbHpjWVBCZFpFUjVKVWYxMWt0aHJGWkRpZ1RVVmpmQ3NOekUwbmU3UFA0QldfV3lqQW5YS0pCWWJ4T0s3WVVvZ0plU0tKZTFoVk9lWndZWnJoMA?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 16:33:39 GMT",
+      "source": "tennews.in",
+      "description": "Rs 406 crore utilised by Delhi-NCR cities to fight air pollution from 2023 to 2026: Kirti Vardhan Singh tennews.in",
+      "summary": "Delhi-NCR cities used Rs 406 crore to fight air pollution from 2023 to 2026, according to Kirti Vardhan Singh. This was reported by tennews.in on December 28, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-28T09:30:49.327Z"
+      "summarizedAtIso": "2026-12-28T20:38:04.446Z"
     },
     {
       "id": "title:delhi is at last getting serious about cleaning up its air",
@@ -133,20 +149,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-27T17:48:03.007Z"
-    },
-    {
-      "id": "title:another troubling morning in delhi aqi crosses 400 in several areas check your locality",
-      "title": "Another Troubling Morning in Delhi! AQI Crosses 400 in Several Areas, Check Your Locality - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUmVmakczckc0MWV0bGpNVjZnSXZnYS1LN1lIOEZJb09jYzVab29qcVZSQ0RmMWlIekxXT3ZuaGhzc3k3X09OaU5WeVVpMmp6djduWVdkQm5EclNHNGVKOGRIOXZ4RERRWFc0Y2ln0gFzQVVfeXFMT1BBTFNpWFZGWkx0bDJ3dGprWU92Wm43UnhuU3BLWWpFOF9EdWxZcDlnYnJZWGhabzJOWXVtQnNfTEYzS0NDWEFsSWl3aWJJMTVZb05PODJxMmxqYmpxVnhsajRxOUZyRmxLR0dEZi0zWVV4RQ?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 02:32:37 GMT",
-      "source": "Dynamite News",
-      "description": "Another Troubling Morning in Delhi! AQI Crosses 400 in Several Areas, Check Your Locality Dynamite News",
-      "summary": "The Air Quality Index (AQI) in several areas of Delhi has crossed 400 on another troubling morning. Dynamite News reported this update on December 28, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-28T09:31:40.773Z"
     }
   ]
 }
