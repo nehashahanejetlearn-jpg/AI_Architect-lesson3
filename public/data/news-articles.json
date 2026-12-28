@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-27T21:51:18.344Z",
+  "fetchedAtIso": "2026-12-28T01:58:59.090Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -23,34 +23,6 @@
       "summarizedAtIso": "2026-12-27T11:36:07.408Z"
     },
     {
-      "id": "title:delhi is at last getting serious about cleaning up its air",
-      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
-      "source": "The Economist",
-      "description": "Delhi is at last getting serious about cleaning up its air The Economist",
-      "summary": "Delhi is reportedly at last getting serious about cleaning up its air. This was reported by The Economist on December 27, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-27T17:48:03.007Z"
-    },
-    {
-      "id": "title:not enough bmc hands to monitor aqi",
-      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 12:52:47 GMT",
-      "source": "Mumbai Mirror",
-      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
-      "summary": "There are not enough BMC staff available to monitor the Air Quality Index (AQI). This brief report was published by Mumbai Mirror on December 25, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T02:45:06.266Z"
-    },
-    {
       "id": "title:environment minister reviews measures to mitigate air pollution in delhi ncr",
       "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
@@ -63,6 +35,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-26T15:59:34.940Z"
+    },
+    {
+      "id": "title:delhi is at last getting serious about cleaning up its air",
+      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
+      "source": "The Economist",
+      "description": "Delhi is at last getting serious about cleaning up its air The Economist",
+      "summary": "Delhi is reportedly at last getting serious about cleaning up its air. This was reported by The Economist on December 27, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-27T17:48:03.007Z"
     },
     {
       "id": "title:delhi s air quality worsens to 326 transport emerges as biggest identified local source of pm2 5 pollution",
@@ -93,18 +79,31 @@
       "summarizedAtIso": "2026-12-25T17:00:46.847Z"
     },
     {
-      "id": "title:delhi wakes up to thick smog as aqi stands at 312 in very poor category",
-      "title": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVGp4MjZuTXRVWk5vQjNwWllmeEhNbjZlUWYyV0xPYTZHbm9uOE1wRHN2a3BoTWV2eVdqb0xic2luWGlkZDVtY3RBdlRoaVVHRUUyOHBkcUxTMHdDWFpJbmRZQlFkVUJXS05IVHppb3NDZGVlR0NZWFUzbUVUanAxdjVnemI4M0xFZE1rWmFCZkVlUTJuMmE2WGtSSGxRUUxlcWQ5cXlwUFQxSlM3V2tjZE1vdHpsdnlOMmtvT3VhdnQ5Mlcwbm90TXZfbV9LR21KS0HSAdcBQVVfeXFMTmJXc0lJbnJxeGk4b294ZlI3WENIcDV3LV9PVWNlVWhWZzAwREVUSHRUeE9scGhJLXEyMWxVMjVvNjM1LXRva1hvTkRNcXNhMm9FVzZYTXZWVlJfVGJZMHRLWHBrUlhrOV85NnZsenNBVENzVm5vYVp3NFFvX3VtdXpnSGJhczhRdy05NUpKOFlXVlMydmRYeWhkaEwzTFJOZ2g0Xzc1NzFuTU1CdmFBV2s0N3lhR0NfYWF6ZUxkY1RubEJwV2c4dThCZExZRnR3Tmt1UTNMdFU?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 02:44:43 GMT",
+      "id": "title:delhi air very poor as aqi tops 400 at many stations rain likely today",
+      "title": "Delhi air 'very poor' as AQI tops 400 at many stations; rain likely today - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLV9QaFdqMXF0b19QWlhzNFMtRkhJWk9UY1VMMldOaTgyLUNqVHVsZTUyTFhsNGZYYXpicld4TnpvbTJMamE3Q0Vqak5PSFFjUzA1dldzWnRjZVdqRjdEampfc0E0cHZiTE01NUNxOXRXeFdpX0MyTXZjSUMwYlZRVW14bmJMeDNvTzNVTUNaNDdYVEZrQXk5VndzU3RQQTR1SzR2QktvaFZocFg1M0phSG8xYUJ4YTN2aEc3OXFIaGVnOTE2NnpFR2UxN1ZXVFFf0gHWAUFVX3lxTE5ZMnlzUjVsMS11alUwTGFTak1DaXY0UzRZODI4Skc0Z1JxSTQtTEI5d2V0VHNtR2dGRTdzYzM4S2tvbkJKQzRXb2RCR2Y1YnBlS1Nvbk5JaEZKbEVxVF94VV8xbmp4MmZSNXhoZmRWdVhiY2RGT3RINlAwY1Y3TjBGNGJTR0RiYXBoTVJNMXM4SHJ3RWRtdDg1NktPa1ZSVTlFM21HV0lKQXk3Y2p5bGpoczZNNjlxSjlkYnhLVEt2TFotVmVSYzVCZi1Tam5YNk41bk5sUnc?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 04:18:18 GMT",
       "source": "Business Standard",
-      "description": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category Business Standard",
-      "summary": "Delhi woke up to thick smog as its Air Quality Index (AQI) stood at 312, placing it in the 'very poor' category. This update was reported by Business Standard on December 27, 2026.",
+      "description": "Delhi air 'very poor' as AQI tops 400 at many stations; rain likely today Business Standard",
+      "summary": "Delhi air 'very poor' as AQI tops 400 at many stations; rain likely today Business Standard",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
+      "id": "title:mumbai air pollution bmc issues 800 notices but aqi remains above 100 mid day",
+      "title": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 - Mid-Day",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLTBDeHpHNDI3R3NhTmxvVnZUQjlhLUZnV1lIS1RrVWg0TFFuV29DQVRiVnc4eV9FaTRqSGlJcHJhdDhlRU1VX2MzTU0wbTRZREZvQTBuSEFMaUZCa1hwSmdfR3lwTUtjMzhrd0J0NFd6LUg5YXFCX0prYkNRblMyTHU1ZHNkejhvcm0tTlZTeDZldnY0U2hKMHBDX2p6eG9maDJscUc2TEFtdDRqSnp1Q2hOWDZYZ2plMWlHbG4xWEd0SnVEbG5fSnViS3hUalhQc3hRWUpoYVNOYzdBRG45Qm5tZUhNeEQ2R21nV24wenI?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 01:51:00 GMT",
+      "source": "Mid-Day",
+      "description": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 Mid-Day",
+      "summary": "In Mumbai, the BMC has issued 800 notices over air pollution, yet the city's Air Quality Index (AQI) remains above 100. Mid-Day reported this update on December 26, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-27T04:04:01.251Z"
+      "summarizedAtIso": "2026-12-27T17:50:54.253Z"
     },
     {
       "id": "title:delhi records very poor quality with 312 aqi",
@@ -121,6 +120,19 @@
       "summarizedAtIso": "2026-12-27T11:36:54.544Z"
     },
     {
+      "id": "title:delhi recorded 2 43 lakh cases of acute respiratory illness in last three years j p nadda",
+      "title": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzdRN0w5U1c0MURTU2wzMXhBZXhpZ2I4N1FkOG9IelhXbzBlaXktSmYzZFFoTFBDY0xrcUNmcFk0NnVpaG4wdTR6YTgxc3Z2YUxKX0UzZ0htTjBNOGpjSzgydElnUklWclRRaE1NNDJMaTc0T2pVQm1DbllhVGh0Zk1RWmFlUFR0NVk0NzBqRzM0M1JFYzFETnJwUWJuSkRaS3VJajNRQTk2Vlk4ck9CQkV3dENZSHk5R01STEtZbm90SUlEbkpfWUZmcTdSU2ZPdU1FNnRKLTBFN1E?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 06:19:37 GMT",
+      "source": "Deccan Herald",
+      "description": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda Deccan Herald",
+      "summary": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda Deccan Herald",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
       "id": "title:delhi wakes up to dense fog as aqi remains very poor rail air traffic affected",
       "title": "Delhi Wakes Up To Dense Fog As AQI Remains ‘Very Poor’; Rail, Air Traffic Affected - ETV Bharat",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXBxZ2U2YzF3SkxKLXAxc0FGNmRMNnU2TTVMZlBjVkQxQzVuWVZScjlnYldIR0piYy1nNUVaVnNHR01xY0dHNVJhVi05VzVRSnNEWnBVb2pJLUdtMTJ4Y3RvOEpRWHlGLWw3QlZKYUNRTFlDM180TWttbkMydnlVbXc4bG8tUGJOZ1hCOXlsLTJSQTR3OUh1MlR6U0RzcE5wTWZ2RXhzRzNIMmdsLVAyN1E5NWg4YlhwSzJGd29YTDNNNXJFSVYzStIBzgFBVV95cUxOaFFndjcwRXI0aEpobkNHRTZHUTJiYjdqWWFoNTU2eS1ZVW5HZ0piVmFMelY1MjAyUkV0eHJsbE9mSS1WTlpKamk0b0hkVzhQcTd1ZEZ0bG0zeHhzN0J4a1VUUnBfdkRuLS1mNWxpVF81aldTZWRfTkxYTzJFWVRDSmdSNkNqQzYtUWR0TEZ3OFJYazBndDluQUVLOFlaYjlzUDBINUxkREM4VlRpQ2dzeXQtYmxyOENlRVAyUGd4UmpxNTlEUV91aERsa0lQUQ?oc=5",
@@ -133,20 +145,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-27T11:37:55.188Z"
-    },
-    {
-      "id": "title:mumbai air pollution bmc issues 800 notices but aqi remains above 100 mid day",
-      "title": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 - Mid-Day",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLTBDeHpHNDI3R3NhTmxvVnZUQjlhLUZnV1lIS1RrVWg0TFFuV29DQVRiVnc4eV9FaTRqSGlJcHJhdDhlRU1VX2MzTU0wbTRZREZvQTBuSEFMaUZCa1hwSmdfR3lwTUtjMzhrd0J0NFd6LUg5YXFCX0prYkNRblMyTHU1ZHNkejhvcm0tTlZTeDZldnY0U2hKMHBDX2p6eG9maDJscUc2TEFtdDRqSnp1Q2hOWDZYZ2plMWlHbG4xWEd0SnVEbG5fSnViS3hUalhQc3hRWUpoYVNOYzdBRG45Qm5tZUhNeEQ2R21nV24wenI?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 01:51:00 GMT",
-      "source": "Mid-Day",
-      "description": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 Mid-Day",
-      "summary": "In Mumbai, the BMC has issued 800 notices over air pollution, yet the city's Air Quality Index (AQI) remains above 100. Mid-Day reported this update on December 26, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-27T17:50:54.253Z"
     }
   ]
 }
