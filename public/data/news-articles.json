@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-28T20:38:04.696Z",
+  "fetchedAtIso": "2026-12-29T03:34:05.822Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -51,18 +51,18 @@
       "summarizedAtIso": "2026-12-28T20:36:38.579Z"
     },
     {
-      "id": "title:overnight rain in delhi due to cloud seeding aqi dropped due to exercise officials",
-      "title": "Overnight rain in Delhi due to cloud-seeding, AQI dropped due to exercise: Officials - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbmM1Y0RhcWx0Zkp4cWhaM2JkZTRYY0pqWFZ2SHcwWHZfdkN5RnNRVHhoSlEzYjY1a1lPLWdvdTJCa1VfbUlqWTRoSzlPeHhpRGY4T01YUVZHTTZSWi1ZTVB4WGNTbjRFbm1IaGdnMlQxX2U2TnhfNi1kT21xd21iRlY0OUt2d2xqUnFwX3VPNWhyVWxwMkNXU1BtNUlPM3VKUWlubXUxX3ZfSkJJakFsbnlmdVdaTG1EcUo1WjdkTG1hQ3BCN3Z3YXZpZ2VZRHlMT0pwT1VQeFA5WjV2X3fSAeQBQVVfeXFMUEMxY3RKaUxISENybmZ6c1JZUzlyRDc3dkd3ZG9rWXoyM0FPa2hIaTd1MEk2UWNsMnRWZDdaSnhHMF8yd1c3SGZhemFKRXlxd3c0NWxlQ09tTFJJUWJCTkQzQUVWM0Q1d1E1N0ZKblNTUnoyMjdUQVNWYlJ2TlNLQlRzUHc0ZjNlbDAzWHFORExiOFFjN2t3TVp4dDZ6bXIzSERacDRJT3BZT0xDazBiRzJYV2MxdktJRi1EajczZnQwdUtkSDVDSlM4cUpTOWdHUnZPWWpBMEVsQ1RESjVwQlVYa3dG?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 20:00:00 GMT",
-      "source": "The Hindu",
-      "description": "Overnight rain in Delhi due to cloud-seeding, AQI dropped due to exercise: Officials The Hindu",
-      "summary": "Officials said overnight rain in Delhi occurred due to cloud-seeding and that the Air Quality Index (AQI) dropped as a result of the exercise. The Hindu reported this on December 28, 2026.",
+      "id": "title:delhi pollution takes breather aqi drops to 169 transport leads emissions",
+      "title": "Delhi pollution takes breather: AQI drops to 169, transport leads emissions - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnlJOVBJcGxwbGIyMGktZm9XMEwxWnFwTnBHMzFFX2hGdHlMaXJhLWlmMkpHMHpmTlhOMlIzRWVHRTFlZGZhQzMtNnljTUI1eUltUnN4RmpEWEF3WXVDcVktVTNtRDRHcWV0OVFRZjBlYXVxeWRXZkdnQmI2THcwUDFQQTdtTm1DVzlYS21fQVNSbDRsR3loT29PaGRVOXZQZUYyVTVFamw4VEhhWXZ4XzNLRnZsV2U5TjhhSnNOMm96bzh1MjNDRjlyUVJxcGNFR2ItVtIB2gFBVV95cUxOT1dEMUhjWi1NQWdZV25OS2FMNEtZMFY1OWdDSFJyNDFVVlUtVWxxM1NCc001S2tQcWpGWnE3ZEJHdTRNNG4tQjBQZnMtdlRvOWxWdFhldHhoTEwxd2R3NHQxdTJ0UTh4MVdsQk9tUF9fQ2lZc25zLWR3UnNZSEI4YmZtU0FZMVgxWlhCd1BESngtajMyUmgwN2xsTTJjTDNhYU1TRVVGd0Q1WEN1MHRGaXpHVTFwamxUYWtZOExTd0NXUjRmLXoxWEZDelFGSXdmNl9mbWtuUEtyUQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 02:18:30 GMT",
+      "source": "Business Standard",
+      "description": "Delhi pollution takes breather: AQI drops to 169, transport leads emissions Business Standard",
+      "summary": "Pollution in Delhi took a breather as the Air Quality Index (AQI) dropped to 169, with transport leading emissions. The update was reported by Business Standard on December 29, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-28T20:37:07.026Z"
+      "summarizedAtIso": "2026-12-29T03:29:36.985Z"
     },
     {
       "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
@@ -81,60 +81,34 @@
       "summarizedAtIso": "2026-12-27T11:36:07.408Z"
     },
     {
-      "id": "title:explained delhi weather today aqi above 300 despite rain why is the capital still choking",
-      "title": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1pURWoxUVA2WkpFYlBndUVtLUxNYUs4T1RIU2xOOFhIU25SZENrMklRY095M3NsYmNtRndXUEZzUkdRNlRNbnpWQnlMVEktYmdiM2hVWVpkdFJVVzM5ZkgtVHNHUnFHTmNkMW9iTl85SkdWWE42aklJeTRSZGJXbzhOWE9rNlN1UDBHeV91NjZ4OGJQdkVJd0pCNzJfNWxzZE9oQmJQN3JfUGV5WlBIUTJ0RFMwS2cxMU80YnJ0Yms?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 03:34:02 GMT",
-      "source": "Open Magazine",
-      "description": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? Open Magazine",
-      "summary": "Delhi's Air Quality Index (AQI) remains above 300 despite rain, leaving the capital choking. This report was published by Open Magazine on December 28, 2026.",
+      "id": "title:delhi aqi update a breath of relief for now but how long will it last",
+      "title": "Delhi AQI Update: A Breath of Relief for Now, But How Long Will It Last? - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUU40Tk5BX19fcl9yTm1HbEpWbFp3cVNWQ0lLazhEcmt4N19heDlhUXBBX3JXaXJ3ZVZ3bEFlR2o5UFNnLUk4ZFBzWWRTNXRDTTNsYzdDMUhDRVh5Z29oeGwweHJobV93dEJjSXJHbTMyVDdzTTFDZmZEb2xxenJTRdIBhgFBVV95cUxNdENfVFdZeG13d3pVT0J2TV85aHhVajdZdkpyV3Z0MGw4dXVOX0pxMXI5b1ktVWFsbTlKa1ZoOEtRWHU1dDJrVmhrMUplXzFsTlVrYklyN0ZtWkFabXZkNmdDRzhnbEtyVVBhZ0NNR2RwR0xtbUNFMEZhd1RDX29SZEFIUVIxQQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 02:31:59 GMT",
+      "source": "Dynamite News",
+      "description": "Delhi AQI Update: A Breath of Relief for Now, But How Long Will It Last? Dynamite News",
+      "summary": "An update on Delhi's air quality index (AQI) notes a temporary sense of relief while questioning how long it will last. The report was published by Dynamite News on December 29, 2026.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-28T09:26:12.389Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-29T03:31:30.757Z"
     },
     {
-      "id": "title:parts of delhi receive rain air quality remains very poor at aqi 333",
-      "title": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHVQNTl3RVdEaS1TSkYwOTFQRTdocld4aEtqTllvNFRkNFllaHdPY3BZTzVrZjJUckpGdVNzbllPNWNaR1BXejM1V2QzV1ZSS1o1enllM3VmZ2JGbGt6R0RmcE1oUnN5Yzk4M0NHdGw1ck9ORm9mNGEwOWg4dVNTTTB4SzNOZVR4bmpTZEEzYk5vT09nbENUTWt3bnhWTkxwaklvX3RqOUFfQ1RJTE9JWFFuaDRFN2xVZkVvSF9pMzloMWRFek12SmQ0YTHSAdIBQVVfeXFMTU80X3BOS0ZXOW9TVWo0Rjc5YWdxemZOVkNFZE9iVG5aWHB5VENjY2F3QTduUmZhcnNCOElKT1RVRUd1UTNEWXhyT2wzZ292bFJMMXBoQk9EaVZnNTBaM2tKaGhkbENXRVJqdmVhUGdKdTBPWmNyem1qRm5XVExobkZUeU9aT3pSMDBGUGwta1JPVWFyYVNLTm41Z2Z4TVdyd1c3V0E0dzFtdGJCbjRoNENLQVluczRuR1VQX2JIZ0Y2d0gwUEFuakpSdUZ6OWpPaVpR?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 02:28:23 GMT",
-      "source": "Business Standard",
-      "description": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 Business Standard",
-      "summary": "Parts of Delhi received rain, while the city's air quality remained very poor with an AQI of 333. This was reported by Business Standard on December 28, 2026.",
+      "id": "title:overnight rain after cloud seeding improves delhi s aqi officials",
+      "title": "Overnight Rain After Cloud-Seeding Improves Delhi's AQI: Officials - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGNnTEg0cjdaMEJpaktSanBFTHdMZ1BsZDNRM0VGYmVWajN6Q09nc0tmU2g2SnBQcVdyV0lUbS14X0NobGR6NzRBUnNtaFZadkd6ejFIdWxhM09GSVpJOTdzRzF0X3MyM2trdXgyWFpfM1FSa1Fab0h2TENoS1dsLTM3VjNPMTkwQlhMWTFQQmZiRWlDV28wUWZaWVB1NkJ2aUczY0RVNmzSAbABQVVfeXFMTjYxeU5HQm8tQ3lvdlR4a2NyTGdCNTZxekQ5Q2tWOVJENV91cUJCVEdJMkNSWkRkNVY2R1NMQ1J3Q0VEZlpJWUh5U0lEYWJDbW5QbGRHREhGMHdzeFp6c1l6QmpYeEtIV3hvdE9zeVVPMXpaQnpzbHZ4UjZDN2ZQbDc0OEVPUTlHdlBIb2VBNGN3VUFMc1FxUWpCS2ZNVTFsTmJwOThJMkZxV295TTN6cUw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 22:05:35 GMT",
+      "source": "NDTV",
+      "description": "Overnight Rain After Cloud-Seeding Improves Delhi's AQI: Officials NDTV",
+      "summary": "Overnight rain following cloud-seeding has improved the Air Quality Index (AQI) in Delhi, according to officials. This update was reported by NDTV on December 28, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-28T09:26:53.129Z"
-    },
-    {
-      "id": "title:static for days near zero logically impossible researcher flags anomalies in delhi air pollution data",
-      "title": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data - TheWire.in",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHFMdVFUME03dHRxZnFPNW9yblBpUnZFVEc2a25rZkZLSGJZRHllR3FrbDRqcEVVZlkySVN4WGY1b09JM1BFQUxaSW5pZ25KTVdoblhqZHh6VXEtb0NKUzU4V0M4bXppMDVnY09FYjNqWk1hbUFWTmtrTnZ4eVhpRnF4R1otMkJva0xZeW1tWU5xMV9XcHgzbWxTd0PSAaIBQVVfeXFMT194SHFsY2JsSlBfUlhCUkJHQWZsMHZlaDhPRmlpZnFMbGI4T1pwWHFDbjZyeWY3WUQ2blB2MjVUcmtIXzV1YkJDWnd2a0stVW9wUF8zOXJjMFlaRDh3X2NoQTNvLXlfZnB6OUN4dlZ4cHcyX0lZRlVyV1JUTDV2VndJWG5Ha0ZGSnl4dEJXWUlLWl92ZGx4c2ZqM1dDVEg1U1N3?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 16:36:36 GMT",
-      "source": "TheWire.in",
-      "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in",
-      "summary": "A researcher has flagged anomalies in Delhi air pollution data, describing the readings as static for days, near-zero, and logically impossible. TheWire.in reported this on December 25, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-25T17:00:46.847Z"
-    },
-    {
-      "id": "title:rs 406 crore utilised by delhi ncr cities to fight air pollution from 2023 to 2026 kirti vardhan singh",
-      "title": "Rs 406 crore utilised by Delhi-NCR cities to fight air pollution from 2023 to 2026: Kirti Vardhan Singh - tennews.in",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajNlWXlsRGhVUHRVamlteHk0YzMzT1VQSTRsWlVWY2JBNE11SFB6OFc0NWdsSm85YXI4TUdibWlzQW53Y0tKckRMMURkekJYU2ZmNFdicTgxLTNDRG9faS1fRmQ1TXpENVo4ZlVIbHpjWVBCZFpFUjVKVWYxMWt0aHJGWkRpZ1RVVmpmQ3NOekUwbmU3UFA0QldfV3lqQW5YS0pCWWJ4T0s3WVVvZ0plU0tKZTFoVk9lWndZWnJoMA?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 16:33:39 GMT",
-      "source": "tennews.in",
-      "description": "Rs 406 crore utilised by Delhi-NCR cities to fight air pollution from 2023 to 2026: Kirti Vardhan Singh tennews.in",
-      "summary": "Delhi-NCR cities used Rs 406 crore to fight air pollution from 2023 to 2026, according to Kirti Vardhan Singh. This was reported by tennews.in on December 28, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-28T20:38:04.446Z"
+      "summarizedAtIso": "2026-12-29T03:32:52.504Z"
     },
     {
       "id": "title:delhi is at last getting serious about cleaning up its air",
@@ -149,6 +123,34 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-27T17:48:03.007Z"
+    },
+    {
+      "id": "title:explained delhi weather today aqi above 300 despite rain why is the capital still choking",
+      "title": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1pURWoxUVA2WkpFYlBndUVtLUxNYUs4T1RIU2xOOFhIU25SZENrMklRY095M3NsYmNtRndXUEZzUkdRNlRNbnpWQnlMVEktYmdiM2hVWVpkdFJVVzM5ZkgtVHNHUnFHTmNkMW9iTl85SkdWWE42aklJeTRSZGJXbzhOWE9rNlN1UDBHeV91NjZ4OGJQdkVJd0pCNzJfNWxzZE9oQmJQN3JfUGV5WlBIUTJ0RFMwS2cxMU80YnJ0Yms?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 03:34:02 GMT",
+      "source": "Open Magazine",
+      "description": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? Open Magazine",
+      "summary": "Delhi's Air Quality Index (AQI) remains above 300 despite rain, leaving the capital choking. This report was published by Open Magazine on December 28, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-28T09:26:12.389Z"
+    },
+    {
+      "id": "title:mumbai records lowest aqi in nearly two months at satisfactory 87 mid day",
+      "title": "Mumbai records lowest AQI in nearly two months at satisfactory 87 - Mid-Day",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekpYbk5XaEZOLXotM01tanBpSVN4Ql9fVWV0d2xjeFZ6ZVdNVFRyRDJwZXItTmdmNHNjVFdJb2tQaGF3VGNQSjROUkcybXhvUEJSV3NZc0ZMaHp6Vl9NamNjbV9KbExQam44MzcwSWxwRlpjUndRNjg1ZlhUVGJKMzNfUHUzT19wcVF1bklWT3ZjQ0liRHJGZmJ4Z3hNSjBvbDJRbGlfcE1ZSEhUbHFFSHY0bXRpT1A1SGVIdHU3UQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 02:26:00 GMT",
+      "source": "Mid-Day",
+      "description": "Mumbai records lowest AQI in nearly two months at satisfactory 87 Mid-Day",
+      "summary": "Mumbai has recorded its lowest Air Quality Index (AQI) in nearly two months at a satisfactory level of 87. This update was reported by Mid-Day on December 29, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-29T03:34:05.572Z"
     }
   ]
 }
