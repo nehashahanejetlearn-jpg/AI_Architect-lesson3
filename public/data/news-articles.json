@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-30T09:00:21.955Z",
+  "fetchedAtIso": "2026-12-30T16:51:37.558Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -35,18 +35,50 @@
       "summarizedAtIso": "2026-12-27T17:48:03.007Z"
     },
     {
-      "id": "title:explained delhi aqi why the capital is set for its cleanest december in 11 years",
-      "title": "EXPLAINED | Delhi AQI: Why the Capital Is Set for Its Cleanest December in 11 Years - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2FkQVBkc1YtLXBaWUZqQVVXMFVTX00ySlgtZTNnekh0TXJ6WjZsdUs3blpvc21QUEJiY0RXOUQzS2VwNW0ycUpYLXRGMkpqdnZ1NVEtQ1J1YXYxdjNFZnJaTG5XSU9jMWJndjNMQjAxMDA3TjR3SEE5dldMa25oaVpGQTBJam0yZHVBZDh1NXN5QmZyeF95Z3B3N1JHeXZhemYybklrMHp3b3oxVzZpb3NSVm0?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 02:07:08 GMT",
+      "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
+      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
+      "source": "orfonline.org",
+      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org",
+      "summary": "An article argues that Delhi's clean air strategy needs a reset because of what it calls the illusion of pollution control. The report was published by orfonline.org on December 27, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-27T11:36:07.408Z"
+    },
+    {
+      "id": "title:rekha gupta names waste air pollution and youth as delhi priorities for 2027",
+      "title": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 - NYOOOZ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREppcC1hd2p2UHljYkdxYTVUeFZ6aHpsWWFSTk9IRjRuaFVQYUR6QThaNDI3TVlOWjllRGxoX2ZmODVic3h0SUpYT2Z5bmtvbzgtcGtfZlFaVm1QNWJ6ZGJaSldJUUNtWHhrQXJRYlBFUTFESVgydWpybFNIZmoxWExPQ3NmMEVaSjluLS1HRFEyUkRCTk5DaGNPN1M?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 10:40:43 GMT",
+      "source": "NYOOOZ",
+      "description": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 NYOOOZ",
+      "summary": "Rekha Gupta has named waste, air pollution, and youth as Delhi's priorities for 2027. The update was reported by NYOOOZ on December 30, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-30T16:51:07.545Z"
+    },
+    {
+      "id": "title:delhi weather today temperature drops to 7 c aqi improves to 203 how cold will new year s eve be",
+      "title": "Delhi weather today: Temperature drops to 7°C, AQI improves to 203. How cold will New Year’s Eve be? - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRDFBZHNPTzhfekxlTTR2anByczAtM1BHQUpoN3lKTW1BbUliRFJCa2o2V2daYTlLSmViUjJoSUhEQTZUSGZlZFk3dmhiTUFQaE1NR2JKcXVEbVpENndneEItRjFrV21neTRhRlowLWVJd3lucDVuM0EwM0syWjlacUdhNDVYUEZEQUs1Vzg2dzFCRnJzd3R3TVFqTE9hSkhrb3hFNjRNZ01DS05LWWNIQVgwTE82b0lTWl9EeGJoLXI0bEtLYzlv?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 03:27:38 GMT",
       "source": "Open Magazine",
-      "description": "EXPLAINED | Delhi AQI: Why the Capital Is Set for Its Cleanest December in 11 Years Open Magazine",
-      "summary": "An article explains why Delhi is set for its cleanest December in 11 years in terms of its Air Quality Index (AQI). Open Magazine published this report on December 30, 2026.",
+      "description": "Delhi weather today: Temperature drops to 7°C, AQI improves to 203. How cold will New Year’s Eve be? Open Magazine",
+      "summary": "In Delhi, the temperature has dropped to 7°C while the AQI improved to 203. Open Magazine reported this on December 30, 2026, raising the question of how cold New Year’s Eve will be.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T08:58:02.747Z"
+      "summarizedAtIso": "2026-12-30T16:51:17.086Z"
     },
     {
       "id": "title:with aqi of 150 mumbai air quality deteriorates to moderate",
@@ -75,22 +107,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-30T08:58:38.209Z"
-    },
-    {
-      "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
-      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
-      "source": "orfonline.org",
-      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org",
-      "summary": "An article argues that Delhi's clean air strategy needs a reset because of what it calls the illusion of pollution control. The report was published by orfonline.org on December 27, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Delhi's."
-      ],
-      "summarizedAtIso": "2026-12-27T11:36:07.408Z"
     },
     {
       "id": "title:delhi s air quality met who standards on only 3 days in 2026 crea",
@@ -123,32 +139,20 @@
       "summarizedAtIso": "2026-12-30T08:59:48.124Z"
     },
     {
-      "id": "title:air purifiers seek a life beyond delhi ncr s winter pollution cycle",
-      "title": "Air purifiers seek a life beyond Delhi-NCR's winter pollution cycle - afaqs!",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZndHbkY4WDZIY0xKNjBWMUM5N2t3QmZrTVN5SERoU3J4OXlRSDk5bnR2dUx1eEtlWnVBekRjNEMxN2hxU29WT29xOGFJa2c4dW96dHRrTmZUb082a1E3eHJTTzJZM3ltdFZFOFEyOFdMMGRVcjJqOHlZVVlBeTI5SDhwU3U4WlBQTDI1NE1IMFNreTJ3R0JxWkp2TF96SHgyR3hPT0RDbldSQWM?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 00:00:37 GMT",
-      "source": "afaqs!",
-      "description": "Air purifiers seek a life beyond Delhi-NCR's winter pollution cycle afaqs!",
-      "summary": "Air purifiers are seeking a life beyond the winter pollution cycle in Delhi-NCR. This article was reported by afaqs! on December 30, 2026.",
+      "id": "title:new proposal puts health at the heart of india s national clean air programme",
+      "title": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme - Health Policy Watch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3BsbS1ncXdGQTBiQ3p6WFpBS0Z5WUFfa1ZfZ2ZnaVRQUTN4Y1RCbGdjeDRHMnIzSjJIV0d5dEVYU3JqWnRvQzFnMWRiVG84R0FEZUNndlBBQkxjUi0yZ1dJZi1mVWxKUjZETE5lQ2VxR0ZDN0stY2V4S2FpTE9JTDhqS1BZVkNJRFpvUU1NUEdXWG9IdU04MHRJSjQtcnFZeUtSZ0NsQ2RaT0YzX1E?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 14:33:49 GMT",
+      "source": "Health Policy Watch",
+      "description": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme Health Policy Watch",
+      "summary": "A new proposal aims to put health at the center of India's National Clean Air Programme. This development was reported by Health Policy Watch on December 28, 2026.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T01:11:41.529Z"
-    },
-    {
-      "id": "title:what is cloud seeding how delhi is trying to create artificial rain to fight air pollution",
-      "title": "What is cloud seeding? How Delhi is trying to create artificial rain to fight air pollution - Education Times",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNjZLakJ4UjF0eERGQmRHUlJCVDd4Y0NDVzVFUFpCQi0tQXM3d0xxancyaXZ1QTR6M3k0aWxHczNMbWE0Q0xkR0xINmxUb3kxWnlNejFUazRWSGppbUdTOUhiOENtTllwblFHbW44ak9WWkVBQWluV2JXOFJwUGx0cjlVWUtPNVAyaDBTQ25JWDhIbHFFZGxHTlpGQk9hamE4SnI1Z01BVmdxb2dHejExZlZkZ3A0amZTZWVkeF9tVlF5NFdqVFYxNWJQOElVZWxLSzI0cHdLX1ZRZE8yUkltbVVrRnFXRUw0X1k5X9IB8gFBVV95cUxOVmRQT1R3ZkphUExqSTZaZEtpNVB4VE9JNjFvd2VLVlVtSXl4eDFfZjdhUnk4OFFRWmp4Zko0Z2Y1dXN0djRfVzFQWEVVekdzaDRwUHZFOWZTZm9KUDEwbHlPbTVMOUN0VE5tUjhnYzJxT0JRMC01YWJDc29tbm9yTXhjVmxrNUZRRWRrR0o4WUxBN2N4RXQxU1RIR3U4ODVPZlZlTDlLWVAxVjdGLW03enl6RTlsZDBWZUlWUjVjUXJvY3J0QWYtaVNFRUYzeENFbjJvTU1OOTVEVFd0V0JiWW5Pb2ZYN0cxdkRhbkpsQW5Zdw?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 04:02:00 GMT",
-      "source": "Education Times",
-      "description": "What is cloud seeding? How Delhi is trying to create artificial rain to fight air pollution Education Times",
-      "summary": "Delhi is trying to use cloud seeding to create artificial rain as a way to fight air pollution. This was reported by Education Times on December 30, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T09:00:21.704Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): India's."
+      ],
+      "summarizedAtIso": "2026-12-30T16:51:37.307Z"
     }
   ]
 }
