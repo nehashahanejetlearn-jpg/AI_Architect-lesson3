@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-30T16:51:37.558Z",
+  "fetchedAtIso": "2026-12-30T22:40:29.439Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -81,18 +81,36 @@
       "summarizedAtIso": "2026-12-30T16:51:17.086Z"
     },
     {
-      "id": "title:with aqi of 150 mumbai air quality deteriorates to moderate",
-      "title": "With AQI of 150, Mumbai air quality deteriorates to moderate - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeUh0TEd1WlFROWpzTm9LcWlFaE5PUklzek53RDg4MGdPU0Q5TmdzNk8tSGVsemhWSnp1R2haRnJTZEJuVDFFbGhnV25raWllWWlhcFNXUGtuZ1hMS2M3UXVxUFRsNUMycjR5TU9Xc3NhaGRNalY5QmhqdG9UN0pRczgxZ2s2SFVrdFdBRVAtd3hmODJWWmdENFRzTHc1RnNnbUZ1MHdxM0lrU1hWdnRsNDV2dFFzVVB4YTdleHlPTUVETkpwOHF4cTBZdFVmbW85Mm56Q0tzaXR1RFE?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 03:01:59 GMT",
-      "source": "Rediff.com",
-      "description": "With AQI of 150, Mumbai air quality deteriorates to moderate Rediff.com",
-      "summary": "Mumbai's air quality deteriorated to the moderate category with an AQI of 150. Rediff.com reported this update on December 30, 2026.",
+      "id": "title:new proposal puts health at the heart of india s national clean air programme",
+      "title": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme - Health Policy Watch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3BsbS1ncXdGQTBiQ3p6WFpBS0Z5WUFfa1ZfZ2ZnaVRQUTN4Y1RCbGdjeDRHMnIzSjJIV0d5dEVYU3JqWnRvQzFnMWRiVG84R0FEZUNndlBBQkxjUi0yZ1dJZi1mVWxKUjZETE5lQ2VxR0ZDN0stY2V4S2FpTE9JTDhqS1BZVkNJRFpvUU1NUEdXWG9IdU04MHRJSjQtcnFZeUtSZ0NsQ2RaT0YzX1E?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 14:33:49 GMT",
+      "source": "Health Policy Watch",
+      "description": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme Health Policy Watch",
+      "summary": "A new proposal aims to put health at the center of India's National Clean Air Programme. This development was reported by Health Policy Watch on December 28, 2026.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T08:58:35.268Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): India's."
+      ],
+      "summarizedAtIso": "2026-12-30T16:51:37.307Z"
+    },
+    {
+      "id": "title:how the wind and weather cleared delhi s air not cloud seeding",
+      "title": "How the wind and weather cleared Delhi’s air, not cloud seeding - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1g1blZpaWtzUGM3RXRvcGtfU3ZzX25WZVRzRkJoU09Td1V0cm8wbnRudzdSTS1ac1lSOU9TeWJrN01CMlFkd1pQWWpyMjRabXY5Y240Z1A0N1JXZ3N3ajA0R3ZDd0EzVGlSbjRkMnhrdzF4cmdiYU1vUHRVemh5MFh6RdIBiAFBVV95cUxNY0FsSW5sY0hFTFRFYTJlQUFwNUxacU1lRnpPZlVYRWR1VWhweUlkSHkxODdUVzBkSEVBWmkzZ3Z3dnI3Z3A4cGZyLU93TXFUd1RIUlpxNFhSYjJPQVdyczZyVzZNRnNBNTd3RjE4VU1hcHJuazB0enhRazIyWXFZX2hzbzdvM2RP?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:26:50 GMT",
+      "source": "ThePrint",
+      "description": "How the wind and weather cleared Delhi’s air, not cloud seeding ThePrint",
+      "summary": "According to the headline, wind and weather, rather than cloud seeding, cleared Delhi's air. This was reported by ThePrint on December 29, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-30T22:39:31.735Z"
     },
     {
       "id": "title:delhi govt to focus on waste management air pollution and youth in 2027 rekha gupta latest news delhi",
@@ -109,50 +127,32 @@
       "summarizedAtIso": "2026-12-30T08:58:38.209Z"
     },
     {
-      "id": "title:delhi s air quality met who standards on only 3 days in 2026 crea",
-      "title": "Delhi’s air quality met WHO standards on only 3 days in 2026: CREA - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ0drVVE1U0QwcnN0S2NvVUZQMmxqSERva0JGOEJYZEE4dExDcTVMQnVNVjhlY0NXME1Tcm5teV9mRDlzVlRHSk9ocjB0a2VNYksySDNWaFhod01CRS03NVVITVFaQVV1LXQxTnZNeUo1VDhiUFllbjlnc3FPRExHRlN4UEpXa0o3N3d0N3NmQms0UnVNbDV0cDBWMjhaNVpZdXdqR1IyT1hIZTNwNENFZkNUR3V6R2xmZXB0bk9FR2NzSlNDR0HSAcwBQVVfeXFMUG9VN3RwSFE1ODNwOGRneVAyZUVsVkJ3YkE1YWNfUHFCS3RGdG96TjlXMzdLODFiWmFNNnYtaUpwaW1ERzBvd1lNTDdtQzItTlo2SWd1SXRNSEk4cU1ibmk1bGdMQl9LM3lhRHZiYlBpX3JYRF9pYVBfekNiM2lzRnBDOXY4d2EtRFFkN3lNVXp0VzFsNEw3eVlZNU1EdnNsbnMyYW5zODdlTDZzRzlfNlhKN2xSUlFod0xzaFBtQ054TW1ONEZKNzBHckY4?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 23:30:00 GMT",
-      "source": "The Hindu",
-      "description": "Delhi’s air quality met WHO standards on only 3 days in 2026: CREA The Hindu",
-      "summary": "According to CREA, Delhi’s air quality met World Health Organization (WHO) standards on only 3 days in 2026. This was reported by The Hindu on December 29, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): World, Health, Organization."
-      ],
-      "summarizedAtIso": "2026-12-30T01:10:59.597Z"
-    },
-    {
-      "id": "title:delhi records 226 clean air days aqi improves to 187 this year government",
-      "title": "Delhi Records 226 Clean Air Days, AQI Improves To 187 This Year: Government - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0ZTNVpHREtiTXlGQmM3OGRTR19raWZwa29LbF9odE1lUFNMaFRzWDVsVVdmZlRFalB5Nzh2VEFmeFdkMGdnWUxtQXZxOHdSdWl0dmpXbjFQUDJ4eEREb0lTR0w2bGNqWXNiTk5tRGtoWGRad1c2SzY3c3pJSXBsSXZKTVowRWVmdWdqbmJtWkdNQU51dFBheGEwUnlZMUVZOHk2WXpZeGV5MVk2dUdGNDFSS2bSAbwBQVVfeXFMUC1WMUI0M3FhN3pmQU1KNnNLVVdxX3FISmR2bHU3REZlSXZSdXFKMXhCOEYzdFpuZW9XMzV3UUdtcjIwOGdNcTJKVWpRRkpyV2l5ZXQ0ZjRkM2hBSVB2UEpFOFh0d1lhMWVnbUh5VWFUcDRUQU5QRVBwMlhDc0xFaVJVb18zVllmaTEyWTVnUkdkWi02WENzTTd1eUxPOTZFSXRrU0tvS2FHcEVwSkZNdlE2YmhGRThFeVZYU2U?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 01:42:01 GMT",
-      "source": "NDTV",
-      "description": "Delhi Records 226 Clean Air Days, AQI Improves To 187 This Year: Government NDTV",
-      "summary": "The government stated that Delhi recorded 226 clean air days this year and its AQI improved to 187. NDTV reported this update on December 30, 2026.",
+      "id": "title:delhi failed who air quality norms on nearly 99 of days over 11 years crea analysis finds",
+      "title": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds - Telegraph India",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFVJRm9uUFA3ZmQxVXl5Q3hSME4yV0lBZGlLTlJnSXM2N25HbDVfY29JWkJIUGJTcjYzNVVIZXo2UTlXNExIVU1JLWg5M3k5ZUE0cHppejQ2dzloOEpsb2JhTy1qaEdkd1lZODZzazdCMzA3T09OeWJVZ255aVRjdV9Oa29BTGN3eHdnUENYQ0Q1bVdndFV0TldiT2tsSzdqZHllWVZPZ3dSSXNmQW9GelJ6R1FyWmVhNW0xSXFtNHgwYUdVMFJKdEJ1VFlVRlJhZ0RhM1BHcTJ6a0F2UW1xRtIB5gFBVV95cUxQTFVLTlRNbDdNWFEzQ0toRDdMVzZpVUl3aU5IemVZdnRISkpIamRaaWk4ZWVuQ21MS0E2bllXbVZKc2ZxaldqOHh6dV9GNVJuYTlaYzRvQmFTbFg5SGdSbC0wWmFOcFdxa0RHaHlGbkJ2QWJhRktaSlpBV013NndDbndYNDcteWN6VVpWTTBQdkdVeXEzQkpVUlNEb2FJUXRRMTVmNWFYRkFwbGFFRzR4N2hhT3JZSEVPNkVZX0MtZU5JajZVRnJrZXQ3bWtKZ1NLcFZNTEhuR2ZPcTlycDR2V2NJV0xOdw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 11:18:02 GMT",
+      "source": "Telegraph India",
+      "description": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds Telegraph India",
+      "summary": "An analysis by CREA found that Delhi failed to meet WHO air quality norms on nearly 99% of days over an 11-year period. Telegraph India reported these findings on December 29, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T08:59:48.124Z"
+      "summarizedAtIso": "2026-12-30T22:39:50.816Z"
     },
     {
-      "id": "title:new proposal puts health at the heart of india s national clean air programme",
-      "title": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme - Health Policy Watch",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3BsbS1ncXdGQTBiQ3p6WFpBS0Z5WUFfa1ZfZ2ZnaVRQUTN4Y1RCbGdjeDRHMnIzSjJIV0d5dEVYU3JqWnRvQzFnMWRiVG84R0FEZUNndlBBQkxjUi0yZ1dJZi1mVWxKUjZETE5lQ2VxR0ZDN0stY2V4S2FpTE9JTDhqS1BZVkNJRFpvUU1NUEdXWG9IdU04MHRJSjQtcnFZeUtSZ0NsQ2RaT0YzX1E?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 14:33:49 GMT",
-      "source": "Health Policy Watch",
-      "description": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme Health Policy Watch",
-      "summary": "A new proposal aims to put health at the center of India's National Clean Air Programme. This development was reported by Health Policy Watch on December 28, 2026.",
+      "id": "title:parts of delhi receive rain air quality remains very poor at aqi 333",
+      "title": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHVQNTl3RVdEaS1TSkYwOTFQRTdocld4aEtqTllvNFRkNFllaHdPY3BZTzVrZjJUckpGdVNzbllPNWNaR1BXejM1V2QzV1ZSS1o1enllM3VmZ2JGbGt6R0RmcE1oUnN5Yzk4M0NHdGw1ck9ORm9mNGEwOWg4dVNTTTB4SzNOZVR4bmpTZEEzYk5vT09nbENUTWt3bnhWTkxwaklvX3RqOUFfQ1RJTE9JWFFuaDRFN2xVZkVvSF9pMzloMWRFek12SmQ0YTHSAdIBQVVfeXFMTU80X3BOS0ZXOW9TVWo0Rjc5YWdxemZOVkNFZE9iVG5aWHB5VENjY2F3QTduUmZhcnNCOElKT1RVRUd1UTNEWXhyT2wzZ292bFJMMXBoQk9EaVZnNTBaM2tKaGhkbENXRVJqdmVhUGdKdTBPWmNyem1qRm5XVExobkZUeU9aT3pSMDBGUGwta1JPVWFyYVNLTm41Z2Z4TVdyd1c3V0E0dzFtdGJCbjRoNENLQVluczRuR1VQX2JIZ0Y2d0gwUEFuakpSdUZ6OWpPaVpR?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 02:28:23 GMT",
+      "source": "Business Standard",
+      "description": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 Business Standard",
+      "summary": "Parts of Delhi received rain, while the city's air quality remained in the very poor category with an AQI of 333. Business Standard reported this update on December 28, 2026.",
       "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): India's."
-      ],
-      "summarizedAtIso": "2026-12-30T16:51:37.307Z"
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-30T22:40:29.189Z"
     }
   ]
 }
