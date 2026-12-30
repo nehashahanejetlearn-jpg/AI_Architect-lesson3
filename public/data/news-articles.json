@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-29T19:48:25.272Z",
+  "fetchedAtIso": "2026-12-30T01:11:41.779Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -19,6 +19,36 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-26T15:59:34.940Z"
+    },
+    {
+      "id": "title:delhi s air quality met who standards on only 3 days in 2026 crea",
+      "title": "Delhi’s air quality met WHO standards on only 3 days in 2026: CREA - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ0drVVE1U0QwcnN0S2NvVUZQMmxqSERva0JGOEJYZEE4dExDcTVMQnVNVjhlY0NXME1Tcm5teV9mRDlzVlRHSk9ocjB0a2VNYksySDNWaFhod01CRS03NVVITVFaQVV1LXQxTnZNeUo1VDhiUFllbjlnc3FPRExHRlN4UEpXa0o3N3d0N3NmQms0UnVNbDV0cDBWMjhaNVpZdXdqR1IyT1hIZTNwNENFZkNUR3V6R2xmZXB0bk9FR2NzSlNDR0E?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 23:30:00 GMT",
+      "source": "The Hindu",
+      "description": "Delhi’s air quality met WHO standards on only 3 days in 2026: CREA The Hindu",
+      "summary": "According to CREA, Delhi’s air quality met World Health Organization (WHO) standards on only 3 days in 2026. This was reported by The Hindu on December 29, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): World, Health, Organization."
+      ],
+      "summarizedAtIso": "2026-12-30T01:10:59.597Z"
+    },
+    {
+      "id": "title:delhi is at last getting serious about cleaning up its air",
+      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
+      "source": "The Economist",
+      "description": "Delhi is at last getting serious about cleaning up its air The Economist",
+      "summary": "Delhi is reportedly at last getting serious about cleaning up its air. This was reported by The Economist on December 27, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-27T17:48:03.007Z"
     },
     {
       "id": "title:how the wind and weather cleared delhi s air not cloud seeding",
@@ -51,20 +81,6 @@
       "summarizedAtIso": "2026-12-29T11:58:43.227Z"
     },
     {
-      "id": "title:delhi is at last getting serious about cleaning up its air",
-      "title": "Delhi is at last getting serious about cleaning up its air - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjJvTjJMd2RXSVU0bFpjbDlVV1QzYkM1YnRGRDFrelc1cUtlX1NpTkJXcEVldWlKVTVsWWc4ZTVEU1JZX3lvVVZuME53dTZyWXRJSHZoYUQ4NGJYVE90Z0QtWGF2Nno3Y0lyR1ZpdWlUOG96LU1pTDJ1cmpJZlRhRjdOTVVHbUVNTURfU3NRSkFVb21wSF9vX3BwMklMMGpNNnc?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 14:34:01 GMT",
-      "source": "The Economist",
-      "description": "Delhi is at last getting serious about cleaning up its air The Economist",
-      "summary": "Delhi is reportedly at last getting serious about cleaning up its air. This was reported by The Economist on December 27, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-27T17:48:03.007Z"
-    },
-    {
       "id": "title:with aqi of 150 mumbai s air quality deteriorates to moderate",
       "title": "With AQI of 150, Mumbai's Air Quality Deteriorates To 'Moderate' - ETV Bharat",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFZ0am5JeXJOeEVlNXhZMU1qVWpxeG53MTBoTVhXRURxNF9ZdHhWb0lGeFR3bHlQdGZfYU1OUGN2SUV1YnNrMmplUndONk12azhOSHFkbnFnWmZUZmlwR2NnM0tSTzR5TEtpZWtnelhtMnUwekJ2eTJQZGJGaWVKZWtJdDJLTG12ZmVvdXJxV0hJampHemIyZnhGN1diY0RsdU9IZWtWVllfSXVRQ3BV0gG0AUFVX3lxTE1qN0ZlaUUyalMxS2sxQ3Rlam43OVFzaGZkZlpQVmZieGhxdVJNLTFHaVVGQUVYYkdublpRMU9YTXcxNUNCZHRYOGhUeHY5bUMtMkdLV2I2S2xEa2lIbC1JVXI5RGh5VGRfR0dtTWtva3hkR2VPLWgwelB3M2E4aHBLTUJpTWMwZWYtUEw1dXNMU09yVDk0Y2Fmbmp4QUsyN2poQXBBS1E5RlJZeVcwYk9wN1M4cg?oc=5",
@@ -77,20 +93,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-29T19:45:49.745Z"
-    },
-    {
-      "id": "title:delhi officials credit cloud seeding for rain experts question claim",
-      "title": "Delhi officials credit cloud seeding for rain, experts question claim - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbDl5d3JSdEYyQ3FIWXJqN01Gb2NqUXJMXzlDb1FDUHl4NzB5eGZTMW9CMTNmVFpvbHVQellUOGFqTWtOdU5DMFJZdWYyNnkwLTcyTzlqdVFuWHVQUFYxWjNKeVN2LWlFRTFUOFMwZElMb0dsbmRSWFh6c1JPZW9RaTNKRm9QSVpRWXdHbl92V19jdzh5OGJkc0YwZ2lrV0hOdkNMMW84Zk5LVUR3bFpqM1VrbkdSMXJjNThoWGJBelFYZ2xpM3lJeUZubExBQdIB0wFBVV95cUxOdng0dHgwUlRWSlNWdllFOExDYUM3aE9zNE9tbTd6b3MzcGJXYk52R05xM0V0MUFEOEQ2bFVIdnJUSTV1XzdNcTRRTGdWUmdNek8zeHY3Wl9xendoZ09EdFJPRDJuZW1CTXl6cjR6cFhNZnBHWU80WndVOU5HN1ozUUFKQW1WMmlRSEVwSDdtX0loRjRtcU9hMW5PNDhSYW1MNUJ2c2xsaU1GQUlhUHVSdUp5R0N5UURkQUZzSHFGYlVzS1l1UTlxeHdBRVZzQnFlZ1lZ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 18:25:01 GMT",
-      "source": "Business Standard",
-      "description": "Delhi officials credit cloud seeding for rain, experts question claim Business Standard",
-      "summary": "Officials in Delhi credit cloud seeding for rain, though experts are questioning that claim. Business Standard reported this story on December 29, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-29T19:47:44.123Z"
     },
     {
       "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
@@ -109,6 +111,34 @@
       "summarizedAtIso": "2026-12-27T11:36:07.408Z"
     },
     {
+      "id": "title:delhi officials credit cloud seeding for rain experts question claim",
+      "title": "Delhi officials credit cloud seeding for rain, experts question claim - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbDl5d3JSdEYyQ3FIWXJqN01Gb2NqUXJMXzlDb1FDUHl4NzB5eGZTMW9CMTNmVFpvbHVQellUOGFqTWtOdU5DMFJZdWYyNnkwLTcyTzlqdVFuWHVQUFYxWjNKeVN2LWlFRTFUOFMwZElMb0dsbmRSWFh6c1JPZW9RaTNKRm9QSVpRWXdHbl92V19jdzh5OGJkc0YwZ2lrV0hOdkNMMW84Zk5LVUR3bFpqM1VrbkdSMXJjNThoWGJBelFYZ2xpM3lJeUZubExBQdIB0wFBVV95cUxOdng0dHgwUlRWSlNWdllFOExDYUM3aE9zNE9tbTd6b3MzcGJXYk52R05xM0V0MUFEOEQ2bFVIdnJUSTV1XzdNcTRRTGdWUmdNek8zeHY3Wl9xendoZ09EdFJPRDJuZW1CTXl6cjR6cFhNZnBHWU80WndVOU5HN1ozUUFKQW1WMmlRSEVwSDdtX0loRjRtcU9hMW5PNDhSYW1MNUJ2c2xsaU1GQUlhUHVSdUp5R0N5UURkQUZzSHFGYlVzS1l1UTlxeHdBRVZzQnFlZ1lZ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 18:25:01 GMT",
+      "source": "Business Standard",
+      "description": "Delhi officials credit cloud seeding for rain, experts question claim Business Standard",
+      "summary": "Officials in Delhi credit cloud seeding for rain, though experts are questioning that claim. Business Standard reported this story on December 29, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-29T19:47:44.123Z"
+    },
+    {
+      "id": "title:air purifiers seek a life beyond delhi ncr s winter pollution cycle",
+      "title": "Air purifiers seek a life beyond Delhi-NCR's winter pollution cycle - afaqs!",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZndHbkY4WDZIY0xKNjBWMUM5N2t3QmZrTVN5SERoU3J4OXlRSDk5bnR2dUx1eEtlWnVBekRjNEMxN2hxU29WT29xOGFJa2c4dW96dHRrTmZUb082a1E3eHJTTzJZM3ltdFZFOFEyOFdMMGRVcjJqOHlZVVlBeTI5SDhwU3U4WlBQTDI1NE1IMFNreTJ3R0JxWkp2TF96SHgyR3hPT0RDbldSQWM?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 00:00:37 GMT",
+      "source": "afaqs!",
+      "description": "Air purifiers seek a life beyond Delhi-NCR's winter pollution cycle afaqs!",
+      "summary": "Air purifiers are seeking a life beyond the winter pollution cycle in Delhi-NCR. This article was reported by afaqs! on December 30, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-30T01:11:41.529Z"
+    },
+    {
       "id": "title:delhi s air quality improves after artificial rain aqi drops to 165 following cloud seeding operation",
       "title": "Delhi’s Air Quality Improves After Artificial Rain, AQI Drops to 165 Following Cloud-Seeding Operation - Gujarat Samachar",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPel9VMDA1Z0pRc1lseHluWFZEalRkYUVuc1RKS2lXZE8ycEFwcmMzd01rNFpIcUVZQmV5ZkVJeERJc3dmeGplVjUyLVEtd2dkRE9SbnZaN3JwOEt5ajE1Y2ZOcjdpOEdUVmJGeWVuWms5cXB1c2dmRE9GMzVzM0hGdHplMHlwZkhlZHhHS2otNGFaV01YcTg5Q2tRbElzWjZLdy15WkZ1WTZXcVc3dzFmdF9sOVViWXYzeFdENzVVajg0N0RvYnlOSDUzcUw0RWVLWTBYOHhjMmhqM1E1Xy1jTVBrSzRPalAxYmhsTk1iRzViakQ2?oc=5",
@@ -121,34 +151,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-29T11:58:40.815Z"
-    },
-    {
-      "id": "title:video did cloud seeding reduce delhi pollution iit kanpur director manindra agrawal explains",
-      "title": "Video | Did Cloud Seeding Reduce Delhi Pollution? IIT Kanpur Director Manindra Agrawal Explains - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0g1SVg0Nkx3d18wQ1lILUR4d2xoUlZRWTVnTHo0Z3FWMGF3ODFTeXFVVG1nU0JwVlJJOW9XNnViTjV4b2NGcVZuV3h0UVhmaTlpQ2E2R0FXY2J0UlIxcUhNMGNLTzFsV2Q3RkU1MGo0QW9DZWlwdHdNSF9iS1FiNlBfbGpoV0NQYjZiM3JTRXpnN0F6M0w1bmc5empjUjcwa29pQzN0QWJ6WEpsUUZCR0lscGM4RmxINXg0Umdn?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 14:05:24 GMT",
-      "source": "NDTV",
-      "description": "Video | Did Cloud Seeding Reduce Delhi Pollution? IIT Kanpur Director Manindra Agrawal Explains NDTV",
-      "summary": "IIT Kanpur Director Manindra Agrawal explains in a video whether cloud seeding reduced Delhi pollution. The report was published by NDTV on December 29, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-29T19:48:25.022Z"
-    },
-    {
-      "id": "title:delhi s aqi drops to 165 after artificial rain experiment how does cloud seeding work and can it",
-      "title": "Delhi's AQI drops to 165 after artificial rain experiment; how does cloud seeding work and can it... - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ2NrUmZqNzB5RXZSU0Y1NExNLWdSUDUtWjAwUFhaWlA5V0RyTVVldmNWbHF2ZU1kY0hDTEdRWVozQ2p4MEJNR2l4eEF6ZFA3al85ZEphNjIwR0Nad1kyRm9pbnBTaUItY053RGdBb0s4M2Q5TU44anZsS2ZPeHFBV3VDaVdTMEtFUENXZTdFaVNyZ1R1b0VWYW1nSGxzQU9XTmJ1d0ZpZXlCSXFQbzdlN3l6V2tKZWV1MGR6V3owRnR4RmEzekhzRldlcFg5ZVNKQzJDTHBpbjNDS1Q1OFoya1ZpRUU5VDl0ajN4dVp4RkVsWHIxTl9KQVgwYjVLcEtI0gGGAkFVX3lxTE1BTW80Vy1BYkdfR0RuTENKdXNfNE1xajd0X3c1THcyMHo4eXpJVFNIY2VwRUpfWWFMQzBRdWdsZEVTQl8zUklQak1RdUtUc2huWVlKeUd6U2hIdjN4R0ZYR085M2hxYkRVSER3VnZiNGxhVmROUk41R1JOYlM3Q1VPcFBYVExmYWJNdVg3SG9ZVk5iZDFLUUZrYm54MmNMN1lDSVdwYXJNaUJNTkR6eXl3UjNQbGRxSFdaVHc4aGtzRU5oTXdPcXRFNVUydnRwUXp5V2h1RlI2WmgxVzJIX2R1eGx5QVlpRGR0ZzZobGVXSEg5M3BLRmhybExhRFQyUmhfR0NWalE?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 07:53:59 GMT",
-      "source": "Moneycontrol.com",
-      "description": "Delhi's AQI drops to 165 after artificial rain experiment; how does cloud seeding work and can it... Moneycontrol.com",
-      "summary": "Delhi's Air Quality Index dropped to 165 following an artificial rain experiment, raising questions about how cloud seeding works. This was reported by Moneycontrol.com on December 29, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-29T11:58:47.450Z"
     }
   ]
 }
