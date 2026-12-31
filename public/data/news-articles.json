@@ -2,15 +2,29 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-31T03:33:48.455Z",
+  "fetchedAtIso": "2026-12-31T12:03:19.809Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
     {
+      "id": "title:not enough bmc hands to monitor aqi",
+      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 22:05:34 GMT",
+      "source": "Mumbai Mirror",
+      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
+      "summary": "There are not enough BMC hands to monitor the AQI. Mumbai Mirror reported this on December 30, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-31T11:55:27.919Z"
+    },
+    {
       "id": "title:delhi air pollution poor air persists as capital records an aqi of 235",
       "title": "Delhi air pollution: Poor air persists as capital records an AQI of 235 - Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3ZXUkdlYk1TRklOQ01vUmpxa3FOX042S2hTYVlwN01fa1VJOTBaNDJoR2I2aGcxNUhkRlNLQ2ZKWVVkbUl0dTViY2xrUnZLbFdMUERoTkQzRHd4dWRqLXQzc1h6M2U4RWp0WXNTQUliVk1pVUlPMzBhSklwNkJZcmlQeXZwMVppUlBBOUpaell0UTlyUTNzRjZPaWt0OHIya3ZCTmQ2VXdJQXlVMVRWWktwY3czc1dBamZTbjJlbmdBOEJmVTNOYjRKNUtlS3V00gHWAUFVX3lxTFBxc3NBcTgyR3k3TzI2NlZROFdiZVJENW5yWUlmdnlwLTdsMU1WUngwSFZidVM2QWtkcjZBakpGWTc3aWo4WVA1dXVha3BNX3VfdEtkYkxXVS1oTVJSMzd1b2hrLVdtU1hrZzNVeDktVkJDSXh5YXV1NEg4ZTZMTmxaRElLOGFFSGRpTHl3dE5NTFJGbElEbjJjcE10a3dzQVNfTWxJRElWM0hnWXJpb3VYVS1YY0hWeUpnU1FXQlUzVlhWdGU1SDZLR1BQN2NndFczSjg0Y2c?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:27:18 GMT",
+      "pubDate": "Thu, 31 Dec 2026 02:27:13 GMT",
       "source": "Business Standard",
       "description": "Delhi air pollution: Poor air persists as capital records an AQI of 235 Business Standard",
       "summary": "Poor air quality continues in Delhi, with the capital recording an AQI of 235. This update was reported by Business Standard on December 31, 2026.",
@@ -35,6 +49,34 @@
       "summarizedAtIso": "2026-12-27T17:48:03.007Z"
     },
     {
+      "id": "title:delhi s pollution woes continue capital records poor aqi of 241 amid cold wave",
+      "title": "Delhi's pollution woes continue: Capital records 'poor' AQI of 241 amid cold wave - India Today",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTnVyUFBwd3BvR19jS3lwNFNlY0lfU0Zqd01QaHMyUkV3UDFadnJiS1JQaFFSLVJMY0x3TnlKM0hLWVN3SVptNmo2dm5CYVdiLWlhQWxFbHFUVFl0dDhWSDR3ZDZxUmhWNHUtOUtMLTZKcmd2eTctZ0diMThDdlp4SUtiNlc3Si0zVmFGeFV0V1pleFd3UUtHQ0xEbU9OSXUwQlJfSHRyNjVmd0pWSkVNQ1ByUllERnhUM00yczdSODZBaGRKV2fSAcsBQVVfeXFMTXVSM2RJaHVxVEhsOVJ0My1XT3l3aFBoSGxVa0N4b0I0ekdQVjd1OGR2VlZqdUMwSEJ3b0hGcUtpQXdYV1pFMUhmZFF2T1NqNk1zVllxU1IxTXpZZndxd3NsTVVNRzhzXzBac1QxbTByWEM3bkVZVy1CZkFPUlEwMnRlUG1xOElseENveHE2RThrLXd0YnIzdmt3TUtTWS1aaDJySjBKY1B4UmhoTDFwR3REWGY3eUdGcDhsMi1oR1NoQjNDcU9TSFhoWUE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 05:39:30 GMT",
+      "source": "India Today",
+      "description": "Delhi's pollution woes continue: Capital records 'poor' AQI of 241 amid cold wave India Today",
+      "summary": "Delhi recorded a poor Air Quality Index of 241 amid a cold wave as the capital's pollution woes continue. India Today reported this on December 31, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-31T11:56:52.016Z"
+    },
+    {
+      "id": "title:delhi says goodbye to 2026 under a blanket of pollution check your areas aqi",
+      "title": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmRQWklYbUMxeE5XOGZMR1o0MjktU0ZHY0w3SFNJSzh4eFdRemFXMXVTMXczYU5wZWdaSVl1Q3k5alpDRE9Sb1FDZm1HRmFJa1dYRUMzaWFNNjFBa2RucENhaHVzN042NFMtRzl3aXBwbkRpM184WjBTTTdDdkF5eFBEeDZobFFD0gGOAUFVX3lxTE9KSlZsaXhKZTdPdnFxc0RIMnJ0MG5vOG9tdnl2RlpRbXFhOC1HUzFvTm50amJ0X0NwckNrMDJYejZxT1BlQUg4YmtOWGlTSnkzQm05aGVZMWsyRGRMTDRIUVA5Wkg5MVgxT3M3UEtRTmt4S3A3djlTNG5mWUNnZ2dydzdDRGROVGMybnV4TFE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 02:38:44 GMT",
+      "source": "Dynamite News",
+      "description": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI Dynamite News",
+      "summary": "Delhi is ending 2026 under a blanket of pollution, prompting residents to check the AQI in their areas. Dynamite News reported this on December 31, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-31T11:58:51.147Z"
+    },
+    {
       "id": "title:delhi govt claims 226 clean air days only one good air day in 2026 data",
       "title": "Delhi govt. claims 226 ‘clean air’ days; only one ‘good’ air day in 2026: data - The Hindu",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXFjcElEVmprZU84RWpHVmJLbGlpVnlOckt5UDVSRjRUdldxOU13UnY3bXZrUzQxLThtV0kxNEdHd0FTTFpXbzlLSXZiMS04ajQ5U19KSUxBZVJhZU5EQnBuNEdnUE0taFF0SUpqTnpyZzZleUl3WVZiSDlPQ2pIVkZsV29EV1hINm9PZTZUNzRvYXIySjRmUXJVTG1pX203VmF4OHl6aktEVlFucFhWMHNESlJEQVRjTmJKN19HSkllbUZKTlRFZVBxczByWTjSAdYBQVVfeXFMTTJUZnBmc2lfWjd2ZDRGY0FGakVVWVRLWkpUMFlKejF5Y2NhWnpzZTBhV3plUmZpY0xVcVVid2ZBdnhseHg5NENEbGx0MFBXdkJMQVJZRXVEbWUwQnZSWlFvbXlMcW9FLTlfZ0FBcjlIWC0xMWJ0dEdaUWg4UUlyY0VOVHVTVnZ6Y2FfX2hmVXJHMmc4MVMySEcyUWpFWjcyRDlSWVpkRzFmVlJ0bkFTUGhOWlg3eTlJU3g0eGZfTzg3TFRidl94QllCei1jMkJyVmxMVU40QQ?oc=5",
@@ -47,35 +89,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-31T03:30:29.568Z"
-    },
-    {
-      "id": "title:delhi says goodbye to 2026 under a blanket of pollution check your areas aqi",
-      "title": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmRQWklYbUMxeE5XOGZMR1o0MjktU0ZHY0w3SFNJSzh4eFdRemFXMXVTMXczYU5wZWdaSVl1Q3k5alpDRE9Sb1FDZm1HRmFJa1dYRUMzaWFNNjFBa2RucENhaHVzN042NFMtRzl3aXBwbkRpM184WjBTTTdDdkF5eFBEeDZobFFD0gGOAUFVX3lxTE9KSlZsaXhKZTdPdnFxc0RIMnJ0MG5vOG9tdnl2RlpRbXFhOC1HUzFvTm50amJ0X0NwckNrMDJYejZxT1BlQUg4YmtOWGlTSnkzQm05aGVZMWsyRGRMTDRIUVA5Wkg5MVgxT3M3UEtRTmt4S3A3djlTNG5mWUNnZ2dydzdDRGROVGMybnV4TFE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:38:44 GMT",
-      "source": "Dynamite News",
-      "description": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI Dynamite News",
-      "summary": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI Dynamite News",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
-    },
-    {
-      "id": "title:rekha gupta names waste air pollution and youth as delhi priorities for 2027",
-      "title": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 - NYOOOZ",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREppcC1hd2p2UHljYkdxYTVUeFZ6aHpsWWFSTk9IRjRuaFVQYUR6QThaNDI3TVlOWjllRGxoX2ZmODVic3h0SUpYT2Z5bmtvbzgtcGtfZlFaVm1QNWJ6ZGJaSldJUUNtWHhrQXJRYlBFUTFESVgydWpybFNIZmoxWExPQ3NmMEVaSjluLS1HRFEyUkRCTk5DaGNPN1M?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 10:40:43 GMT",
-      "source": "NYOOOZ",
-      "description": "Rekha Gupta names waste, air pollution and youth as Delhi priorities for 2027 NYOOOZ",
-      "summary": "Rekha Gupta has named waste, air pollution, and youth as Delhi's priorities for 2027. The update was reported by NYOOOZ on December 30, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Delhi's."
-      ],
-      "summarizedAtIso": "2026-12-30T16:51:07.545Z"
     },
     {
       "id": "title:how the wind and weather cleared delhi s air not cloud seeding",
@@ -110,18 +123,18 @@
       "summarizedAtIso": "2026-12-30T16:51:37.307Z"
     },
     {
-      "id": "title:delhi failed who air quality norms on nearly 99 of days over 11 years crea analysis finds",
-      "title": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds - Telegraph India",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFVJRm9uUFA3ZmQxVXl5Q3hSME4yV0lBZGlLTlJnSXM2N25HbDVfY29JWkJIUGJTcjYzNVVIZXo2UTlXNExIVU1JLWg5M3k5ZUE0cHppejQ2dzloOEpsb2JhTy1qaEdkd1lZODZzazdCMzA3T09OeWJVZ255aVRjdV9Oa29BTGN3eHdnUENYQ0Q1bVdndFV0TldiT2tsSzdqZHllWVZPZ3dSSXNmQW9GelJ6R1FyWmVhNW0xSXFtNHgwYUdVMFJKdEJ1VFlVRlJhZ0RhM1BHcTJ6a0F2UW1xRtIB5gFBVV95cUxQTFVLTlRNbDdNWFEzQ0toRDdMVzZpVUl3aU5IemVZdnRISkpIamRaaWk4ZWVuQ21MS0E2bllXbVZKc2ZxaldqOHh6dV9GNVJuYTlaYzRvQmFTbFg5SGdSbC0wWmFOcFdxa0RHaHlGbkJ2QWJhRktaSlpBV013NndDbndYNDcteWN6VVpWTTBQdkdVeXEzQkpVUlNEb2FJUXRRMTVmNWFYRkFwbGFFRzR4N2hhT3JZSEVPNkVZX0MtZU5JajZVRnJrZXQ3bWtKZ1NLcFZNTEhuR2ZPcTlycDR2V2NJV0xOdw?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 11:18:02 GMT",
-      "source": "Telegraph India",
-      "description": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds Telegraph India",
-      "summary": "An analysis by CREA found that Delhi failed to meet WHO air quality norms on nearly 99% of days over an 11-year period. Telegraph India reported these findings on December 29, 2026.",
+      "id": "title:delhi shivers at 7 c amid cold wave as air quality remains poor aqi at 237",
+      "title": "Delhi Shivers At 7°C Amid Cold Wave As Air Quality Remains Poor, AQI At 237 - News18",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM3QwYm1kSnNkdW9xM0tkbVRIdUZ1TjdoU1hzbDBrd2hMQmJLUHowUkpXbWJyTG1sSXc1MTYtRjVIbEo0VDhpUmZydnpoNXNULVdsSVZtZzdFWlFabVBsTzRLV2U5TkRaa0l6VUQycWxVeGIwTmxUTF9MTFc4b3FkMzN6U2w3VU1lMW9SQ3Q5ekRjWUg0cC0tbjJ0YTY4ajNKOHdmMkVlZmtIYmRKc2tkV2VYcVBqc1ZPNkZtTEItR09BWHdNRVZTaXF4MmVFVGxPUUQw0gHYAUFVX3lxTE55dzZDV3NHNTY3QUVaTWtFTERQWGljME9udXBtLWFaNWtjRXZBWUNaQmFrbzlCNkRGam5fWWc1TDV4UE42N05nY2NUWHlJOVl0QjFvUm5GR0U5UWFmclZmMHoyb3hZZVc0enI2dXdBU1loSTFSRVI5NS16VUdEQnhmYWcwQkhmZWFQVWoyYng5Y19CQ1ppTDRvVVNBMTMxMDQzNnlQclhyOVhmNWQwVVl1dl9IdHczVVZKUE5iUlJZWFN4ZnFlQWtpdjU1bnlNUDZrX0R3aXZPOQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 05:33:03 GMT",
+      "source": "News18",
+      "description": "Delhi Shivers At 7°C Amid Cold Wave As Air Quality Remains Poor, AQI At 237 News18",
+      "summary": "Delhi experienced a cold wave with temperatures dropping to 7°C while its air quality remained poor, recording an AQI of 237. This update was reported by News18 on December 31, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T22:39:50.816Z"
+      "summarizedAtIso": "2026-12-31T11:59:51.631Z"
     },
     {
       "id": "title:explained delhi weather today aqi above 300 despite rain why is the capital still choking",
@@ -130,25 +143,12 @@
       "pubDate": "Mon, 28 Dec 2026 03:34:02 GMT",
       "source": "Open Magazine",
       "description": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? Open Magazine",
-      "summary": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? Open Magazine",
-      "summarySource": "original",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
-    },
-    {
-      "id": "title:delhi govt to focus on waste management air pollution and youth in 2027 rekha gupta latest news delhi",
-      "title": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1BtcFd5NUU0RHRKUl9OY3RiakRNX0lTQzNFa2c1WmluYk9nTUtZcUNwa0R1dWRYSHpNd2MzMllWYXF4Z2F4WnIzY2RIVUI3Zi1JV1lkeXhpWDRMUTNpN3VoTTE3WkMxdElmeDNEMkZpbHdFX0lHQjBuWDBQODI2MlFZYTAyYWJla1hjbHdxWUZneU1GbFd1TmJKUnRyQncweTlNT0JyMnJ4QXlDa2xNMEZBTm1KZlMyRGRjTlJsUmlzMGFqNF80NFZPQ2xrbWh6Y2loem51RHl0cFItTVNfVHBmWDVkM2Mx0gHuAUFVX3lxTE5DQXpxcUdlUGdpcllqTkhKVm1rU1Yyb0NQVy1JZF96LVJSLWpHRzlwZEd4UkxhZ2JaekhtY1FDUzJqWm9jVnVjc2ZXb01temdQTHVRa2poSzdQY1VwYjNYbmlleVhfa0oxXy16S1NPTXNaXzJJQzVCellVYVMyZnZZUVpFOXE3ZnBTM0R0NHJMVVRDTmhTb2ZmdVQ0a0hIY1hEejZDQmw4TGp4cndjVGR6YjNKalFNdWtxaUJ5Q3BIaVB3NnJvMnVGel9TR2hqSVVxMFNmdTJROHl1UUUxYTEwUW5RQzdmSHNIb3lGNVE?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:42:56 GMT",
-      "source": "Hindustan Times",
-      "description": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi Hindustan Times",
-      "summary": "According to Rekha Gupta, the Delhi government will focus on waste management, air pollution, and youth in 2027. Hindustan Times reported this news on December 30, 2026.",
+      "summary": "Delhi's Air Quality Index (AQI) remains above 300 despite rain, leaving the capital choking. Open Magazine reported this on December 28, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T08:58:38.209Z"
+      "summarizedAtIso": "2026-12-31T12:03:19.558Z"
     }
   ]
 }
