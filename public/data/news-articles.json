@@ -2,23 +2,23 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-30T22:40:29.439Z",
+  "fetchedAtIso": "2026-12-31T03:33:48.455Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
     {
-      "id": "title:environment minister reviews measures to mitigate air pollution in delhi ncr",
-      "title": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR - News On AIR",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1IyY0FqQWdmYkZyNlMxTTdQNVhfa1NuMGdpenc5QV9OazgwMk9NYnZyRUwtdGlRT0tZQ1gtSktXN1I0RUkxNGtPdndMeFNiUnd2WGhzR0F5WXZsVFlXMEFiYlp3aHdQZnJKVjlsdHRGZFd2T0R0RC03aTZUa09oMDByUUdQMWNLbzJDZlBBY19nR3BPeVpTNE9WbTA5TXp6TUJtSTd3?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 08:07:22 GMT",
-      "source": "News On AIR",
-      "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR",
-      "summary": "The Environment Minister is reviewing measures to mitigate air pollution in Delhi-NCR. This report was published by News On AIR on December 26, 2026.",
+      "id": "title:delhi air pollution poor air persists as capital records an aqi of 235",
+      "title": "Delhi air pollution: Poor air persists as capital records an AQI of 235 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3ZXUkdlYk1TRklOQ01vUmpxa3FOX042S2hTYVlwN01fa1VJOTBaNDJoR2I2aGcxNUhkRlNLQ2ZKWVVkbUl0dTViY2xrUnZLbFdMUERoTkQzRHd4dWRqLXQzc1h6M2U4RWp0WXNTQUliVk1pVUlPMzBhSklwNkJZcmlQeXZwMVppUlBBOUpaell0UTlyUTNzRjZPaWt0OHIya3ZCTmQ2VXdJQXlVMVRWWktwY3czc1dBamZTbjJlbmdBOEJmVTNOYjRKNUtlS3V00gHWAUFVX3lxTFBxc3NBcTgyR3k3TzI2NlZROFdiZVJENW5yWUlmdnlwLTdsMU1WUngwSFZidVM2QWtkcjZBakpGWTc3aWo4WVA1dXVha3BNX3VfdEtkYkxXVS1oTVJSMzd1b2hrLVdtU1hrZzNVeDktVkJDSXh5YXV1NEg4ZTZMTmxaRElLOGFFSGRpTHl3dE5NTFJGbElEbjJjcE10a3dzQVNfTWxJRElWM0hnWXJpb3VYVS1YY0hWeUpnU1FXQlUzVlhWdGU1SDZLR1BQN2NndFczSjg0Y2c?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 02:27:18 GMT",
+      "source": "Business Standard",
+      "description": "Delhi air pollution: Poor air persists as capital records an AQI of 235 Business Standard",
+      "summary": "Poor air quality continues in Delhi, with the capital recording an AQI of 235. This update was reported by Business Standard on December 31, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-26T15:59:34.940Z"
+      "summarizedAtIso": "2026-12-31T03:27:51.976Z"
     },
     {
       "id": "title:delhi is at last getting serious about cleaning up its air",
@@ -35,20 +35,31 @@
       "summarizedAtIso": "2026-12-27T17:48:03.007Z"
     },
     {
-      "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
-      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
-      "source": "orfonline.org",
-      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org",
-      "summary": "An article argues that Delhi's clean air strategy needs a reset because of what it calls the illusion of pollution control. The report was published by orfonline.org on December 27, 2026.",
+      "id": "title:delhi govt claims 226 clean air days only one good air day in 2026 data",
+      "title": "Delhi govt. claims 226 ‘clean air’ days; only one ‘good’ air day in 2026: data - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXFjcElEVmprZU84RWpHVmJLbGlpVnlOckt5UDVSRjRUdldxOU13UnY3bXZrUzQxLThtV0kxNEdHd0FTTFpXbzlLSXZiMS04ajQ5U19KSUxBZVJhZU5EQnBuNEdnUE0taFF0SUpqTnpyZzZleUl3WVZiSDlPQ2pIVkZsV29EV1hINm9PZTZUNzRvYXIySjRmUXJVTG1pX203VmF4OHl6aktEVlFucFhWMHNESlJEQVRjTmJKN19HSkllbUZKTlRFZVBxczByWTjSAdYBQVVfeXFMTTJUZnBmc2lfWjd2ZDRGY0FGakVVWVRLWkpUMFlKejF5Y2NhWnpzZTBhV3plUmZpY0xVcVVid2ZBdnhseHg5NENEbGx0MFBXdkJMQVJZRXVEbWUwQnZSWlFvbXlMcW9FLTlfZ0FBcjlIWC0xMWJ0dEdaUWg4UUlyY0VOVHVTVnZ6Y2FfX2hmVXJHMmc4MVMySEcyUWpFWjcyRDlSWVpkRzFmVlJ0bkFTUGhOWlg3eTlJU3g0eGZfTzg3TFRidl94QllCei1jMkJyVmxMVU40QQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 01:55:34 GMT",
+      "source": "The Hindu",
+      "description": "Delhi govt. claims 226 ‘clean air’ days; only one ‘good’ air day in 2026: data The Hindu",
+      "summary": "The Delhi government claimed 226 'clean air' days in 2026, while data shows there was only one 'good' air day. This was reported by The Hindu on December 31, 2026.",
       "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Delhi's."
-      ],
-      "summarizedAtIso": "2026-12-27T11:36:07.408Z"
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-31T03:30:29.568Z"
+    },
+    {
+      "id": "title:delhi says goodbye to 2026 under a blanket of pollution check your areas aqi",
+      "title": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmRQWklYbUMxeE5XOGZMR1o0MjktU0ZHY0w3SFNJSzh4eFdRemFXMXVTMXczYU5wZWdaSVl1Q3k5alpDRE9Sb1FDZm1HRmFJa1dYRUMzaWFNNjFBa2RucENhaHVzN042NFMtRzl3aXBwbkRpM184WjBTTTdDdkF5eFBEeDZobFFD0gGOAUFVX3lxTE9KSlZsaXhKZTdPdnFxc0RIMnJ0MG5vOG9tdnl2RlpRbXFhOC1HUzFvTm50amJ0X0NwckNrMDJYejZxT1BlQUg4YmtOWGlTSnkzQm05aGVZMWsyRGRMTDRIUVA5Wkg5MVgxT3M3UEtRTmt4S3A3djlTNG5mWUNnZ2dydzdDRGROVGMybnV4TFE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 02:38:44 GMT",
+      "source": "Dynamite News",
+      "description": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI Dynamite News",
+      "summary": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI Dynamite News",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
     },
     {
       "id": "title:rekha gupta names waste air pollution and youth as delhi priorities for 2027",
@@ -67,18 +78,20 @@
       "summarizedAtIso": "2026-12-30T16:51:07.545Z"
     },
     {
-      "id": "title:delhi weather today temperature drops to 7 c aqi improves to 203 how cold will new year s eve be",
-      "title": "Delhi weather today: Temperature drops to 7°C, AQI improves to 203. How cold will New Year’s Eve be? - Open Magazine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRDFBZHNPTzhfekxlTTR2anByczAtM1BHQUpoN3lKTW1BbUliRFJCa2o2V2daYTlLSmViUjJoSUhEQTZUSGZlZFk3dmhiTUFQaE1NR2JKcXVEbVpENndneEItRjFrV21neTRhRlowLWVJd3lucDVuM0EwM0syWjlacUdhNDVYUEZEQUs1Vzg2dzFCRnJzd3R3TVFqTE9hSkhrb3hFNjRNZ01DS05LWWNIQVgwTE82b0lTWl9EeGJoLXI0bEtLYzlv?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 03:27:38 GMT",
-      "source": "Open Magazine",
-      "description": "Delhi weather today: Temperature drops to 7°C, AQI improves to 203. How cold will New Year’s Eve be? Open Magazine",
-      "summary": "In Delhi, the temperature has dropped to 7°C while the AQI improved to 203. Open Magazine reported this on December 30, 2026, raising the question of how cold New Year’s Eve will be.",
+      "id": "title:how the wind and weather cleared delhi s air not cloud seeding",
+      "title": "How the wind and weather cleared Delhi’s air, not cloud seeding - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1g1blZpaWtzUGM3RXRvcGtfU3ZzX25WZVRzRkJoU09Td1V0cm8wbnRudzdSTS1ac1lSOU9TeWJrN01CMlFkd1pQWWpyMjRabXY5Y240Z1A0N1JXZ3N3ajA0R3ZDd0EzVGlSbjRkMnhrdzF4cmdiYU1vUHRVemh5MFh6RdIBiAFBVV95cUxNY0FsSW5sY0hFTFRFYTJlQUFwNUxacU1lRnpPZlVYRWR1VWhweUlkSHkxODdUVzBkSEVBWmkzZ3Z3dnI3Z3A4cGZyLU93TXFUd1RIUlpxNFhSYjJPQVdyczZyVzZNRnNBNTd3RjE4VU1hcHJuazB0enhRazIyWXFZX2hzbzdvM2RP?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:26:50 GMT",
+      "source": "ThePrint",
+      "description": "How the wind and weather cleared Delhi’s air, not cloud seeding ThePrint",
+      "summary": "According to the headline, wind and weather, rather than cloud seeding, cleared Delhi's air. This was reported by ThePrint on December 29, 2026.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T16:51:17.086Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-30T22:39:31.735Z"
     },
     {
       "id": "title:new proposal puts health at the heart of india s national clean air programme",
@@ -97,36 +110,6 @@
       "summarizedAtIso": "2026-12-30T16:51:37.307Z"
     },
     {
-      "id": "title:how the wind and weather cleared delhi s air not cloud seeding",
-      "title": "How the wind and weather cleared Delhi’s air, not cloud seeding - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1g1blZpaWtzUGM3RXRvcGtfU3ZzX25WZVRzRkJoU09Td1V0cm8wbnRudzdSTS1ac1lSOU9TeWJrN01CMlFkd1pQWWpyMjRabXY5Y240Z1A0N1JXZ3N3ajA0R3ZDd0EzVGlSbjRkMnhrdzF4cmdiYU1vUHRVemh5MFh6RdIBiAFBVV95cUxNY0FsSW5sY0hFTFRFYTJlQUFwNUxacU1lRnpPZlVYRWR1VWhweUlkSHkxODdUVzBkSEVBWmkzZ3Z3dnI3Z3A4cGZyLU93TXFUd1RIUlpxNFhSYjJPQVdyczZyVzZNRnNBNTd3RjE4VU1hcHJuazB0enhRazIyWXFZX2hzbzdvM2RP?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 10:26:50 GMT",
-      "source": "ThePrint",
-      "description": "How the wind and weather cleared Delhi’s air, not cloud seeding ThePrint",
-      "summary": "According to the headline, wind and weather, rather than cloud seeding, cleared Delhi's air. This was reported by ThePrint on December 29, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Delhi's."
-      ],
-      "summarizedAtIso": "2026-12-30T22:39:31.735Z"
-    },
-    {
-      "id": "title:delhi govt to focus on waste management air pollution and youth in 2027 rekha gupta latest news delhi",
-      "title": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1BtcFd5NUU0RHRKUl9OY3RiakRNX0lTQzNFa2c1WmluYk9nTUtZcUNwa0R1dWRYSHpNd2MzMllWYXF4Z2F4WnIzY2RIVUI3Zi1JV1lkeXhpWDRMUTNpN3VoTTE3WkMxdElmeDNEMkZpbHdFX0lHQjBuWDBQODI2MlFZYTAyYWJla1hjbHdxWUZneU1GbFd1TmJKUnRyQncweTlNT0JyMnJ4QXlDa2xNMEZBTm1KZlMyRGRjTlJsUmlzMGFqNF80NFZPQ2xrbWh6Y2loem51RHl0cFItTVNfVHBmWDVkM2Mx0gHuAUFVX3lxTE5DQXpxcUdlUGdpcllqTkhKVm1rU1Yyb0NQVy1JZF96LVJSLWpHRzlwZEd4UkxhZ2JaekhtY1FDUzJqWm9jVnVjc2ZXb01temdQTHVRa2poSzdQY1VwYjNYbmlleVhfa0oxXy16S1NPTXNaXzJJQzVCellVYVMyZnZZUVpFOXE3ZnBTM0R0NHJMVVRDTmhTb2ZmdVQ0a0hIY1hEejZDQmw4TGp4cndjVGR6YjNKalFNdWtxaUJ5Q3BIaVB3NnJvMnVGel9TR2hqSVVxMFNmdTJROHl1UUUxYTEwUW5RQzdmSHNIb3lGNVE?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:42:56 GMT",
-      "source": "Hindustan Times",
-      "description": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi Hindustan Times",
-      "summary": "According to Rekha Gupta, the Delhi government will focus on waste management, air pollution, and youth in 2027. Hindustan Times reported this news on December 30, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T08:58:38.209Z"
-    },
-    {
       "id": "title:delhi failed who air quality norms on nearly 99 of days over 11 years crea analysis finds",
       "title": "Delhi failed WHO air quality norms on nearly 99% of days over 11 years, CREA analysis finds - Telegraph India",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFVJRm9uUFA3ZmQxVXl5Q3hSME4yV0lBZGlLTlJnSXM2N25HbDVfY29JWkJIUGJTcjYzNVVIZXo2UTlXNExIVU1JLWg5M3k5ZUE0cHppejQ2dzloOEpsb2JhTy1qaEdkd1lZODZzazdCMzA3T09OeWJVZ255aVRjdV9Oa29BTGN3eHdnUENYQ0Q1bVdndFV0TldiT2tsSzdqZHllWVZPZ3dSSXNmQW9GelJ6R1FyWmVhNW0xSXFtNHgwYUdVMFJKdEJ1VFlVRlJhZ0RhM1BHcTJ6a0F2UW1xRtIB5gFBVV95cUxQTFVLTlRNbDdNWFEzQ0toRDdMVzZpVUl3aU5IemVZdnRISkpIamRaaWk4ZWVuQ21MS0E2bllXbVZKc2ZxaldqOHh6dV9GNVJuYTlaYzRvQmFTbFg5SGdSbC0wWmFOcFdxa0RHaHlGbkJ2QWJhRktaSlpBV013NndDbndYNDcteWN6VVpWTTBQdkdVeXEzQkpVUlNEb2FJUXRRMTVmNWFYRkFwbGFFRzR4N2hhT3JZSEVPNkVZX0MtZU5JajZVRnJrZXQ3bWtKZ1NLcFZNTEhuR2ZPcTlycDR2V2NJV0xOdw?oc=5",
@@ -141,18 +124,31 @@
       "summarizedAtIso": "2026-12-30T22:39:50.816Z"
     },
     {
-      "id": "title:parts of delhi receive rain air quality remains very poor at aqi 333",
-      "title": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHVQNTl3RVdEaS1TSkYwOTFQRTdocld4aEtqTllvNFRkNFllaHdPY3BZTzVrZjJUckpGdVNzbllPNWNaR1BXejM1V2QzV1ZSS1o1enllM3VmZ2JGbGt6R0RmcE1oUnN5Yzk4M0NHdGw1ck9ORm9mNGEwOWg4dVNTTTB4SzNOZVR4bmpTZEEzYk5vT09nbENUTWt3bnhWTkxwaklvX3RqOUFfQ1RJTE9JWFFuaDRFN2xVZkVvSF9pMzloMWRFek12SmQ0YTHSAdIBQVVfeXFMTU80X3BOS0ZXOW9TVWo0Rjc5YWdxemZOVkNFZE9iVG5aWHB5VENjY2F3QTduUmZhcnNCOElKT1RVRUd1UTNEWXhyT2wzZ292bFJMMXBoQk9EaVZnNTBaM2tKaGhkbENXRVJqdmVhUGdKdTBPWmNyem1qRm5XVExobkZUeU9aT3pSMDBGUGwta1JPVWFyYVNLTm41Z2Z4TVdyd1c3V0E0dzFtdGJCbjRoNENLQVluczRuR1VQX2JIZ0Y2d0gwUEFuakpSdUZ6OWpPaVpR?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 02:28:23 GMT",
-      "source": "Business Standard",
-      "description": "Parts of Delhi receive rain, air quality remains very poor at AQI 333 Business Standard",
-      "summary": "Parts of Delhi received rain, while the city's air quality remained in the very poor category with an AQI of 333. Business Standard reported this update on December 28, 2026.",
+      "id": "title:explained delhi weather today aqi above 300 despite rain why is the capital still choking",
+      "title": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? - Open Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1pURWoxUVA2WkpFYlBndUVtLUxNYUs4T1RIU2xOOFhIU25SZENrMklRY095M3NsYmNtRndXUEZzUkdRNlRNbnpWQnlMVEktYmdiM2hVWVpkdFJVVzM5ZkgtVHNHUnFHTmNkMW9iTl85SkdWWE42aklJeTRSZGJXbzhOWE9rNlN1UDBHeV91NjZ4OGJQdkVJd0pCNzJfNWxzZE9oQmJQN3JfUGV5WlBIUTJ0RFMwS2cxMU80YnJ0Yms?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 03:34:02 GMT",
+      "source": "Open Magazine",
+      "description": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? Open Magazine",
+      "summary": "EXPLAINED | Delhi Weather Today: AQI Above 300 Despite Rain. Why Is the Capital Still Choking? Open Magazine",
+      "summarySource": "original",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
+      "id": "title:delhi govt to focus on waste management air pollution and youth in 2027 rekha gupta latest news delhi",
+      "title": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa1BtcFd5NUU0RHRKUl9OY3RiakRNX0lTQzNFa2c1WmluYk9nTUtZcUNwa0R1dWRYSHpNd2MzMllWYXF4Z2F4WnIzY2RIVUI3Zi1JV1lkeXhpWDRMUTNpN3VoTTE3WkMxdElmeDNEMkZpbHdFX0lHQjBuWDBQODI2MlFZYTAyYWJla1hjbHdxWUZneU1GbFd1TmJKUnRyQncweTlNT0JyMnJ4QXlDa2xNMEZBTm1KZlMyRGRjTlJsUmlzMGFqNF80NFZPQ2xrbWh6Y2loem51RHl0cFItTVNfVHBmWDVkM2Mx0gHuAUFVX3lxTE5DQXpxcUdlUGdpcllqTkhKVm1rU1Yyb0NQVy1JZF96LVJSLWpHRzlwZEd4UkxhZ2JaekhtY1FDUzJqWm9jVnVjc2ZXb01temdQTHVRa2poSzdQY1VwYjNYbmlleVhfa0oxXy16S1NPTXNaXzJJQzVCellVYVMyZnZZUVpFOXE3ZnBTM0R0NHJMVVRDTmhTb2ZmdVQ0a0hIY1hEejZDQmw4TGp4cndjVGR6YjNKalFNdWtxaUJ5Q3BIaVB3NnJvMnVGel9TR2hqSVVxMFNmdTJROHl1UUUxYTEwUW5RQzdmSHNIb3lGNVE?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:42:56 GMT",
+      "source": "Hindustan Times",
+      "description": "Delhi govt to focus on waste management, air pollution and youth in 2027: Rekha Gupta | Latest News Delhi Hindustan Times",
+      "summary": "According to Rekha Gupta, the Delhi government will focus on waste management, air pollution, and youth in 2027. Hindustan Times reported this news on December 30, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-30T22:40:29.189Z"
+      "summarizedAtIso": "2026-12-30T08:58:38.209Z"
     }
   ]
 }
