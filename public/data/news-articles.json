@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2026-12-31T19:30:46.943Z",
+  "fetchedAtIso": "2027-01-01T01:11:32.310Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -35,20 +35,6 @@
       "summarizedAtIso": "2026-12-31T11:55:27.919Z"
     },
     {
-      "id": "title:delhi air pollution poor air persists as capital records an aqi of 235",
-      "title": "Delhi air pollution: Poor air persists as capital records an AQI of 235 - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3ZXUkdlYk1TRklOQ01vUmpxa3FOX042S2hTYVlwN01fa1VJOTBaNDJoR2I2aGcxNUhkRlNLQ2ZKWVVkbUl0dTViY2xrUnZLbFdMUERoTkQzRHd4dWRqLXQzc1h6M2U4RWp0WXNTQUliVk1pVUlPMzBhSklwNkJZcmlQeXZwMVppUlBBOUpaell0UTlyUTNzRjZPaWt0OHIya3ZCTmQ2VXdJQXlVMVRWWktwY3czc1dBamZTbjJlbmdBOEJmVTNOYjRKNUtlS3V00gHWAUFVX3lxTFBxc3NBcTgyR3k3TzI2NlZROFdiZVJENW5yWUlmdnlwLTdsMU1WUngwSFZidVM2QWtkcjZBakpGWTc3aWo4WVA1dXVha3BNX3VfdEtkYkxXVS1oTVJSMzd1b2hrLVdtU1hrZzNVeDktVkJDSXh5YXV1NEg4ZTZMTmxaRElLOGFFSGRpTHl3dE5NTFJGbElEbjJjcE10a3dzQVNfTWxJRElWM0hnWXJpb3VYVS1YY0hWeUpnU1FXQlUzVlhWdGU1SDZLR1BQN2NndFczSjg0Y2c?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:27:13 GMT",
-      "source": "Business Standard",
-      "description": "Delhi air pollution: Poor air persists as capital records an AQI of 235 Business Standard",
-      "summary": "Poor air quality continues in Delhi, with the capital recording an AQI of 235. This update was reported by Business Standard on December 31, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T03:27:51.976Z"
-    },
-    {
       "id": "title:mumbai s air quality improves in 2026 246 days record aqi below 100 says bmc mid day",
       "title": "Mumbai's air quality improves in 2026; 246 days record AQI below 100, says BMC - Mid-Day",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN0Y2Wm1kcmRLdXA0cW1GeUE4OGktMjB2SnFrclU3WUVTbjdiRnpveWpSWlljRW1aOHZmbUExUEUxMFdIRzlkMVJHZjlNYVZzWmhjd1VVOXBKNEFOZTZZTDlqc0Vzam9hUzlWZk1ZdmoyXzl5N092eEdlR2lkV0Q1di12Y1FqNFRGUzJTblQxLTBZUi05bHVhMWtFaDhXSk8wc01Na3BtY3F5WEw4MlNuMlNpM3QtVklRNndFUkVyZXhVSGZRZFVxZV9JLTRGQ1ZmTTkwajBmZGpMZ0FHM09GenB1NWZYNi0xNWVNSw?oc=5",
@@ -61,6 +47,20 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-31T19:27:53.539Z"
+    },
+    {
+      "id": "title:delhi air pollution poor air persists as capital records an aqi of 235",
+      "title": "Delhi air pollution: Poor air persists as capital records an AQI of 235 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3ZXUkdlYk1TRklOQ01vUmpxa3FOX042S2hTYVlwN01fa1VJOTBaNDJoR2I2aGcxNUhkRlNLQ2ZKWVVkbUl0dTViY2xrUnZLbFdMUERoTkQzRHd4dWRqLXQzc1h6M2U4RWp0WXNTQUliVk1pVUlPMzBhSklwNkJZcmlQeXZwMVppUlBBOUpaell0UTlyUTNzRjZPaWt0OHIya3ZCTmQ2VXdJQXlVMVRWWktwY3czc1dBamZTbjJlbmdBOEJmVTNOYjRKNUtlS3V00gHWAUFVX3lxTFBxc3NBcTgyR3k3TzI2NlZROFdiZVJENW5yWUlmdnlwLTdsMU1WUngwSFZidVM2QWtkcjZBakpGWTc3aWo4WVA1dXVha3BNX3VfdEtkYkxXVS1oTVJSMzd1b2hrLVdtU1hrZzNVeDktVkJDSXh5YXV1NEg4ZTZMTmxaRElLOGFFSGRpTHl3dE5NTFJGbElEbjJjcE10a3dzQVNfTWxJRElWM0hnWXJpb3VYVS1YY0hWeUpnU1FXQlUzVlhWdGU1SDZLR1BQN2NndFczSjg0Y2c?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 02:27:13 GMT",
+      "source": "Business Standard",
+      "description": "Delhi air pollution: Poor air persists as capital records an AQI of 235 Business Standard",
+      "summary": "Poor air quality continues in Delhi, with the capital recording an AQI of 235. This update was reported by Business Standard on December 31, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-31T03:27:51.976Z"
     },
     {
       "id": "title:delhi is at last getting serious about cleaning up its air",
@@ -105,6 +105,34 @@
       "summarizedAtIso": "2026-12-31T19:28:43.137Z"
     },
     {
+      "id": "title:mumbai records 246 good and satisfactory air quality days in 2026 bmc attributes it to air pollution",
+      "title": "Mumbai records 246 ‘good’ and ‘satisfactory’ air quality days in 2026, BMC attributes it to air pollution - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQM3RqMnB3NHFfZXQ2aVVtanJRQjdzQTUwZjdLejh1Mm4xYnRiVUxjUTVwVlFIWVlJSnlCbmN4TjVpazBZX0NoWVhKN1FwandSSFNpLUlfZ0VnWi1adDJZcmJLa2RiemYwZGFZLVVhMUlpV0d3V1B4NHhhZ3E0N0NGSmRXd1dGT2FhdFNWd3EtbEc4ckxSVjZNNE5oRnNmclVwZDFtMVpHankxME5sN0Q4TjVLX1RkeENBZkppY3QwZm96Wi1vd1V4SnlCeGZlejM4YlNOcnRBaFRSQ3JzZVJHcTFKMGQ0b2JzejhxYjNoMml2MEF2OWJVZ19JbWFXUEVuV0V2NDlCSUw5SjlMR0FQR1MwbVhBT1ZHdVBhbmxyV0ZuUWxQWU9iR3hzNm1vREZ0ejdmTmVYT3NnY2Iyd0MzbGpXYlFyZXJWMGRaQ3owc2VGXzgxRENNYWMxSVViVXNKdGU4cXJpSdIB7AJBVV95cUxObERGMGx2MUJESnlmQU82Q1RZZWhXeTE5QlpMTWpqYm9wRm5sWnBGdnh4b2dqRUp2SDdIZ0k5c082NDRmMWZBMDNTRkRtNktwd0x3SVlxZjA3aEFoQXhiYmV1NXhWRXNza3ZLN3E2dWp2VGNieXdsSWZrM1ZPYTZhRU93Z0VYN0s4bWVkQzBkV200TnBtTmgyQkExNkcyczdfcjVleFctcUIyUlVSQWVkYUh6cTVHRXRtQlFERG5qLVRDTDFiaUlaM0RSM1FiQzAxZjdjT3BxRDBSQUhjSVVuTV9jRG9aNExjaDNyUDFKU2ZpWjJHOW5VVjd4UXJlNHdlZGtmU1hfaHRwS0N3WjAzbVgzNWEwZXZ5a1RELUE0cXQtSGpjaDRJVElRdEZ4M0hXTFRsaUd2ajcwWTdqbWtOVWhydlo4WXVBSWdldldvbDNXN3dDZjdSZ0R4UGhpYXVSSWFtSEx0OURWS1Bs?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 22:17:00 GMT",
+      "source": "The Times of India",
+      "description": "Mumbai records 246 ‘good’ and ‘satisfactory’ air quality days in 2026, BMC attributes it to air pollution The Times of India",
+      "summary": "Mumbai recorded 246 'good' and 'satisfactory' air quality days in 2026, which the BMC attributed to air pollution. This report was published by The Times of India on December 31, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2027-01-01T01:10:29.552Z"
+    },
+    {
+      "id": "title:new proposal puts health at the heart of india s national clean air programme",
+      "title": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme - Health Policy Watch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3BsbS1ncXdGQTBiQ3p6WFpBS0Z5WUFfa1ZfZ2ZnaVRQUTN4Y1RCbGdjeDRHMnIzSjJIV0d5dEVYU3JqWnRvQzFnMWRiVG84R0FEZUNndlBBQkxjUi0yZ1dJZi1mVWxKUjZETE5lQ2VxR0ZDN0stY2V4S2FpTE9JTDhqS1BZVkNJRFpvUU1NUEdXWG9IdU04MHRJSjQtcnFZeUtSZ0NsQ2RaT0YzX1E?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 14:33:49 GMT",
+      "source": "Health Policy Watch",
+      "description": "New Proposal Puts Health At The Heart Of India’s National Clean Air Programme Health Policy Watch",
+      "summary": "A new proposal places health at the center of India’s National Clean Air Programme. Health Policy Watch reported this development on December 28, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2027-01-01T01:11:32.060Z"
+    },
+    {
       "id": "title:delhi ends 2026 with lowest aqi since 2018 except covid year 2020",
       "title": "Delhi ends 2026 with lowest AQI since 2018, except COVID year 2020 - The Financial Express",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFg5bDdGNU0yMF9lMnhlLWNBRVV1Wl8xYkVDUjczR283UDY1UWdoaDNUUkM4bEs0TzV1SmtVN1I2dVd4aTlFRHl2a002N2c4S09fbkRHTlJjYmYtT1RORkdoNWlpYVJUOFlNUHg3dm9ocjVXU3ZqWk9SOUNydDY4ZGVOUzJkM2p6WGMzYmM0MGo0VVZtbXVGZ0FhQmV3WUpqWUx0QUlCZ08xbEp4RzNKMkxiaDEtU1hqbUHSAcABQVVfeXFMTWF5Sk1EWl9FaDFTX3JianEwNVJNVkZTWTVZaFVCbENrREozb1BZNzZabVhjeXBTc1JKNGs0Mkp3UVFjeGRhZk43SVlFYjFSMFRDeHFtR2NBWFdwU1I2TnBPaHA1Q3Q4SWZjWXFlUEJsUk1GWUZKaklfZEJNVEZEbkFRMy1qbE8wcERJXzhLSnVraDEzdVF2d2ZVY1dIaG1YNHlFMVE3bTM5ai1ZQ0xjRDhCSmplWFhXZVlhanV6X0cw?oc=5",
@@ -117,34 +145,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-31T19:30:14.257Z"
-    },
-    {
-      "id": "title:delhi breathes a little easier in 2026 records second best aqi in 11 years",
-      "title": "Delhi Breathes A Little Easier In 2026, Records Second-Best AQI In 11 Years - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3NKYUxFbDcyVF94OXdTQ3BfYUpzUlNwN2pRWElnTVNRX2QtVml1ZGR3cGwxTmtjLThfS0lRVUp6TDBWNDFWUjFzN3JWbjJsRDlPOGEwbjNZZC1OZmVlNG94anVqTWFKR3JwRF9oOEJkUXVIUERudnd6Nl9sWGVGX0F3T2dxdGduYU8zakRKNjNScjlWQXgzOVhxTVkycDg4SGdMNnpvSmZ6dUxWU3pWTG1wZ1ZfUdIBvgFBVV95cUxPUi1YOUZnUm5oRjNncU9ESHo3WU1XUkdFTzVPRUZfLTdIQWJDOEs3Qm5IT05FM3BKVWRmTlF3R29tcWpqanhVRENBV0ZocW4tbXFZWnludXdsVnV3anctcWRXd2R1X1FrU0w5VHJtUDFIWGtVWlBnZmRiSnplT3hhNVdGWXVUbTZRT2hqa0t2QjhDMF80R1I0X1NPM3QxNHJNYjk0eW1nSFNDLXF4X2hpQl9TUlR1LUhQelV0dlJR?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 14:06:06 GMT",
-      "source": "NDTV",
-      "description": "Delhi Breathes A Little Easier In 2026, Records Second-Best AQI In 11 Years NDTV",
-      "summary": "Delhi recorded its second-best Air Quality Index (AQI) in 11 years in 2026. This was reported by NDTV on December 31, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T19:30:46.692Z"
-    },
-    {
-      "id": "title:delhi says goodbye to 2026 under a blanket of pollution check your areas aqi",
-      "title": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmRQWklYbUMxeE5XOGZMR1o0MjktU0ZHY0w3SFNJSzh4eFdRemFXMXVTMXczYU5wZWdaSVl1Q3k5alpDRE9Sb1FDZm1HRmFJa1dYRUMzaWFNNjFBa2RucENhaHVzN042NFMtRzl3aXBwbkRpM184WjBTTTdDdkF5eFBEeDZobFFD0gGOAUFVX3lxTE9KSlZsaXhKZTdPdnFxc0RIMnJ0MG5vOG9tdnl2RlpRbXFhOC1HUzFvTm50amJ0X0NwckNrMDJYejZxT1BlQUg4YmtOWGlTSnkzQm05aGVZMWsyRGRMTDRIUVA5Wkg5MVgxT3M3UEtRTmt4S3A3djlTNG5mWUNnZ2dydzdDRGROVGMybnV4TFE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:38:44 GMT",
-      "source": "Dynamite News",
-      "description": "Delhi Says Goodbye to 2026 Under a Blanket of Pollution: Check Your Areas AQI Dynamite News",
-      "summary": "Delhi is ending 2026 under a blanket of pollution, prompting residents to check the AQI in their areas. Dynamite News reported this on December 31, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T11:58:51.147Z"
     }
   ]
 }
