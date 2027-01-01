@@ -2,10 +2,24 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2027-01-01T01:11:32.310Z",
+  "fetchedAtIso": "2027-01-01T09:16:52.441Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
+    {
+      "id": "title:not enough bmc hands to monitor aqi",
+      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 22:50:11 GMT",
+      "source": "Mumbai Mirror",
+      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
+      "summary": "There are not enough BMC hands to monitor the AQI. Mumbai Mirror reported this on December 30, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-31T11:55:27.919Z"
+    },
     {
       "id": "title:delhi aqi rises to 246 on new year s eve air quality remains poor",
       "title": "Delhi AQI rises to 246 on New Year's Eve, air quality remains poor - The Federal",
@@ -21,46 +35,36 @@
       "summarizedAtIso": "2026-12-31T19:27:46.089Z"
     },
     {
-      "id": "title:not enough bmc hands to monitor aqi",
-      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 22:05:34 GMT",
-      "source": "Mumbai Mirror",
-      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
-      "summary": "There are not enough BMC hands to monitor the AQI. Mumbai Mirror reported this on December 30, 2026.",
+      "id": "title:delhi begins 2027 with biting cold worsening pollution aqi hits 281",
+      "title": "Delhi Begins 2027 With Biting Cold, Worsening Pollution; AQI Hits 281 - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHRmVUNlRGhEMnFieUdUWm5Rd29aR08tWUhEQlFpb0h2U1REalhSTEhITjdTYkkxQlpSZkppamhOZGM2YWpFRUhkaVE1YjBGaGNicXM3RFZJN0o1S1FUYllJd0FXYmRvd3dHdl94dmZLUU1mTGNTM2s3UGdyMndocFJ0VWlLNlpjOEtlOG85b3lnMzlRTUtPUkw1UDMzNk5kamg1YTVrTzNmN2tJ0gG0AUFVX3lxTE04TE5ZMVYtWGhudHFPQnV4azVJUVZUaGpldTJVRnhDUENqV2hYTlJnRldscEVCZmRVRkpQczhVVl9vTjBGR0pyZmdIN3Riem1oOHNTMzdvNEEzXzRFRUROVnRicGFoQzdmSlhKNEFFd1hpQ21PNE1MRy1DMzJLTDlJOVBGcFZzWndIYlJGSDFDSmtEaURaQ2JPSWF3d3lKaUZNeVNkVVgxS042ZHVNZ2JaLVAwUw?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 02:55:23 GMT",
+      "source": "NDTV",
+      "description": "Delhi Begins 2027 With Biting Cold, Worsening Pollution; AQI Hits 281 NDTV",
+      "summary": "Delhi begins 2027 with biting cold and worsening pollution, with the AQI reaching 281. NDTV reported this update on Friday, January 1, 2027.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T11:55:27.919Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 1."
+      ],
+      "summarizedAtIso": "2027-01-01T09:15:54.659Z"
     },
     {
-      "id": "title:mumbai s air quality improves in 2026 246 days record aqi below 100 says bmc mid day",
-      "title": "Mumbai's air quality improves in 2026; 246 days record AQI below 100, says BMC - Mid-Day",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN0Y2Wm1kcmRLdXA0cW1GeUE4OGktMjB2SnFrclU3WUVTbjdiRnpveWpSWlljRW1aOHZmbUExUEUxMFdIRzlkMVJHZjlNYVZzWmhjd1VVOXBKNEFOZTZZTDlqc0Vzam9hUzlWZk1ZdmoyXzl5N092eEdlR2lkV0Q1di12Y1FqNFRGUzJTblQxLTBZUi05bHVhMWtFaDhXSk8wc01Na3BtY3F5WEw4MlNuMlNpM3QtVklRNndFUkVyZXhVSGZRZFVxZV9JLTRGQ1ZmTTkwajBmZGpMZ0FHM09GenB1NWZYNi0xNWVNSw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 12:06:00 GMT",
-      "source": "Mid-Day",
-      "description": "Mumbai's air quality improves in 2026; 246 days record AQI below 100, says BMC Mid-Day",
-      "summary": "According to the BMC, Mumbai's air quality improved in 2026, with 246 days recording an AQI below 100. This was reported by Mid-Day on December 31, 2026.",
+      "id": "title:delhi greets new year with 6 4 degrees chill poor air at aqi 283",
+      "title": "Delhi greets New Year with 6.4 degrees chill, 'poor' air at AQI 283 - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZy1WU2tONlloazBMZDZ5YWdRSm1yaHJwaFREbksxLUdIb25TRkx5MVRfeVVScm9uWTdUdFhfRVB5Qzg2b2R3TnUwWUlMcHVONElTczdvYmdEa0NTRi1DZmdaMnFDQ2pxM0l4blVRV0Y3ZWpnVE9Nc2E1dlZ4TzVqb2IxWTlsLWhtX0xYMC1vVVdTeUxzZ2xPMk1jWHQ4bVBnNGpvUlRxYlZJMkpSdC1IeU9OSzluUmNtcU9CR09n0gHLAUFVX3lxTFBsVy1NOVpHUUp5a0dJUGdJcFdQd2RvS2VZdk1IRmpqeC1maS1mUnZFaW04UGN6YmZ4NDZDMFgxNU15bS1jVlJpVm1QdmFwLXliVGw4OWFCN3Jqbko1cEhqaWhHalp0SEpzV2RMaEtMWHM4Zk54Q3BnaGplVUpjUXBmY1E2SUhlWFJYWk5OOXhKZTd6c2x6aXVrenZScVBKNkVOY2tTbGhvdEstMHRCMVYwbU1wUTc1M0R6bjd6bFhzbmlXQmxNZlZHYTVB?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 05:40:09 GMT",
+      "source": "The New Indian Express",
+      "description": "Delhi greets New Year with 6.4 degrees chill, 'poor' air at AQI 283 The New Indian Express",
+      "summary": "Delhi greeted the New Year with a temperature of 6.4 degrees and 'poor' air quality at an AQI of 283. This was reported by The New Indian Express on January 1, 2027.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T19:27:53.539Z"
-    },
-    {
-      "id": "title:delhi air pollution poor air persists as capital records an aqi of 235",
-      "title": "Delhi air pollution: Poor air persists as capital records an AQI of 235 - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3ZXUkdlYk1TRklOQ01vUmpxa3FOX042S2hTYVlwN01fa1VJOTBaNDJoR2I2aGcxNUhkRlNLQ2ZKWVVkbUl0dTViY2xrUnZLbFdMUERoTkQzRHd4dWRqLXQzc1h6M2U4RWp0WXNTQUliVk1pVUlPMzBhSklwNkJZcmlQeXZwMVppUlBBOUpaell0UTlyUTNzRjZPaWt0OHIya3ZCTmQ2VXdJQXlVMVRWWktwY3czc1dBamZTbjJlbmdBOEJmVTNOYjRKNUtlS3V00gHWAUFVX3lxTFBxc3NBcTgyR3k3TzI2NlZROFdiZVJENW5yWUlmdnlwLTdsMU1WUngwSFZidVM2QWtkcjZBakpGWTc3aWo4WVA1dXVha3BNX3VfdEtkYkxXVS1oTVJSMzd1b2hrLVdtU1hrZzNVeDktVkJDSXh5YXV1NEg4ZTZMTmxaRElLOGFFSGRpTHl3dE5NTFJGbElEbjJjcE10a3dzQVNfTWxJRElWM0hnWXJpb3VYVS1YY0hWeUpnU1FXQlUzVlhWdGU1SDZLR1BQN2NndFczSjg0Y2c?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:27:13 GMT",
-      "source": "Business Standard",
-      "description": "Delhi air pollution: Poor air persists as capital records an AQI of 235 Business Standard",
-      "summary": "Poor air quality continues in Delhi, with the capital recording an AQI of 235. This update was reported by Business Standard on December 31, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T03:27:51.976Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 1."
+      ],
+      "summarizedAtIso": "2027-01-01T09:16:14.968Z"
     },
     {
       "id": "title:delhi is at last getting serious about cleaning up its air",
@@ -77,46 +81,32 @@
       "summarizedAtIso": "2026-12-27T17:48:03.007Z"
     },
     {
-      "id": "title:delhi pollution complaints only 25 5 per cent resolved in a week over 500 still pending",
-      "title": "Delhi Pollution Complaints: Only 25.5 per cent Resolved In A Week, Over 500 Still Pending - ETV Bharat",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGtEcmpoNERHMnIzb2J6TjI1TTFFZ2g4ZFZ5cFAwd0RBRDFIT3dGVkZ0SjhFYlZUUEhqRC1RaW5qTDlkOXdNczM3NHJORmxaS2Z5T25lVDZvZndsRDY3TGFoOWRDVWYyV0JQNVlFRldOaVFhYlVtLTBjV2szQm5MT0pYWmZfN3lpNEFWWmFXMEI0ejJsNUVoZmUtR2ZiMndzajNjS3dLNm5xd1pxWlF2TE85bE9hdERuOURsNExOb2VEb2VxUXB2dDlYLVhMakhpbUVyYVR4NjNZd9IB3wFBVV95cUxPMXMxeWlPdF8zMkRTd1RwQWJkX2dzTHd2QWxzTW1XWjFJSENfemFEZkNUX0owYnRxN2h2OW1XbFF5T3RZUTJkZHNabXdZYXZaMWdUaTFLS2xnQXh2LVV5cENfNGIwUFVOZTBLMVZzc3VtVFhPVVc5cXBpX3ROczZDMG9YWTFRTXZ3RUYzYjRRcXFxa3hYV1IybHNIVW9zelhNRDlSNmlRd2RPOThuLWNkallTeldZRkExd1NMRkdZb2N4NDZ5b19HTmEwbkJvdnZxNFRDLUV6NXphLV9NQUZ3?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 13:20:20 GMT",
-      "source": "ETV Bharat",
-      "description": "Delhi Pollution Complaints: Only 25.5 per cent Resolved In A Week, Over 500 Still Pending ETV Bharat",
-      "summary": "In Delhi, only 25.5 per cent of pollution complaints were resolved in a week, leaving over 500 still pending. ETV Bharat reported this on December 31, 2026.",
+      "id": "title:delhi air pollution poor air persists as capital records an aqi of 235",
+      "title": "Delhi air pollution: Poor air persists as capital records an AQI of 235 - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3ZXUkdlYk1TRklOQ01vUmpxa3FOX042S2hTYVlwN01fa1VJOTBaNDJoR2I2aGcxNUhkRlNLQ2ZKWVVkbUl0dTViY2xrUnZLbFdMUERoTkQzRHd4dWRqLXQzc1h6M2U4RWp0WXNTQUliVk1pVUlPMzBhSklwNkJZcmlQeXZwMVppUlBBOUpaell0UTlyUTNzRjZPaWt0OHIya3ZCTmQ2VXdJQXlVMVRWWktwY3czc1dBamZTbjJlbmdBOEJmVTNOYjRKNUtlS3V00gHWAUFVX3lxTFBxc3NBcTgyR3k3TzI2NlZROFdiZVJENW5yWUlmdnlwLTdsMU1WUngwSFZidVM2QWtkcjZBakpGWTc3aWo4WVA1dXVha3BNX3VfdEtkYkxXVS1oTVJSMzd1b2hrLVdtU1hrZzNVeDktVkJDSXh5YXV1NEg4ZTZMTmxaRElLOGFFSGRpTHl3dE5NTFJGbElEbjJjcE10a3dzQVNfTWxJRElWM0hnWXJpb3VYVS1YY0hWeUpnU1FXQlUzVlhWdGU1SDZLR1BQN2NndFczSjg0Y2c?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 02:27:04 GMT",
+      "source": "Business Standard",
+      "description": "Delhi air pollution: Poor air persists as capital records an AQI of 235 Business Standard",
+      "summary": "Poor air quality continues in Delhi, with the capital recording an AQI of 235. This update was reported by Business Standard on December 31, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T19:28:16.529Z"
+      "summarizedAtIso": "2026-12-31T03:27:51.976Z"
     },
     {
-      "id": "title:rain wind improved delhi s air quality by 20 in oct dec crea",
-      "title": "Rain, wind improved Delhi’s air quality by 20% in Oct-Dec: CREA - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNHhBb2lDcE9pVVNPLXdkd1UyMFpGNzExbXU4WE96Z3lVTGpqUzBBMzJUZEwwa1A4bjdmc0RKV3lrWEw2VEJLa0xpRnRBR3U0VTVCa2k3RDdvellCcWxmdG04YUlXWURVdFRhaWN0TVpaYkhWc1hfRHlNcFVFZG0zbFdYeWJNQmF2UDBxMG1nQ25oYjAwVm5EUV930gGfAUFVX3lxTE5WYjN4SGlid1ZCeVRWb2p2QTNXTUdLZmtDNENBT0FnYjc2dXBxcXpqdlFTS3p3WnhFZ0tCWXFWNU1uaFNzQlFFYlFPc0hVNVBKRXU2eElrcnZ5blNEZUNnTUFDUkVJU0tCNGgyaDJINzc3Z3AydmV6WTVrakNlQmxjMXJFd3o5M05UM2tNSVg0a21zOEJFM2FfS1dLbEFOYw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 12:50:14 GMT",
-      "source": "ThePrint",
-      "description": "Rain, wind improved Delhi’s air quality by 20% in Oct-Dec: CREA ThePrint",
-      "summary": "Rain and wind improved Delhi’s air quality by 20% in October to December, according to CREA. ThePrint reported this on December 31, 2026.",
+      "id": "title:mumbai s air quality improves in 2026 246 days record aqi below 100 says bmc mid day",
+      "title": "Mumbai's air quality improves in 2026; 246 days record AQI below 100, says BMC - Mid-Day",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN0Y2Wm1kcmRLdXA0cW1GeUE4OGktMjB2SnFrclU3WUVTbjdiRnpveWpSWlljRW1aOHZmbUExUEUxMFdIRzlkMVJHZjlNYVZzWmhjd1VVOXBKNEFOZTZZTDlqc0Vzam9hUzlWZk1ZdmoyXzl5N092eEdlR2lkV0Q1di12Y1FqNFRGUzJTblQxLTBZUi05bHVhMWtFaDhXSk8wc01Na3BtY3F5WEw4MlNuMlNpM3QtVklRNndFUkVyZXhVSGZRZFVxZV9JLTRGQ1ZmTTkwajBmZGpMZ0FHM09GenB1NWZYNi0xNWVNSw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:06:00 GMT",
+      "source": "Mid-Day",
+      "description": "Mumbai's air quality improves in 2026; 246 days record AQI below 100, says BMC Mid-Day",
+      "summary": "According to the BMC, Mumbai's air quality improved in 2026, with 246 days recording an AQI below 100. This was reported by Mid-Day on December 31, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T19:28:43.137Z"
-    },
-    {
-      "id": "title:mumbai records 246 good and satisfactory air quality days in 2026 bmc attributes it to air pollution",
-      "title": "Mumbai records 246 ‘good’ and ‘satisfactory’ air quality days in 2026, BMC attributes it to air pollution - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQM3RqMnB3NHFfZXQ2aVVtanJRQjdzQTUwZjdLejh1Mm4xYnRiVUxjUTVwVlFIWVlJSnlCbmN4TjVpazBZX0NoWVhKN1FwandSSFNpLUlfZ0VnWi1adDJZcmJLa2RiemYwZGFZLVVhMUlpV0d3V1B4NHhhZ3E0N0NGSmRXd1dGT2FhdFNWd3EtbEc4ckxSVjZNNE5oRnNmclVwZDFtMVpHankxME5sN0Q4TjVLX1RkeENBZkppY3QwZm96Wi1vd1V4SnlCeGZlejM4YlNOcnRBaFRSQ3JzZVJHcTFKMGQ0b2JzejhxYjNoMml2MEF2OWJVZ19JbWFXUEVuV0V2NDlCSUw5SjlMR0FQR1MwbVhBT1ZHdVBhbmxyV0ZuUWxQWU9iR3hzNm1vREZ0ejdmTmVYT3NnY2Iyd0MzbGpXYlFyZXJWMGRaQ3owc2VGXzgxRENNYWMxSVViVXNKdGU4cXJpSdIB7AJBVV95cUxObERGMGx2MUJESnlmQU82Q1RZZWhXeTE5QlpMTWpqYm9wRm5sWnBGdnh4b2dqRUp2SDdIZ0k5c082NDRmMWZBMDNTRkRtNktwd0x3SVlxZjA3aEFoQXhiYmV1NXhWRXNza3ZLN3E2dWp2VGNieXdsSWZrM1ZPYTZhRU93Z0VYN0s4bWVkQzBkV200TnBtTmgyQkExNkcyczdfcjVleFctcUIyUlVSQWVkYUh6cTVHRXRtQlFERG5qLVRDTDFiaUlaM0RSM1FiQzAxZjdjT3BxRDBSQUhjSVVuTV9jRG9aNExjaDNyUDFKU2ZpWjJHOW5VVjd4UXJlNHdlZGtmU1hfaHRwS0N3WjAzbVgzNWEwZXZ5a1RELUE0cXQtSGpjaDRJVElRdEZ4M0hXTFRsaUd2ajcwWTdqbWtOVWhydlo4WXVBSWdldldvbDNXN3dDZjdSZ0R4UGhpYXVSSWFtSEx0OURWS1Bs?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 22:17:00 GMT",
-      "source": "The Times of India",
-      "description": "Mumbai records 246 ‘good’ and ‘satisfactory’ air quality days in 2026, BMC attributes it to air pollution The Times of India",
-      "summary": "Mumbai recorded 246 'good' and 'satisfactory' air quality days in 2026, which the BMC attributed to air pollution. This report was published by The Times of India on December 31, 2026.",
-      "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2027-01-01T01:10:29.552Z"
+      "summarizedAtIso": "2026-12-31T19:27:53.539Z"
     },
     {
       "id": "title:new proposal puts health at the heart of india s national clean air programme",
@@ -133,18 +123,34 @@
       "summarizedAtIso": "2027-01-01T01:11:32.060Z"
     },
     {
-      "id": "title:delhi ends 2026 with lowest aqi since 2018 except covid year 2020",
-      "title": "Delhi ends 2026 with lowest AQI since 2018, except COVID year 2020 - The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFg5bDdGNU0yMF9lMnhlLWNBRVV1Wl8xYkVDUjczR283UDY1UWdoaDNUUkM4bEs0TzV1SmtVN1I2dVd4aTlFRHl2a002N2c4S09fbkRHTlJjYmYtT1RORkdoNWlpYVJUOFlNUHg3dm9ocjVXU3ZqWk9SOUNydDY4ZGVOUzJkM2p6WGMzYmM0MGo0VVZtbXVGZ0FhQmV3WUpqWUx0QUlCZ08xbEp4RzNKMkxiaDEtU1hqbUHSAcABQVVfeXFMTWF5Sk1EWl9FaDFTX3JianEwNVJNVkZTWTVZaFVCbENrREozb1BZNzZabVhjeXBTc1JKNGs0Mkp3UVFjeGRhZk43SVlFYjFSMFRDeHFtR2NBWFdwU1I2TnBPaHA1Q3Q4SWZjWXFlUEJsUk1GWUZKaklfZEJNVEZEbkFRMy1qbE8wcERJXzhLSnVraDEzdVF2d2ZVY1dIaG1YNHlFMVE3bTM5ai1ZQ0xjRDhCSmplWFhXZVlhanV6X0cw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 13:22:28 GMT",
-      "source": "The Financial Express",
-      "description": "Delhi ends 2026 with lowest AQI since 2018, except COVID year 2020 The Financial Express",
-      "summary": "Delhi ended 2026 with its lowest Air Quality Index since 2018, excluding the COVID year 2020. The Financial Express reported this on December 31, 2026.",
+      "id": "title:how the wind and weather cleared delhi s air not cloud seeding",
+      "title": "How the wind and weather cleared Delhi’s air, not cloud seeding - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1g1blZpaWtzUGM3RXRvcGtfU3ZzX25WZVRzRkJoU09Td1V0cm8wbnRudzdSTS1ac1lSOU9TeWJrN01CMlFkd1pQWWpyMjRabXY5Y240Z1A0N1JXZ3N3ajA0R3ZDd0EzVGlSbjRkMnhrdzF4cmdiYU1vUHRVemh5MFh6RdIBiAFBVV95cUxNY0FsSW5sY0hFTFRFYTJlQUFwNUxacU1lRnpPZlVYRWR1VWhweUlkSHkxODdUVzBkSEVBWmkzZ3Z3dnI3Z3A4cGZyLU93TXFUd1RIUlpxNFhSYjJPQVdyczZyVzZNRnNBNTd3RjE4VU1hcHJuazB0enhRazIyWXFZX2hzbzdvM2RP?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:26:50 GMT",
+      "source": "ThePrint",
+      "description": "How the wind and weather cleared Delhi’s air, not cloud seeding ThePrint",
+      "summary": "According to the headline, wind and weather, rather than cloud seeding, cleared Delhi’s air. This report was published by ThePrint on December 29, 2026.",
       "summarySource": "gemini",
       "verificationStatus": "supported",
       "needsVerification": false,
       "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T19:30:14.257Z"
+      "summarizedAtIso": "2027-01-01T09:16:17.837Z"
+    },
+    {
+      "id": "title:city has 246 days of good satisfactory air in 2026 but pollution hotspots persist mumbai news",
+      "title": "City has 246 days of ‘good’/‘satisfactory’ air in 2026 but pollution hotspots persist | Mumbai news - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWFJSRFY5SkpxMWtKdl9uWlBLeHJVb0lsYkNEbTZvSVJRdlg1eDJZYXVCUllOcDVwa2tnZng4M1NwMy1XTjc1b19tbV9JWS1zWFVlVUFqZktuSUdZZTNCYjA2MmdPR0d5a1hlaVlhbDJWbWhKSW9RamhqVnNFVkM2bjh3ZWdDdXFhbVFEVUJDM2hjak1wZDlpSTU1UUtLb3FWcm55YkR1YmJ6UklSVk5NX0NrOGo2b1ZFUmpfMUxGbkt5RGR5RUwtVm8yNllSU0FfeHo1UFFjUnl2WWVxODJ2U1V3SU5JV2_SAewBQVVfeXFMUC1Wbk9LcDFyNi1UQ29QWGxoWklWYVE4U29ueVVnSDFZaGc1Uk5fZWlDU1A0bU1sMC1UZHpSWHdPXzBxTktkSWcxSi04Q2pOZkhTZEN3NXdTeFE0OVdjeElrVUJDTDEwTUdyZXNmeEpvejV1eTFTcDVoNnotQUhBREJJNXA5bXZpeGNXdG5iWVdVNGlDQVJFSTJNTUIwV3FWeVFkLWtlVTM4VW9rbW8zU1pVU0trVF9BbU9vdGMtQWUxVVR0VHBySzFYbVBJR2Vuc3lOVlgzWTdxQjNiak1nX1hpUXV5am9PY3lYUTc?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 02:02:00 GMT",
+      "source": "Hindustan Times",
+      "description": "City has 246 days of ‘good’/‘satisfactory’ air in 2026 but pollution hotspots persist | Mumbai news Hindustan Times",
+      "summary": "Mumbai recorded 246 days of 'good' or 'satisfactory' air in 2026, though pollution hotspots continue to persist. This was reported by Hindustan Times on January 1, 2027.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 1."
+      ],
+      "summarizedAtIso": "2027-01-01T09:16:52.191Z"
     }
   ]
 }
