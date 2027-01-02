@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2027-01-02T04:41:07.066Z",
+  "fetchedAtIso": "2027-01-02T11:58:41.011Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -23,18 +23,20 @@
       "summarizedAtIso": "2027-01-01T17:54:57.387Z"
     },
     {
-      "id": "title:not enough bmc hands to monitor aqi",
-      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 22:29:49 GMT",
-      "source": "Mumbai Mirror",
-      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
-      "summary": "There are not enough BMC hands to monitor the AQI. Mumbai Mirror reported this on December 30, 2026.",
+      "id": "title:delhi s minimum temperature rises to 7 3 degrees celsius aqi still poor",
+      "title": "Delhi's Minimum Temperature Rises To 7.3 Degrees Celsius, AQI Still 'Poor' - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTW9WcEFsQ1hnTjlEYnEtdjl4MFU4b0ZWaGltNFdkVEZkRnJzRklRblZaOTA2T0JsUkU3djJ2NjYwaDM0c2ljLVBGRXR1bVBNTVlhWVJjTEZtNS10dmNvVnFEbFdFNE9WTF82SlI1X0RRQXRuTjJuV0pGVEhLZDFaXzlhOGdXVnlBdkFmeEFYQ0tkOVRNeGdCNUpFYkdKYjRPRU5GcjhwMEw3eVJObk1SWFNtOHZzQ194N3FNeGsteU1qM1pjbDdFY1cxQ04yQlVMaHUwZUNoNjc1dWF2ZWR5U1J3R1k5UdIB7gFBVV95cUxPQjJZVFN0ajNLSm5tblJFcDJkSUNDa3N5RFpQU3ZjMGhFWVNSRzVEYkQwdm1uQ2hQcFJHaWcxZjFLZngxQUE5aUY5OGxXZGlaSFdKY2FPWnAzVFJJS2EtS1lvaTFMTTJWU2JWd1JfWUJtTFNBUm56X25OWjFLVF9uTEZtTXF5TWx4eXNFeHFYd1JyRjVzNmdJTzJoTVQwM0puTWxjOWZXTEpFYWFiYTZnZ3R1LVktYnVHcU1jcnRyMDVmTHZPb0NOMkNZUXE0VlhYc1k1cmV3aWpVREkteTlLMmQ3UmtmWE9FOENPZ1F3?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 06:59:58 GMT",
+      "source": "NDTV",
+      "description": "Delhi's Minimum Temperature Rises To 7.3 Degrees Celsius, AQI Still 'Poor' NDTV",
+      "summary": "Delhi's minimum temperature rose to 7.3 degrees Celsius, while its Air Quality Index (AQI) remained in the 'poor' category. This update was reported by NDTV on January 2, 2027.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T11:55:27.919Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 2."
+      ],
+      "summarizedAtIso": "2027-01-02T11:56:53.452Z"
     },
     {
       "id": "title:delhi s air quality deteriorates further forecast says pollution levels could worsen",
@@ -53,20 +55,50 @@
       "summarizedAtIso": "2027-01-02T04:41:01.795Z"
     },
     {
-      "id": "title:delhi aqi shock pollution worsens grap restrictions remain in focus",
-      "title": "Delhi AQI Shock: Pollution Worsens, GRAP Restrictions Remain in Focus - Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW00TEFnd2xDdUxxUjNrU3RZaGdGLUVQWkJVUUxINnZDZjM4VE1RNGVPNHRILVBoczEwTWczaHRxX01JRGhnU3NlNkM5QWI4dUs1QTA1Z2RqbmJIanRndjBYcFFsX2IwNUVnNUhRdzI1Y2NwNWpxRW9nR21HOVNQWXk4VnRlN20ySU9aSDJuMNIBlAFBVV95cUxPd3ZYZjdQTHU4THZWRE5FVExEOU5LekdrU0tiUDhUTUFyM0dleUx3Q29Sd1M0MmtwVTNkdXlLWkpJUGdYZjdRNVhzMG9CT0p5LW1iMG5iZUFYeUZzNUF3clgzUDNSWW10cl81ZmI2Q0MyWUt3djlLZkp1cDRfUXJocjRjUmtvSzRIM0VrMjF1RmdwemVl?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 02:57:59 GMT",
-      "source": "Dynamite News",
-      "description": "Delhi AQI Shock: Pollution Worsens, GRAP Restrictions Remain in Focus Dynamite News",
-      "summary": "Pollution has worsened in Delhi, keeping GRAP restrictions in focus amid an AQI shock. Dynamite News reported this on January 2, 2027.",
+      "id": "title:not enough bmc hands to monitor aqi",
+      "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 22:29:49 GMT",
+      "source": "Mumbai Mirror",
+      "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
+      "summary": "There are not enough BMC hands to monitor the AQI. Mumbai Mirror reported this on December 30, 2026.",
+      "summarySource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-31T11:55:27.919Z"
+    },
+    {
+      "id": "title:delhi begins 2027 with cleanest new year air in a decade",
+      "title": "Delhi begins 2027 with cleanest New Year air in a decade - The Federal",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYl9McEk4M2hEZTFBbFBXcWdBMm5KemstM3pGZk0zaDU1bi1wcGxGWU1ScjNYY19DVUt0REFTT3l5bjR1ZkxGbjQzb25pUktCTWM1dXJ3WEt1cVR1QXRUMGVWbGpwRkFDYlplU0lwMWQ5SUJKNDFOdmM2aU9JbDhaZUY3Nm5heUNoUjZsVWJhWHc2cEphUFlPa3g1a0ZuS3dhOHV5YXpBaWZ4TFpNU3NmX1l2MzU?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 09:06:48 GMT",
+      "source": "The Federal",
+      "description": "Delhi begins 2027 with cleanest New Year air in a decade The Federal",
+      "summary": "Delhi began 2027 with its cleanest New Year air in a decade. This report was published by The Federal on January 2, 2027.",
       "summarySource": "gemini",
       "verificationStatus": "needs_review",
       "needsVerification": true,
       "verificationNotes": [
         "Unverified number(s) not found in original article: 2."
       ],
-      "summarizedAtIso": "2027-01-02T04:41:06.816Z"
+      "summarizedAtIso": "2027-01-02T11:57:35.317Z"
+    },
+    {
+      "id": "title:delhi air cleaner in 2026 but garbage dumping construction remain key concerns",
+      "title": "Delhi air cleaner in 2026, but garbage dumping, construction remain key concerns - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVZYeVltQVFwVUljZG5OeTdORVVfb19WMjRiN3Y4ak41SVAzNnNlRWxGNjNqbTVGc2p1ZmxnUUU3MDBzUjJOUFlEVlc2REk5T19pT09mRGgydjhGYVp3OWdfcFlNT25ESUxFd2d3a2d6akNWZWthRElSTko2TnpVbDZWc2pTMTBzdTRBZVdxY1RXd2hWZnN0YzZ3c3Q0d1RwZktDb2JoRlJYeWY1LXNCYWJURk1BRjM0RGxmdEFRa3VGaU3SAcoBQVVfeXFMUDl1cGdGNzBGR18yN01KTURRaTRrOENWSkVqMVduY2pZLTRmT0pHMXVvVVlULUV2NVF6Vjg0dHJHSnZqV002QkUyR1p3MkEzSzMydGM5eDg0TVVDUTFDbGdCaFFVSW9wNmJVVVJDQk05X0R4T19UWnNwblQ0NUFzR1M1TFo2RHlmSXRiM0tieWxLdUpybzZkV1BnRlp6dWt3eEVfUm5KZTB2alFEQTVwbldQcUdoQlRSbFdPUmJKbmhPVWJuQWZQVzllZw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 05:20:03 GMT",
+      "source": "The Indian Express",
+      "description": "Delhi air cleaner in 2026, but garbage dumping, construction remain key concerns The Indian Express",
+      "summary": "Delhi's air was cleaner in 2026, though garbage dumping and construction remain key concerns. The Indian Express reported this on January 2, 2027.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 2."
+      ],
+      "summarizedAtIso": "2027-01-02T11:58:18.692Z"
     },
     {
       "id": "title:delhi air pollution poor air persists as capital records an aqi of 235",
@@ -83,18 +115,20 @@
       "summarizedAtIso": "2026-12-31T03:27:51.976Z"
     },
     {
-      "id": "title:delhi aqi rises to 246 on new year s eve air quality remains poor",
-      "title": "Delhi AQI rises to 246 on New Year's Eve, air quality remains poor - The Federal",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdG1nYmcwaG1ySVlUQnlyRFlScFFHNjRpWEVCRGt0VXZvX040b3R6T1cyX2c3eFVMVUFfZFZuR05yYjVIdzd6cVlrOHVhSjNoaGNzVFVsNHhCbFJyRnk4ZTN6c19iMDVJN3g0djF6UElBcDJ0aFVpT0pjRmdvUHo2QTB4LW9Da2JXZVR5VjhoMWtVZW9rb2FvbnRIWUZzOTVON1lvY005NVUtaUpXUEVuNW5vS1IwaWlQVDI5WlBXQQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 13:26:31 GMT",
-      "source": "The Federal",
-      "description": "Delhi AQI rises to 246 on New Year's Eve, air quality remains poor The Federal",
-      "summary": "Delhi's Air Quality Index rose to 246 on New Year's Eve, leaving the city's air quality in the poor category. The Federal reported this update on December 31, 2026.",
+      "id": "title:delhi aqi shock pollution worsens grap restrictions remain in focus",
+      "title": "Delhi AQI Shock: Pollution Worsens, GRAP Restrictions Remain in Focus - Dynamite News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW00TEFnd2xDdUxxUjNrU3RZaGdGLUVQWkJVUUxINnZDZjM4VE1RNGVPNHRILVBoczEwTWczaHRxX01JRGhnU3NlNkM5QWI4dUs1QTA1Z2RqbmJIanRndjBYcFFsX2IwNUVnNUhRdzI1Y2NwNWpxRW9nR21HOVNQWXk4VnRlN20ySU9aSDJuMNIBlAFBVV95cUxPd3ZYZjdQTHU4THZWRE5FVExEOU5LekdrU0tiUDhUTUFyM0dleUx3Q29Sd1M0MmtwVTNkdXlLWkpJUGdYZjdRNVhzMG9CT0p5LW1iMG5iZUFYeUZzNUF3clgzUDNSWW10cl81ZmI2Q0MyWUt3djlLZkp1cDRfUXJocjRjUmtvSzRIM0VrMjF1RmdwemVl?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 02:57:59 GMT",
+      "source": "Dynamite News",
+      "description": "Delhi AQI Shock: Pollution Worsens, GRAP Restrictions Remain in Focus Dynamite News",
+      "summary": "Pollution has worsened in Delhi, keeping GRAP restrictions in focus amid an AQI shock. Dynamite News reported this on January 2, 2027.",
       "summarySource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-31T19:27:46.089Z"
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 2."
+      ],
+      "summarizedAtIso": "2027-01-02T04:41:06.816Z"
     },
     {
       "id": "title:cleaner air in 2026 delhi to intensify pollution fight",
@@ -113,53 +147,20 @@
       "summarizedAtIso": "2027-01-01T23:13:51.725Z"
     },
     {
-      "id": "title:delhi govt to intensify efforts to combat air pollution cm gupta",
-      "title": "Delhi govt to intensify efforts to combat air pollution: CM Gupta - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVYyTW9NV0F3cldqME5VZTktczQ3WEVRZXR1ZzVaTjFGRVM3VFlDQ2RpWWw3VmttdU00STF1RDFEU1RMcmVweFR4ZTlBX0JmdGtKTHVsd0N6Q3E5dXN1RG5tUlNNX2FUNC02RnVrOUxXYldYZG5TNUttUmFWci1MVmp2Sko2NlQwSlhXTmN5RDlXd2xIQk9rSC1odHZ4NTVh0gGmAUFVX3lxTE9VRjFRdW5CRktha3NNYUNZN2YzdlZwTFpvZllFWDk2Y0Z6b1Q4S2tCVHhXaVpZWXJYanpMUFdjckNrU2hhNmh1TUtSZlJiOUdfTWxiVU9ueDhvcnUxb2NmZ21remo2R2JwNUpNbXc1QjBiS25WZUZZSFRVVjZnX0dBNXpqTXMxSmV6cjNKUFZ5eFBuYXFrTUxmS1dSSm9oeENESzAwZVE?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 10:50:57 GMT",
-      "source": "ThePrint",
-      "description": "Delhi govt to intensify efforts to combat air pollution: CM Gupta ThePrint",
-      "summary": "The Delhi government plans to intensify its efforts to combat air pollution, according to CM Gupta. This update was reported by ThePrint on January 1, 2027.",
+      "id": "title:delhi records slight rise in minimum temperature",
+      "title": "Delhi records slight rise in minimum temperature - The Patriot",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUhZSzhqN0xqWTRLNVV4QTFONHQtVU1JazhfbDM4Q2JOTnVyYzI1QlpDVUpoU1IzckkxSWhSLTUwMFVUY0lLcm00UnZhYkhYYzJwc05HVWJGdzNFTHE2QUx2RFFCZjVLbUgzNVQ1UTU5aFVvWXU0eHdrNzk5ODdCOUNMcXAtRHIyUGk3VjJoYzdWOGhrbVFTdExEVUhxWXFWLUhNVXVhdTEzWmJfblk0a9IBtgFBVV95cUxNU2xya1BaYmNxeDU1NFhWMU4yYklQN05kbGpoN2x2dm00Zmc2VFFnNm4zenozUFJBQ1hlZ0NJckQtaWNYX1M2bVoydUstTWJNb3M2Y0ZsaDh3Zm96MWtodGQ4QzFBR2NWRTZrZzdUTVM5YmJ0T1o0eEE5YTQ0OUtxQ3VyV3ZKRFRYSHR6bGZsVTRJWUdTVGhVTlpLVWhvRXpGRjdxbkduc1NPdC1GMXB5dllSY29kUQ?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 05:35:24 GMT",
+      "source": "The Patriot",
+      "description": "Delhi records slight rise in minimum temperature The Patriot",
+      "summary": "Delhi has recorded a slight rise in its minimum temperature. The report was published by The Patriot on January 2, 2027.",
       "summarySource": "gemini",
       "verificationStatus": "needs_review",
       "needsVerification": true,
       "verificationNotes": [
-        "Unverified number(s) not found in original article: 1."
+        "Unverified number(s) not found in original article: 2."
       ],
-      "summarizedAtIso": "2027-01-01T17:55:58.209Z"
-    },
-    {
-      "id": "title:delhi air pollution 2026 delhi breathes easier on paper but numbers still tell a troubling story delhi news",
-      "title": "Delhi Air Pollution 2026: Delhi breathes easier on paper, but numbers still tell a troubling story | Delhi News - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGhwVnBWOU1HUHRFcG1FNlhEVGlFQVNYZWZWWG8yNlMxRDZYbVNZYzl5Y1l6M09zY0NwWGMzN0FFSXozYjVGVXNWOHpKcVRZdGF2VHhVTEJCSVRpQVZNcXJVUGtyY2V5YWhwcmp5bklhcHlNUklXZEpfbTBIWnRMeWZVeHN4QnlyNGc5OU5ISlIwX2hjWjM4RFF1UWJEWC1jTFg4Q1FXRmg1WnVGcVlEblh6Q0tQR2pUVFRHZnNFMVBpcldGVURuYnVzSVZVVXdIMV9STjNzSXFMNDRO?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 09:24:00 GMT",
-      "source": "The Times of India",
-      "description": "Delhi Air Pollution 2026: Delhi breathes easier on paper, but numbers still tell a troubling story | Delhi News The Times of India",
-      "summary": "A report on Delhi's air pollution in 2026 states that the city appears to breathe easier on paper, but the actual numbers still tell a troubling story. The Times of India published this story on January 1, 2027.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 1.",
-        "Unverified proper noun(s): Delhi's."
-      ],
-      "summarizedAtIso": "2027-01-01T17:57:14.034Z"
-    },
-    {
-      "id": "title:delhi govt plans rs 8 300 crore clean air push after aqi improves",
-      "title": "Delhi govt plans Rs 8,300 crore clean-air push after AQI improves - India Today",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlpCRURBcHBLajcyUXk0YnBOTzM2WHVqVWdmREpCWG5JVVM3TjNYV2Q4d2tNWWhYQ0VKbnhaNXB3TzBBOUlUVHlTSHRtU0UzcjhTdjcyTGtJajhmYXpQM2d1MWlBUW9vMnJCZVJ3S2RBSV9zcVFJajB0NEdWa1oxbWVtMFNQNHBlSVUtNUI1ZFh5MGU1RVppVFpBQkwwb1JqQktqOUQ3b3Y5NjUyMXNTSnI5RHpxX1lNRmpHNG1fbkRaVVBPY2l0b21VZF_SAdIBQVVfeXFMUGROSGxyb1E4RDJZeE1odm9JVVBiS3dtVEZKV3N5SVI1TzI5ZlRieTd4WUtJcTVnc2NrcndLS0ZpclBzRlJldFpTN3Q2SHg5LWhhS3lsT0NReVlzLV9nT1pfT0hDS20xd2Z5QWVIUmRJODRHWXVMaFRvT18xbXdqOFpTT0VVdHhEdGJoa0RqNTNuVjQwNEdlc0tkLW9BMElHTEhWMnhBZ1hKaThETUJoX2VKUjZxdXYwRjV0U0l6TnA2RnlRMkhsZ1FzbXRCSXBsX3B3?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 17:25:33 GMT",
-      "source": "India Today",
-      "description": "Delhi govt plans Rs 8,300 crore clean-air push after AQI improves India Today",
-      "summary": "The Delhi government plans an Rs 8,300 crore clean-air push following an improvement in the Air Quality Index (AQI). This news was reported by India Today on January 1, 2027.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 1."
-      ],
-      "summarizedAtIso": "2027-01-01T17:57:44.499Z"
+      "summarizedAtIso": "2027-01-02T11:58:40.761Z"
     }
   ]
 }
