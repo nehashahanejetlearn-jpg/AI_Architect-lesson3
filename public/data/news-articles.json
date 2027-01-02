@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "\"(Delhi OR Mumbai OR Chennai OR Kerala) air pollution OR AQI\" - Google News",
   "feedWebsiteUrl": "https://news.google.com/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
-  "fetchedAtIso": "2027-01-02T11:58:41.011Z",
+  "fetchedAtIso": "2027-01-02T17:54:54.634Z",
   "articleCount": 10,
   "sourceMode": "static-json",
   "articles": [
@@ -23,38 +23,6 @@
       "summarizedAtIso": "2027-01-01T17:54:57.387Z"
     },
     {
-      "id": "title:delhi s minimum temperature rises to 7 3 degrees celsius aqi still poor",
-      "title": "Delhi's Minimum Temperature Rises To 7.3 Degrees Celsius, AQI Still 'Poor' - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTW9WcEFsQ1hnTjlEYnEtdjl4MFU4b0ZWaGltNFdkVEZkRnJzRklRblZaOTA2T0JsUkU3djJ2NjYwaDM0c2ljLVBGRXR1bVBNTVlhWVJjTEZtNS10dmNvVnFEbFdFNE9WTF82SlI1X0RRQXRuTjJuV0pGVEhLZDFaXzlhOGdXVnlBdkFmeEFYQ0tkOVRNeGdCNUpFYkdKYjRPRU5GcjhwMEw3eVJObk1SWFNtOHZzQ194N3FNeGsteU1qM1pjbDdFY1cxQ04yQlVMaHUwZUNoNjc1dWF2ZWR5U1J3R1k5UdIB7gFBVV95cUxPQjJZVFN0ajNLSm5tblJFcDJkSUNDa3N5RFpQU3ZjMGhFWVNSRzVEYkQwdm1uQ2hQcFJHaWcxZjFLZngxQUE5aUY5OGxXZGlaSFdKY2FPWnAzVFJJS2EtS1lvaTFMTTJWU2JWd1JfWUJtTFNBUm56X25OWjFLVF9uTEZtTXF5TWx4eXNFeHFYd1JyRjVzNmdJTzJoTVQwM0puTWxjOWZXTEpFYWFiYTZnZ3R1LVktYnVHcU1jcnRyMDVmTHZPb0NOMkNZUXE0VlhYc1k1cmV3aWpVREkteTlLMmQ3UmtmWE9FOENPZ1F3?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 06:59:58 GMT",
-      "source": "NDTV",
-      "description": "Delhi's Minimum Temperature Rises To 7.3 Degrees Celsius, AQI Still 'Poor' NDTV",
-      "summary": "Delhi's minimum temperature rose to 7.3 degrees Celsius, while its Air Quality Index (AQI) remained in the 'poor' category. This update was reported by NDTV on January 2, 2027.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 2."
-      ],
-      "summarizedAtIso": "2027-01-02T11:56:53.452Z"
-    },
-    {
-      "id": "title:delhi s air quality deteriorates further forecast says pollution levels could worsen",
-      "title": "Delhi’s air quality deteriorates further; forecast says pollution levels could worsen - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOFdMWmJ3bWQ3WlR1NFRYQU5KZVEyejRjY2Q4OUJQcEl4V0h2WnA2V2ZtLWtRVGdLN1RkS214UXVuZWloQkkxV0RvbzlUakJaREptNC1vcGNsblNjZjBXVzNhMmM3elYzYlh2Wkh0MTdsZXJFMEJnYV81S3d0cE1rNzBqS3FONXlJdmVkU3JlWkx2enJqZGdlNUg5cEsxUGVMdkVKSkNnd3JScU5xa2dJX2huNkt5d1EwZzRnYmtKWGY0ZkVCaFI0cGJ2T3FOdmE3cVo1bHVQT0ZMYjQ1R2RB0gHmAUFVX3lxTE8yM004ZUs3R3RKc2ZmYWxYcFl0dkplRUphZFh0TEpfazNYNVZ1cWxRMDZ0SF95QUt3RGNGUjl1cnNmWHNVQ0pkcnRXVm9UbFR1alFGWHRuY25Rc2VNc3pNejV2VDRLRHJDZ1BOR3k5ZnRKVF9wVFVPZkN5OWpJS19pTmt5eExkSzlqVmtyOVZVVlJjMzd4a2tsY0trTTZrTll4amxtQWdXYXV5Uk5VNUo5cmNpRFdraVNhQm9ZejJPUFc2TU9OQkNRQ1NRSllYRjVMSUg4MHBITXV1THpKQ01LRG8zY0Zn?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 23:37:00 GMT",
-      "source": "The Hindu",
-      "description": "Delhi’s air quality deteriorates further; forecast says pollution levels could worsen The Hindu",
-      "summary": "Delhi’s air quality has deteriorated further, and a forecast indicates that pollution levels could worsen. The Hindu reported this update on January 1, 2027.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 1."
-      ],
-      "summarizedAtIso": "2027-01-02T04:41:01.795Z"
-    },
-    {
       "id": "title:not enough bmc hands to monitor aqi",
       "title": "Not enough BMC hands to monitor AQI - Mumbai Mirror",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelZlb0llYjg5TDJBSmFmZU1WYmFxSzBobDlJejk1NXNJWjM1QXJDaXhwUkpHOU8yRGV1aWhzVzEtdFVsZjhTRlFMdW1lZ1NfOHNybm5EVVJUZG84cFNXQTBadFZPd1lQbWdwU1RWU2VaOEFybTRkUVY1SXE4b3R0c2FSdU8?oc=5",
@@ -67,6 +35,22 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-31T11:55:27.919Z"
+    },
+    {
+      "id": "title:delhi s pollution could cut life expectancy by 9 years iit kharagpur study",
+      "title": "Delhi's Pollution Could Cut Life Expectancy By 9 Years: IIT Kharagpur Study - ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUxaelFNSmtLdThKOXYyRC11T0FfaDhpaUtxdGNIMm1IN1NOMFhlQmNaRFdKdVJXaHBLZUx3VUhSN2dpMG56dHB2UkM4bDlXVmhIaUlsN2wtQnQ1c1daNlRSU1ZCSXVOaVRuMVJBemdEZ1BIeDFxYjA2bTZuZTIxQVpIUTkwNUowQmRSdTVwR1F2dlhHbXhrX2JsNWJrNk9CRFB3T2ZGdEVYWjlpUy1EZ1h6QkkyVHRsblJub1hCcEVPZ9IBxwFBVV95cUxQazBDMnVPOXBKTGpCRkljdGwtNExxdjJUSHhXdXpLZG1ZNWxMRDRZTHd2M2RSdTA1c0dhTWtXY0pJS1FIS1BqUWo3ZVRId09EaVk2dnpmN254dDJZd1VVXzBKV2c2S3hiZk43N3BVcWtieHEzaWFpb1J2VE91aXdRVGVQdDh3NHAtTmw3Z0N5cW4xaUo1cWx3SjV4aXpaSll5M3pPb1JQRmVvZE9Sa2hKMWtkdk9xSDNzQ0RaWjRndXVjOUpBMTRF?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 17:01:40 GMT",
+      "source": "ETV Bharat",
+      "description": "Delhi's Pollution Could Cut Life Expectancy By 9 Years: IIT Kharagpur Study ETV Bharat",
+      "summary": "A study by IIT Kharagpur states that pollution in Delhi could cut life expectancy by 9 years. ETV Bharat reported this finding on January 2, 2027.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 2."
+      ],
+      "summarizedAtIso": "2027-01-02T17:54:25.894Z"
     },
     {
       "id": "title:delhi begins 2027 with cleanest new year air in a decade",
@@ -85,20 +69,20 @@
       "summarizedAtIso": "2027-01-02T11:57:35.317Z"
     },
     {
-      "id": "title:delhi air cleaner in 2026 but garbage dumping construction remain key concerns",
-      "title": "Delhi air cleaner in 2026, but garbage dumping, construction remain key concerns - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVZYeVltQVFwVUljZG5OeTdORVVfb19WMjRiN3Y4ak41SVAzNnNlRWxGNjNqbTVGc2p1ZmxnUUU3MDBzUjJOUFlEVlc2REk5T19pT09mRGgydjhGYVp3OWdfcFlNT25ESUxFd2d3a2d6akNWZWthRElSTko2TnpVbDZWc2pTMTBzdTRBZVdxY1RXd2hWZnN0YzZ3c3Q0d1RwZktDb2JoRlJYeWY1LXNCYWJURk1BRjM0RGxmdEFRa3VGaU3SAcoBQVVfeXFMUDl1cGdGNzBGR18yN01KTURRaTRrOENWSkVqMVduY2pZLTRmT0pHMXVvVVlULUV2NVF6Vjg0dHJHSnZqV002QkUyR1p3MkEzSzMydGM5eDg0TVVDUTFDbGdCaFFVSW9wNmJVVVJDQk05X0R4T19UWnNwblQ0NUFzR1M1TFo2RHlmSXRiM0tieWxLdUpybzZkV1BnRlp6dWt3eEVfUm5KZTB2alFEQTVwbldQcUdoQlRSbFdPUmJKbmhPVWJuQWZQVzllZw?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 05:20:03 GMT",
-      "source": "The Indian Express",
-      "description": "Delhi air cleaner in 2026, but garbage dumping, construction remain key concerns The Indian Express",
-      "summary": "Delhi's air was cleaner in 2026, though garbage dumping and construction remain key concerns. The Indian Express reported this on January 2, 2027.",
+      "id": "title:delhi s minimum temperature rises to 7 3 degrees celsius aqi still poor",
+      "title": "Delhi's Minimum Temperature Rises To 7.3 Degrees Celsius, AQI Still 'Poor' - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTW9WcEFsQ1hnTjlEYnEtdjl4MFU4b0ZWaGltNFdkVEZkRnJzRklRblZaOTA2T0JsUkU3djJ2NjYwaDM0c2ljLVBGRXR1bVBNTVlhWVJjTEZtNS10dmNvVnFEbFdFNE9WTF82SlI1X0RRQXRuTjJuV0pGVEhLZDFaXzlhOGdXVnlBdkFmeEFYQ0tkOVRNeGdCNUpFYkdKYjRPRU5GcjhwMEw3eVJObk1SWFNtOHZzQ194N3FNeGsteU1qM1pjbDdFY1cxQ04yQlVMaHUwZUNoNjc1dWF2ZWR5U1J3R1k5UdIB7gFBVV95cUxPQjJZVFN0ajNLSm5tblJFcDJkSUNDa3N5RFpQU3ZjMGhFWVNSRzVEYkQwdm1uQ2hQcFJHaWcxZjFLZngxQUE5aUY5OGxXZGlaSFdKY2FPWnAzVFJJS2EtS1lvaTFMTTJWU2JWd1JfWUJtTFNBUm56X25OWjFLVF9uTEZtTXF5TWx4eXNFeHFYd1JyRjVzNmdJTzJoTVQwM0puTWxjOWZXTEpFYWFiYTZnZ3R1LVktYnVHcU1jcnRyMDVmTHZPb0NOMkNZUXE0VlhYc1k1cmV3aWpVREkteTlLMmQ3UmtmWE9FOENPZ1F3?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 06:59:58 GMT",
+      "source": "NDTV",
+      "description": "Delhi's Minimum Temperature Rises To 7.3 Degrees Celsius, AQI Still 'Poor' NDTV",
+      "summary": "Delhi's minimum temperature rose to 7.3 degrees Celsius, while its Air Quality Index (AQI) remained in the 'poor' category. This update was reported by NDTV on January 2, 2027.",
       "summarySource": "gemini",
       "verificationStatus": "needs_review",
       "needsVerification": true,
       "verificationNotes": [
         "Unverified number(s) not found in original article: 2."
       ],
-      "summarizedAtIso": "2027-01-02T11:58:18.692Z"
+      "summarizedAtIso": "2027-01-02T11:56:53.452Z"
     },
     {
       "id": "title:delhi air pollution poor air persists as capital records an aqi of 235",
@@ -115,6 +99,56 @@
       "summarizedAtIso": "2026-12-31T03:27:51.976Z"
     },
     {
+      "id": "title:delhi breathes poor air aqi may spike to very poor range over next three days says imd",
+      "title": "Delhi breathes 'poor' air AQI may spike to 'very poor' range over next three days says IMD - The Week",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNXFoc2dIWGFYVGl4MXpxZlp6UnlzazVkYS1CNzg4ZEhxOTFLNDlMMHE4bkhUYmpUV1dMcC1kc0ZIVFEzTzBtY25NOV9aVjg5OTdXek12UU9FV3VPYW1XRzkyMEY2aUwtalhvNmFteVpUdjgxNjhFSkthUndVd3pXUWhxSXhIUHhEakdCOEYycU9ELUVpSkkybUNJYjZ3bDJ2NHdoQnpMWVdicVJiN1hZNnVlRTFmQVpIcDhMQ1o5SzFQanVQUk4taldTcDFPTjlKQ084QjM0ZUVpMjg4MHlYddIB5gFBVV95cUxObWRpRlpZeHVPUlk2Z3RkQjdUUVZGWGdiTmFBckRiNEgwckhnLVJzQWQ3cG54SW5pY1ZWaTBiTHN3QXNvRnFZaWUxVUN0blNobmlyUHdpZVBqdllNMjRuVnNFejdKbm1MeWRUeDJLcUlfLUJMeFJzSTdqeWdyT3NWb1I5NnVMMFF1UVhQSnVaWVVlUWVGZjQxalpnLTdXV2IwcnNVLXA4Wjc2THRSRnRTQTlUNjdlTFo2VWtzVVF1WlQySmhvOUpyUzhPMTk3TUFaVG01MFRsN3NId2ktZUdKcVg3b09hdw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 12:15:09 GMT",
+      "source": "The Week",
+      "description": "Delhi breathes 'poor' air AQI may spike to 'very poor' range over next three days says IMD The Week",
+      "summary": "Delhi is currently breathing 'poor' air, and the India Meteorological Department (IMD) says the Air Quality Index (AQI) may spike to the 'very poor' range over the next three days. The Week reported this update on January 2, 2027.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 2.",
+        "Unverified proper noun(s): Meteorological, Department."
+      ],
+      "summarizedAtIso": "2027-01-02T17:54:52.295Z"
+    },
+    {
+      "id": "title:delhi air cleaner in 2026 but garbage dumping construction remain key concerns",
+      "title": "Delhi air cleaner in 2026, but garbage dumping, construction remain key concerns - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVZYeVltQVFwVUljZG5OeTdORVVfb19WMjRiN3Y4ak41SVAzNnNlRWxGNjNqbTVGc2p1ZmxnUUU3MDBzUjJOUFlEVlc2REk5T19pT09mRGgydjhGYVp3OWdfcFlNT25ESUxFd2d3a2d6akNWZWthRElSTko2TnpVbDZWc2pTMTBzdTRBZVdxY1RXd2hWZnN0YzZ3c3Q0d1RwZktDb2JoRlJYeWY1LXNCYWJURk1BRjM0RGxmdEFRa3VGaU3SAcoBQVVfeXFMUDl1cGdGNzBGR18yN01KTURRaTRrOENWSkVqMVduY2pZLTRmT0pHMXVvVVlULUV2NVF6Vjg0dHJHSnZqV002QkUyR1p3MkEzSzMydGM5eDg0TVVDUTFDbGdCaFFVSW9wNmJVVVJDQk05X0R4T19UWnNwblQ0NUFzR1M1TFo2RHlmSXRiM0tieWxLdUpybzZkV1BnRlp6dWt3eEVfUm5KZTB2alFEQTVwbldQcUdoQlRSbFdPUmJKbmhPVWJuQWZQVzllZw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 05:20:03 GMT",
+      "source": "The Indian Express",
+      "description": "Delhi air cleaner in 2026, but garbage dumping, construction remain key concerns The Indian Express",
+      "summary": "Delhi's air was cleaner in 2026, though garbage dumping and construction remain key concerns. The Indian Express reported this on January 2, 2027.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 2."
+      ],
+      "summarizedAtIso": "2027-01-02T11:58:18.692Z"
+    },
+    {
+      "id": "title:delhi s toxic air cuts life expectancy by nine years costs economy rs 35 300 crore annually iit kgp stu",
+      "title": "Delhi’s toxic air cuts life expectancy by nine years, costs economy Rs 35,300 crore annually: IIT-Kgp stu - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVkhyMHl3UFBKNzlVYkd5cFFKTWJ2dU0tTmhhdTd4UTV2dklKT203dWhPRnpqUmp0Mjh3bW1LRFpXWGpPbFRxVHk2TlBmNGlDODFYNkR5TUxIMmZrU05CMW1PY2M1UU9lTHVTX3ZPZElhaFdPT0xqd0xFUXA5ZTl2dUVCNUJENE1hLUw5MExtTzFvaFlOdUlQSHpQcGR3cGtLbFRUcHF5Mi1sRURoMkNELWpuVmJRRU1FcGI3R3NrWHdoWGFreENmY25adHlBcU9CMVBEVnN2Y1hkTm5GTGFoTEVCc1NhQ3RCMGllelpIOXZWMkJZS3BRYkM5UkNhNl9LZ0tLRHVXT3VYZ9IBjwJBVV95cUxPWHJWQ0dHRTVEamtsR2Q2TVNzVE5hWXFlbXg5SVNSNDM4YUg4aXFDZGx5TTRPblFwQ2o5TWdoanIzN3AxNDZLZHdxUG1DZmNtTHlzNzI4bXkxb2xvNkplQnBsNVg1NkFtSHBTa01oSXZMVHBPRVdrT1dLNFBVUU00eHl5ZURoaGNCZ2N5cXYwN3ZXeXhsWlY4UWZoLWxwN1JydnJsdE43NWJJaDVHenFWZnFNT2xLUjh0eGx6MGtzcHpvVnM3MmdNWW1sMnAzUmRlTGxqSkNEVnlCSTRTbUg1dDZyb25aT0FpU1VHbzFBRmFQSThoVnFQNFRjWUEzTllWOHk1ZHBkbV9OelhCMElZ?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 14:17:00 GMT",
+      "source": "The Times of India",
+      "description": "Delhi’s toxic air cuts life expectancy by nine years, costs economy Rs 35,300 crore annually: IIT-Kgp stu The Times of India",
+      "summary": "An IIT-Kgp study indicates that Delhi's toxic air cuts life expectancy by nine years and costs the economy Rs 35,300 crore annually. This finding was reported by The Times of India on January 2, 2027.",
+      "summarySource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified number(s) not found in original article: 2.",
+        "Unverified proper noun(s): Delhi's."
+      ],
+      "summarizedAtIso": "2027-01-02T17:54:54.383Z"
+    },
+    {
       "id": "title:delhi aqi shock pollution worsens grap restrictions remain in focus",
       "title": "Delhi AQI Shock: Pollution Worsens, GRAP Restrictions Remain in Focus - Dynamite News",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW00TEFnd2xDdUxxUjNrU3RZaGdGLUVQWkJVUUxINnZDZjM4VE1RNGVPNHRILVBoczEwTWczaHRxX01JRGhnU3NlNkM5QWI4dUs1QTA1Z2RqbmJIanRndjBYcFFsX2IwNUVnNUhRdzI1Y2NwNWpxRW9nR21HOVNQWXk4VnRlN20ySU9aSDJuMNIBlAFBVV95cUxPd3ZYZjdQTHU4THZWRE5FVExEOU5LekdrU0tiUDhUTUFyM0dleUx3Q29Sd1M0MmtwVTNkdXlLWkpJUGdYZjdRNVhzMG9CT0p5LW1iMG5iZUFYeUZzNUF3clgzUDNSWW10cl81ZmI2Q0MyWUt3djlLZkp1cDRfUXJocjRjUmtvSzRIM0VrMjF1RmdwemVl?oc=5",
@@ -129,38 +163,6 @@
         "Unverified number(s) not found in original article: 2."
       ],
       "summarizedAtIso": "2027-01-02T04:41:06.816Z"
-    },
-    {
-      "id": "title:cleaner air in 2026 delhi to intensify pollution fight",
-      "title": "Cleaner Air in 2026, Delhi to Intensify Pollution Fight - The Pioneer",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1FNNkFQelBjUHFYXzRuOFE5Y2VOWW9zN2dQOEhDOTFacGdLODdXZEFkVi1KbHJRZzJfWFhBN0NfbS1ZbE9HMmxhdURzM19QWE81c0lYaVQ5MFZqNVYwb3FaaUVZQk1uSEg1RDVHWlgyUkFuNE00M05QSzdUV19kUFg2SExyZ3ItSWM3M0Vn0gGbAUFVX3lxTE81VE8wOXRBWWRZUGtjU1hmMUdnZWZjX3djS19jMUFfVFNKelFLb1MxOS1wN3UtU0RXVDlUTlJmNFN5V3JVNGZ0QTdlcEdycGt1VTVKcUg3OURDVmtndm5JQjJCeVlYTkdlM2RtWFNuTTN0TDUydDVJXzFSWHF4eHlYNjhOWVNzb0ZnMDItcDFGc3BCYklHUFMtcEN3?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 20:46:01 GMT",
-      "source": "The Pioneer",
-      "description": "Cleaner Air in 2026, Delhi to Intensify Pollution Fight The Pioneer",
-      "summary": "Delhi plans to intensify its fight against pollution in pursuit of cleaner air in 2026. The Pioneer reported this on January 1, 2027.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 1."
-      ],
-      "summarizedAtIso": "2027-01-01T23:13:51.725Z"
-    },
-    {
-      "id": "title:delhi records slight rise in minimum temperature",
-      "title": "Delhi records slight rise in minimum temperature - The Patriot",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUhZSzhqN0xqWTRLNVV4QTFONHQtVU1JazhfbDM4Q2JOTnVyYzI1QlpDVUpoU1IzckkxSWhSLTUwMFVUY0lLcm00UnZhYkhYYzJwc05HVWJGdzNFTHE2QUx2RFFCZjVLbUgzNVQ1UTU5aFVvWXU0eHdrNzk5ODdCOUNMcXAtRHIyUGk3VjJoYzdWOGhrbVFTdExEVUhxWXFWLUhNVXVhdTEzWmJfblk0a9IBtgFBVV95cUxNU2xya1BaYmNxeDU1NFhWMU4yYklQN05kbGpoN2x2dm00Zmc2VFFnNm4zenozUFJBQ1hlZ0NJckQtaWNYX1M2bVoydUstTWJNb3M2Y0ZsaDh3Zm96MWtodGQ4QzFBR2NWRTZrZzdUTVM5YmJ0T1o0eEE5YTQ0OUtxQ3VyV3ZKRFRYSHR6bGZsVTRJWUdTVGhVTlpLVWhvRXpGRjdxbkduc1NPdC1GMXB5dllSY29kUQ?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 05:35:24 GMT",
-      "source": "The Patriot",
-      "description": "Delhi records slight rise in minimum temperature The Patriot",
-      "summary": "Delhi has recorded a slight rise in its minimum temperature. The report was published by The Patriot on January 2, 2027.",
-      "summarySource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified number(s) not found in original article: 2."
-      ],
-      "summarizedAtIso": "2027-01-02T11:58:40.761Z"
     }
   ]
 }
